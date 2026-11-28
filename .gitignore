@@ -1,0 +1,8 @@
+.env
+.env.*
+*.tmp
+*.bak
+*.log
+~$*
+Thumbs.db
+Desktop.ini

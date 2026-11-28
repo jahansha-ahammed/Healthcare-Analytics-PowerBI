@@ -1,0 +1,1001 @@
+record_id,patient_id,assessment_date,diet_type,exercise_level,smoking_status,alcohol_consumption,sleep_hours,stress_level,water_intake_litres,screen_time_hours,family_history,risk_score
+S0001,P0845,2023-11-14,High Protein,Light,Current,Occasionally,7.0,8,3.8,10.8,Diabetes,4.0
+S0002,P0119,2021-06-18,Vegetarian,Light,Former,Never,5.0,7,2.5,8.8,Hypertension,4.5
+S0003,P0239,2023-12-03,Diabetic Diet,Moderate,Never,Never,5.2,3,3.0,4.4,Hypertension,3.8
+S0004,P0450,2023-05-01,Non-Vegetarian,Active,Never,Never,7.7,1,2.1,6.6,Diabetes,1.3
+S0005,P0351,2020-04-13,High Protein,Moderate,Current,Never,8.3,10,3.0,10.3,Cancer,4.2
+S0006,P0827,2020-01-05,Low Sodium,Moderate,Former,Regularly,9.7,4,3.5,8.5,Heart Disease,4.0
+S0007,P0622,2021-04-03,Diabetic Diet,Moderate,Current,Never,7.6,8,2.5,6.1,Cancer,5.8
+S0008,P0642,2020-07-22,Diabetic Diet,Sedentary,Never,Regularly,4.9,8,1.4,3.6,Diabetes,5.0
+S0009,P0246,2023-09-04,Non-Vegetarian,Sedentary,Never,Never,8.0,2,2.4,3.1,Stroke,2.9
+S0010,P0998,2023-03-27,Vegan,Very Active,Former,Regularly,5.1,1,3.2,2.1,Hypertension,2.1
+S0011,P0234,2024-10-19,Non-Vegetarian,Sedentary,Current,Occasionally,8.9,3,3.4,6.8,Cancer,1.5
+S0012,P0783,2024-01-13,Low Sodium,Moderate,Never,Regularly,4.4,8,3.5,2.2,Heart Disease,5.8
+S0013,P0576,2024-12-03,Diabetic Diet,Very Active,Never,Occasionally,9.9,1,2.9,2.4,Diabetes,3.2
+S0014,P0191,2020-10-14,Diabetic Diet,Sedentary,Current,Never,8.9,7,2.9,9.9,Hypertension,4.5
+S0015,P0238,2020-06-01,Diabetic Diet,Very Active,Former,Occasionally,4.4,8,3.1,7.0,Hypertension,3.8
+S0016,P0285,2023-08-24,Diabetic Diet,Light,Current,Never,4.0,9,1.3,9.7,Heart Disease,5.2
+S0017,P0406,2020-12-12,Vegan,Moderate,Former,Occasionally,8.0,1,1.1,10.4,Diabetes,2.4
+S0018,P0365,2021-10-21,High Protein,Very Active,Current,Never,5.9,1,3.6,11.1,Not Recorded,1.8
+S0019,P0029,2023-09-29,Low Sodium,Light,Current,Regularly,8.0,2,3.2,6.7,Cancer,3.3
+S0020,P0933,2022-12-31,Vegan,Active,Former,Regularly,8.8,1,3.9,9.4,Cancer,0.9
+S0021,P0476,2020-05-23,Vegan,Active,Former,Never,6.9,9,2.0,10.3,Hypertension,4.4
+S0022,P0017,2022-02-19,Diabetic Diet,Active,Current,Occasionally,8.5,4,1.2,10.8,Stroke,2.8
+S0023,P0093,2020-07-23,Low Sodium,Sedentary,Current,Occasionally,5.3,7,3.1,12.0,Not Recorded,5.8
+S0024,P0610,2021-05-16,Diabetic Diet,Light,Current,Never,6.0,6,3.5,3.8,Diabetes,3.3
+S0025,P0996,2022-08-13,Vegetarian,Light,Former,Regularly,6.9,4,2.9,3.3,Heart Disease,3.7
+S0026,P0901,2020-04-14,Vegetarian,Moderate,Former,Regularly,8.9,2,1.4,6.2,Diabetes,2.6
+S0027,P0998,2023-11-19,Vegan,Light,Former,Occasionally,5.1,7,2.7,11.2,Hypertension,3.9
+S0028,P0329,2020-05-04,Diabetic Diet,Moderate,Never,Regularly,6.2,3,3.0,1.3,Stroke,4.0
+S0029,P0452,2023-07-02,High Protein,Sedentary,Never,Never,6.3,4,3.4,11.9,Stroke,4.7
+S0030,P0833,2023-09-16,Low Sodium,Sedentary,Never,Occasionally,7.7,1,3.1,8.7,Diabetes,2.2
+S0031,P0822,2024-06-05,Diabetic Diet,Very Active,Current,Occasionally,4.6,9,1.8,5.8,Stroke,5.6
+S0032,P0737,2023-01-08,Vegetarian,Active,Former,Occasionally,10.0,8,4.0,1.4,Cancer,4.6
+S0033,P0371,2020-06-22,Vegan,Moderate,Former,Occasionally,4.3,5,3.4,4.1,Not Recorded,5.5
+S0034,P0662,2022-10-17,Vegan,Very Active,Current,Regularly,4.3,3,3.0,1.4,Diabetes,4.2
+S0035,P0643,2020-06-09,Vegan,Sedentary,Former,Regularly,5.3,2,2.9,1.6,Stroke,2.3
+S0036,P0261,2024-05-23,Vegan,Active,Former,Occasionally,4.1,8,2.6,1.1,Diabetes,3.8
+S0037,P0024,2021-08-22,High Protein,Active,Former,Occasionally,4.2,1,1.8,6.1,Not Recorded,2.3
+S0038,P0830,2022-06-21,Vegan,Light,Former,Occasionally,5.8,4,1.1,11.9,Not Recorded,4.9
+S0039,P0406,2022-05-20,Non-Vegetarian,Moderate,Former,Occasionally,7.6,10,1.2,11.6,Not Recorded,6.1
+S0040,P0757,2020-06-11,Vegetarian,Very Active,Never,Never,8.2,1,3.0,2.2,Heart Disease,2.5
+S0041,P0062,2023-02-14,High Protein,Sedentary,Former,Regularly,5.1,6,2.0,1.2,Hypertension,4.8
+S0042,P0889,2024-09-12,Vegetarian,Active,Former,Never,6.0,2,2.9,8.5,Heart Disease,1.5
+S0043,P0678,2022-03-04,Non-Vegetarian,Sedentary,Current,Never,9.1,8,3.1,10.8,Hypertension,5.5
+S0044,P0484,2020-04-28,Non-Vegetarian,Moderate,Former,Occasionally,4.7,4,1.3,6.6,Cancer,3.6
+S0045,P0375,2024-04-07,High Protein,Very Active,Current,Never,6.3,5,1.8,4.4,Stroke,3.5
+S0046,P0792,2020-05-17,Vegetarian,Light,Former,Regularly,5.4,9,1.4,11.4,Stroke,5.1
+S0047,P0610,2024-07-31,High Protein,Light,Current,Occasionally,8.6,5,3.2,4.6,Not Recorded,4.6
+S0048,P0855,2021-09-05,Low Sodium,Very Active,Former,Never,8.3,2,3.7,7.3,Cancer,1.7
+S0049,P0558,2021-06-06,Diabetic Diet,Light,Current,Never,6.0,7,2.9,4.2,Stroke,5.2
+S0050,P0981,2022-09-03,Non-Vegetarian,Active,Former,Regularly,7.0,9,2.9,9.9,Heart Disease,3.4
+S0051,P0211,2022-07-16,Low Sodium,Sedentary,Former,Never,9.1,5,1.8,2.6,Diabetes,3.1
+S0052,P0126,2022-05-17,Non-Vegetarian,Very Active,Current,Occasionally,4.6,10,1.9,5.8,Heart Disease,5.7
+S0053,P0772,2020-04-27,High Protein,Very Active,Never,Regularly,6.6,7,1.4,3.1,Cancer,5.6
+S0054,P0351,2023-03-27,High Protein,Very Active,Never,Never,6.3,3,2.3,10.5,Heart Disease,2.4
+S0055,P0771,2024-10-21,Diabetic Diet,Moderate,Current,Never,7.2,1,1.1,5.1,Stroke,1.9
+S0056,P0913,2024-02-11,Low Sodium,Active,Former,Never,8.4,7,3.0,10.4,Heart Disease,3.1
+S0057,P0114,2021-07-10,Vegetarian,Moderate,Former,Occasionally,9.8,8,3.8,1.6,Cancer,5.2
+S0058,P0986,2021-07-31,Vegan,Very Active,Former,Never,8.2,1,2.9,9.6,Stroke,1.7
+S0059,P0832,2021-10-25,Non-Vegetarian,Moderate,Former,Regularly,9.3,10,1.6,3.8,Cancer,4.1
+S0060,P0345,2023-12-24,High Protein,Active,Former,Regularly,5.6,9,2.2,3.7,Cancer,4.6
+S0061,P0927,2021-11-14,Vegetarian,Very Active,Former,Never,9.8,5,3.3,8.5,Hypertension,1.5
+S0062,P0541,2023-07-04,High Protein,Light,Former,Occasionally,9.6,8,2.7,8.4,Not Recorded,3.9
+S0063,P0596,2021-07-12,Non-Vegetarian,Active,Former,Never,4.4,8,1.7,11.2,Not Recorded,5.7
+S0064,P0797,2022-08-09,Diabetic Diet,Moderate,Former,Regularly,4.2,9,1.5,10.9,Not Recorded,5.8
+S0065,P0058,2022-09-14,Low Sodium,Active,Never,Occasionally,5.2,5,2.1,6.3,Heart Disease,3.5
+S0066,P0109,2022-05-10,Vegan,Very Active,Never,Regularly,5.5,9,1.3,3.1,Stroke,4.4
+S0067,P0857,2023-11-07,Diabetic Diet,Light,Former,Regularly,7.5,7,1.5,1.4,Heart Disease,2.7
+S0068,P0488,2022-12-21,Vegetarian,Active,Current,Regularly,4.4,10,1.4,1.6,Stroke,5.4
+S0069,P0221,2024-03-24,High Protein,Moderate,Current,Regularly,4.1,1,1.1,3.3,Heart Disease,1.7
+S0070,P0443,2023-03-21,High Protein,Light,Former,Regularly,5.4,5,1.8,7.1,Diabetes,4.9
+S0071,P0930,2023-06-04,Low Sodium,Sedentary,Never,Regularly,8.0,7,3.1,7.3,Cancer,4.4
+S0072,P0070,2020-08-07,Low Sodium,Light,Current,Occasionally,9.4,7,4.0,11.0,Cancer,2.3
+S0073,P0099,2020-06-17,High Protein,Light,Never,Never,9.5,7,3.5,7.2,Stroke,4.0
+S0074,P0395,2022-06-04,High Protein,Active,Current,Regularly,10.0,1,1.8,3.4,Cancer,2.1
+S0075,P0494,2022-01-01,High Protein,Moderate,Never,Regularly,7.3,4,2.5,5.2,Heart Disease,2.4
+S0076,P0646,2024-05-12,Vegan,Sedentary,Current,Never,5.4,8,1.0,11.8,Hypertension,5.2
+S0077,P0812,2020-06-11,Diabetic Diet,Very Active,Never,Never,6.8,8,2.2,4.9,Cancer,3.4
+S0078,P0633,2023-05-26,Non-Vegetarian,Moderate,Current,Regularly,5.2,6,1.9,9.5,Not Recorded,4.0
+S0079,P0978,2023-02-17,High Protein,Active,Current,Occasionally,8.1,4,2.8,3.6,Not Recorded,2.0
+S0080,P0609,2020-06-11,Non-Vegetarian,Very Active,Never,Never,7.4,9,1.5,6.4,Cancer,4.0
+S0081,P0632,2020-06-19,Vegetarian,Moderate,Never,Occasionally,8.7,8,2.1,10.6,Hypertension,3.8
+S0082,P0814,2022-02-19,Vegan,Light,Current,Occasionally,6.3,10,1.3,4.5,Hypertension,5.6
+S0083,P0019,2021-08-08,Vegetarian,Moderate,Never,Regularly,8.0,2,3.7,6.1,Diabetes,1.2
+S0084,P0824,2021-07-27,Non-Vegetarian,Light,Former,Never,4.4,10,4.0,3.0,Cancer,5.9
+S0085,P0636,2022-03-21,Non-Vegetarian,Moderate,Former,Never,7.2,8,1.2,3.3,Hypertension,3.3
+S0086,P0117,2024-01-13,Vegan,Very Active,Former,Occasionally,8.0,2,2.2,10.3,Diabetes,1.1
+S0087,P0742,2023-11-29,High Protein,Sedentary,Current,Regularly,6.9,4,2.4,7.2,Diabetes,3.9
+S0088,P0822,2022-10-20,Non-Vegetarian,Sedentary,Never,Never,6.2,8,3.1,8.7,Heart Disease,6.0
+S0089,P0610,2022-09-12,High Protein,Sedentary,Never,Never,6.7,4,1.3,10.7,Cancer,2.6
+S0090,P0847,2024-06-24,Low Sodium,Very Active,Never,Never,5.0,10,3.8,8.4,Cancer,4.5
+S0091,P0214,2022-12-09,Diabetic Diet,Moderate,Former,Regularly,9.9,1,2.8,11.2,Diabetes,1.6
+S0092,P0088,2021-07-08,Non-Vegetarian,Moderate,Current,Regularly,9.5,3,1.1,4.0,Heart Disease,1.9
+S0093,P0874,2020-03-04,Vegetarian,Moderate,Former,Never,4.4,2,1.2,4.5,Hypertension,3.4
+S0094,P0336,2023-06-05,High Protein,Active,Never,Never,8.2,2,2.4,7.6,Hypertension,2.7
+S0095,P0507,2022-09-19,Low Sodium,Active,Former,Never,8.8,5,3.5,3.8,Not Recorded,4.7
+S0096,P0359,2020-01-17,Vegan,Light,Never,Occasionally,6.3,6,2.2,3.9,Diabetes,3.5
+S0097,P0765,2023-11-18,Low Sodium,Active,Never,Regularly,7.5,7,3.3,4.7,Cancer,3.4
+S0098,P0796,2022-10-18,Vegetarian,Sedentary,Former,Regularly,8.4,2,2.7,9.7,Heart Disease,1.4
+S0099,P0970,2020-06-03,Low Sodium,Active,Current,Occasionally,6.2,1,2.1,6.4,Not Recorded,2.7
+S0100,P0391,2024-10-07,Vegan,Sedentary,Former,Occasionally,6.4,3,3.2,2.0,Cancer,3.8
+S0101,P0947,2021-06-17,Non-Vegetarian,Active,Former,Regularly,8.5,5,1.1,6.9,Stroke,3.7
+S0102,P0839,2020-09-10,Non-Vegetarian,Active,Current,Regularly,9.1,6,3.0,11.8,Hypertension,2.2
+S0103,P0971,2022-06-28,Vegetarian,Moderate,Never,Occasionally,7.1,7,1.2,9.0,Stroke,5.3
+S0104,P0929,2020-01-12,Diabetic Diet,Active,Current,Regularly,4.7,9,1.2,8.2,Diabetes,4.2
+S0105,P0226,2022-05-22,Vegan,Very Active,Former,Never,7.2,7,3.0,3.5,Stroke,5.4
+S0106,P0700,2020-04-07,Vegan,Moderate,Never,Occasionally,6.3,8,3.4,4.5,Diabetes,5.4
+S0107,P0852,2024-11-18,Diabetic Diet,Moderate,Never,Regularly,6.6,8,3.2,10.7,Diabetes,3.3
+S0108,P0184,2022-11-04,Vegan,Moderate,Former,Occasionally,9.5,8,2.3,6.8,Heart Disease,4.2
+S0109,P0439,2022-09-26,Non-Vegetarian,Sedentary,Current,Regularly,6.9,8,1.5,10.1,Not Recorded,3.2
+S0110,P0266,2021-02-24,Vegetarian,Very Active,Never,Never,5.8,4,2.1,6.0,Hypertension,4.6
+S0111,P0201,2022-05-15,Diabetic Diet,Moderate,Current,Never,7.7,6,3.7,8.5,Diabetes,3.9
+S0112,P0608,2023-04-11,Vegan,Moderate,Current,Occasionally,8.1,3,2.9,9.5,Not Recorded,1.4
+S0113,P0093,2020-12-27,High Protein,Light,Former,Occasionally,9.9,9,3.4,1.7,Hypertension,4.3
+S0114,P0573,2023-01-10,Vegetarian,Light,Former,Occasionally,4.6,7,3.5,1.4,Diabetes,3.2
+S0115,P0049,2024-02-14,High Protein,Active,Current,Never,9.2,7,2.4,3.5,Cancer,2.8
+S0116,P0638,2020-08-04,Vegan,Sedentary,Former,Occasionally,7.7,6,3.7,9.3,Heart Disease,4.9
+S0117,P0897,2024-07-07,Vegan,Very Active,Former,Regularly,4.9,7,1.6,10.4,Diabetes,4.8
+S0118,P0883,2022-02-08,Low Sodium,Active,Never,Never,8.7,3,3.4,7.8,Hypertension,1.9
+S0119,P0825,2023-01-30,Vegetarian,Active,Current,Occasionally,9.2,6,1.1,5.8,Heart Disease,3.0
+S0120,P0883,2023-02-18,Diabetic Diet,Sedentary,Current,Never,8.9,4,2.9,4.2,Diabetes,4.1
+S0121,P0448,2022-03-08,Vegan,Very Active,Former,Regularly,9.9,1,1.9,11.6,Hypertension,2.2
+S0122,P0006,2021-07-20,Diabetic Diet,Sedentary,Never,Regularly,5.4,10,3.4,10.2,Stroke,4.0
+S0123,P0714,2024-10-12,High Protein,Active,Never,Occasionally,4.0,7,1.8,10.5,Stroke,4.9
+S0124,P0006,2021-08-05,Vegan,Active,Current,Never,6.8,4,2.9,11.4,Stroke,3.7
+S0125,P0482,2020-01-31,Non-Vegetarian,Active,Current,Regularly,8.9,9,2.7,2.8,Heart Disease,3.1
+S0126,P0193,2020-01-09,High Protein,Sedentary,Former,Regularly,5.6,7,3.4,10.9,Diabetes,3.3
+S0127,P0938,2022-10-02,Vegan,Moderate,Former,Never,7.3,10,3.7,6.6,Diabetes,6.4
+S0128,P0025,2022-02-22,Non-Vegetarian,Very Active,Never,Regularly,5.7,9,2.0,1.0,Hypertension,5.0
+S0129,P0380,2023-11-21,Non-Vegetarian,Very Active,Former,Never,5.9,6,2.0,5.1,Diabetes,3.2
+S0130,P0480,2020-06-14,Vegetarian,Active,Current,Regularly,5.1,2,2.4,9.4,Cancer,2.1
+S0131,P0887,2023-06-28,High Protein,Sedentary,Current,Regularly,8.3,1,1.8,6.6,Cancer,1.0
+S0132,P0023,2023-12-31,Vegetarian,Active,Former,Regularly,8.9,2,3.8,11.8,Stroke,1.1
+S0133,P0619,2024-09-11,Non-Vegetarian,Light,Never,Occasionally,4.4,6,2.2,7.9,Heart Disease,4.2
+S0134,P0272,2022-07-06,Non-Vegetarian,Very Active,Former,Regularly,7.4,9,1.6,7.2,Hypertension,6.0
+S0135,P0050,2022-02-07,Vegetarian,Moderate,Former,Never,5.1,6,2.2,1.5,Diabetes,3.4
+S0136,P0127,2021-02-20,Diabetic Diet,Light,Current,Occasionally,5.8,3,2.8,2.5,Cancer,4.2
+S0137,P0228,2022-05-31,Diabetic Diet,Very Active,Former,Never,9.9,9,2.3,3.3,Heart Disease,2.9
+S0138,P0674,2021-09-19,High Protein,Moderate,Current,Regularly,8.1,6,3.9,4.1,Heart Disease,2.8
+S0139,P0773,2023-01-17,Low Sodium,Moderate,Never,Occasionally,8.6,9,2.1,3.6,Stroke,4.1
+S0140,P0593,2022-09-07,Diabetic Diet,Light,Never,Regularly,7.2,2,3.3,2.4,Diabetes,3.0
+S0141,P0247,2024-07-22,Non-Vegetarian,Very Active,Current,Regularly,4.9,5,3.3,2.1,Not Recorded,5.0
+S0142,P0028,2023-06-04,High Protein,Light,Former,Never,4.0,7,1.8,1.3,Cancer,3.7
+S0143,P0446,2022-02-16,Diabetic Diet,Very Active,Former,Occasionally,8.6,4,1.1,6.5,Hypertension,3.1
+S0144,P0323,2022-09-03,High Protein,Very Active,Current,Occasionally,4.3,7,3.9,3.2,Not Recorded,3.7
+S0145,P0498,2021-01-31,Low Sodium,Sedentary,Current,Regularly,6.1,1,3.9,2.6,Hypertension,4.0
+S0146,P0624,2024-06-20,Low Sodium,Very Active,Never,Occasionally,7.4,1,2.4,1.6,Stroke,0.9
+S0147,P0945,2022-03-22,Non-Vegetarian,Sedentary,Never,Regularly,6.2,8,2.5,7.9,Stroke,4.7
+S0148,P0541,2023-11-05,Non-Vegetarian,Very Active,Current,Regularly,9.0,7,1.2,5.7,Not Recorded,3.5
+S0149,P0906,2022-03-28,Low Sodium,Very Active,Never,Never,4.1,7,2.5,1.5,Stroke,4.4
+S0150,P0273,2022-02-11,Vegan,Very Active,Never,Occasionally,6.2,3,2.6,1.8,Heart Disease,3.3
+S0151,P0104,2023-09-25,Low Sodium,Very Active,Former,Regularly,4.8,10,2.3,3.4,Diabetes,5.9
+S0152,P0573,2024-01-24,Vegetarian,Very Active,Current,Occasionally,4.4,9,3.7,3.8,Not Recorded,4.5
+S0153,P0840,2024-06-22,Vegan,Very Active,Never,Never,7.3,8,1.8,10.9,Cancer,3.1
+S0154,P0938,2024-02-16,High Protein,Light,Former,Never,6.3,9,1.5,3.4,Stroke,5.5
+S0155,P0433,2024-03-11,High Protein,Active,Former,Never,8.1,9,2.0,8.0,Not Recorded,4.3
+S0156,P0656,2020-02-19,Low Sodium,Active,Current,Regularly,7.8,8,1.0,8.7,Heart Disease,3.8
+S0157,P0795,2021-11-15,High Protein,Light,Former,Never,5.0,9,1.4,9.1,Not Recorded,6.6
+S0158,P0917,2020-06-13,Vegan,Moderate,Former,Regularly,7.0,9,3.9,2.1,Stroke,4.2
+S0159,P0839,2020-12-08,Vegetarian,Active,Current,Occasionally,5.2,8,2.2,2.5,Heart Disease,3.6
+S0160,P0259,2021-05-19,Non-Vegetarian,Sedentary,Former,Regularly,7.6,10,1.5,3.5,Diabetes,6.4
+S0161,P0419,2022-06-09,Non-Vegetarian,Sedentary,Current,Occasionally,7.9,6,3.5,11.1,Heart Disease,4.1
+S0162,P0260,2020-01-28,Vegetarian,Moderate,Former,Occasionally,5.6,9,1.9,11.7,Hypertension,6.3
+S0163,P0524,2023-09-18,Vegan,Active,Former,Regularly,7.6,2,1.4,10.9,Stroke,3.2
+S0164,P0808,2022-05-14,Diabetic Diet,Active,Never,Regularly,4.9,5,1.5,7.7,Heart Disease,3.5
+S0165,P0484,2023-06-15,Vegan,Sedentary,Former,Regularly,4.8,3,1.1,4.5,Cancer,4.1
+S0166,P0735,2021-04-22,Low Sodium,Active,Current,Regularly,5.4,2,2.6,11.9,Not Recorded,2.0
+S0167,P0683,2024-03-17,Low Sodium,Very Active,Former,Never,8.8,3,1.5,8.1,Cancer,3.6
+S0168,P0192,2023-02-27,Diabetic Diet,Active,Never,Never,7.9,7,1.7,5.4,Heart Disease,4.7
+S0169,P0936,2021-10-01,Non-Vegetarian,Active,Never,Never,7.8,5,3.1,10.2,Not Recorded,2.1
+S0170,P0642,2022-01-18,Vegetarian,Active,Never,Never,6.5,3,3.2,2.6,Heart Disease,3.0
+S0171,P0652,2024-08-22,Vegetarian,Very Active,Former,Never,9.2,7,1.9,9.6,Not Recorded,4.8
+S0172,P0441,2022-03-14,Vegan,Very Active,Former,Occasionally,4.0,2,2.0,4.4,Stroke,3.6
+S0173,P0907,2022-11-28,Vegan,Active,Never,Regularly,4.2,4,3.2,6.4,Cancer,2.6
+S0174,P0663,2021-10-06,Non-Vegetarian,Light,Former,Regularly,8.8,3,3.0,7.3,Heart Disease,1.2
+S0175,P0204,2020-11-19,Vegetarian,Active,Former,Occasionally,4.3,4,3.5,10.9,Not Recorded,4.7
+S0176,P0643,2022-12-25,High Protein,Active,Never,Never,4.3,2,3.4,2.0,Stroke,3.1
+S0177,P0035,2020-02-15,Diabetic Diet,Moderate,Never,Never,4.0,5,3.9,11.9,Cancer,3.1
+S0178,P0314,2024-04-11,High Protein,Active,Former,Never,5.9,4,3.8,8.4,Cancer,3.7
+S0179,P0292,2022-10-19,Diabetic Diet,Moderate,Never,Never,9.1,1,4.0,1.2,Not Recorded,3.4
+S0180,P0197,2024-01-08,Low Sodium,Very Active,Current,Occasionally,8.2,6,2.0,7.6,Not Recorded,4.8
+S0181,P0757,2021-01-18,Vegetarian,Moderate,Current,Never,9.5,8,3.0,10.7,Hypertension,4.2
+S0182,P0169,2024-04-11,Non-Vegetarian,Sedentary,Never,Occasionally,8.4,9,3.8,4.0,Hypertension,5.5
+S0183,P0990,2020-10-01,Low Sodium,Active,Former,Regularly,9.5,1,1.8,8.1,Cancer,1.1
+S0184,P0149,2023-04-29,High Protein,Moderate,Former,Regularly,5.4,4,2.4,5.7,Heart Disease,4.3
+S0185,P0878,2022-08-25,Diabetic Diet,Light,Former,Regularly,9.3,5,2.9,5.3,Cancer,1.8
+S0186,P0809,2024-02-21,Low Sodium,Light,Current,Occasionally,6.9,10,1.3,9.7,Heart Disease,6.0
+S0187,P0892,2020-06-01,Vegetarian,Sedentary,Current,Regularly,7.8,8,2.3,4.2,Hypertension,5.2
+S0188,P0254,2020-05-15,Diabetic Diet,Moderate,Never,Never,7.0,10,1.4,2.4,Cancer,5.3
+S0189,P0993,2024-05-05,Vegetarian,Light,Former,Regularly,6.1,9,2.8,1.0,Stroke,5.3
+S0190,P0091,2022-01-10,Low Sodium,Moderate,Never,Occasionally,6.8,6,3.0,4.9,Heart Disease,4.2
+S0191,P0790,2021-04-01,Vegan,Light,Former,Occasionally,9.8,6,1.2,10.6,Stroke,3.8
+S0192,P0874,2023-08-28,Non-Vegetarian,Sedentary,Current,Never,7.1,1,2.8,7.7,Cancer,0.9
+S0193,P0768,2024-05-23,High Protein,Moderate,Former,Regularly,5.9,4,1.1,6.2,Stroke,3.4
+S0194,P0653,2020-07-25,Vegetarian,Light,Former,Occasionally,4.9,2,2.9,2.0,Stroke,2.1
+S0195,P0787,2022-10-12,Low Sodium,Very Active,Current,Never,4.5,9,3.3,8.0,Heart Disease,4.6
+S0196,P0029,2022-06-28,Vegetarian,Very Active,Former,Regularly,6.9,1,3.2,8.0,Hypertension,2.0
+S0197,P0415,2021-01-02,Vegan,Light,Never,Occasionally,8.0,7,2.0,2.7,Heart Disease,3.1
+S0198,P0503,2020-03-23,Diabetic Diet,Very Active,Current,Regularly,7.2,10,3.5,3.7,Not Recorded,4.3
+S0199,P0167,2023-12-05,High Protein,Light,Current,Regularly,7.0,9,2.9,10.2,Hypertension,5.3
+S0200,P0532,2021-09-07,Vegan,Moderate,Former,Never,7.4,7,3.6,9.9,Not Recorded,2.9
+S0201,P0464,2024-01-10,Low Sodium,Light,Current,Never,9.9,4,2.2,2.6,Not Recorded,4.0
+S0202,P0361,2020-08-02,Vegan,Very Active,Current,Regularly,4.6,1,1.9,6.3,Cancer,3.8
+S0203,P0759,2022-10-08,Vegetarian,Moderate,Current,Occasionally,9.1,8,3.2,3.1,Hypertension,4.2
+S0204,P0964,2024-05-04,Non-Vegetarian,Sedentary,Current,Never,9.9,2,2.9,10.0,Cancer,2.0
+S0205,P0434,2024-03-14,Vegetarian,Active,Former,Occasionally,9.3,7,2.9,2.6,Diabetes,4.1
+S0206,P0542,2022-05-18,Vegan,Very Active,Current,Occasionally,8.7,1,3.7,10.0,Stroke,1.1
+S0207,P0124,2023-07-27,Non-Vegetarian,Moderate,Never,Regularly,4.3,8,3.7,1.6,Stroke,3.6
+S0208,P0003,2021-11-08,Non-Vegetarian,Active,Former,Regularly,5.2,7,1.6,9.0,Heart Disease,4.9
+S0209,P0726,2024-11-18,Diabetic Diet,Moderate,Current,Occasionally,9.4,10,3.3,3.0,Not Recorded,5.2
+S0210,P0079,2024-03-09,Vegan,Light,Current,Occasionally,6.9,10,3.3,3.3,Heart Disease,4.2
+S0211,P0333,2022-07-02,Low Sodium,Light,Current,Never,9.2,3,1.9,8.2,Cancer,1.1
+S0212,P0118,2023-04-30,High Protein,Very Active,Former,Regularly,5.6,10,1.8,11.7,Not Recorded,6.2
+S0213,P0208,2023-02-06,Vegan,Sedentary,Current,Regularly,5.1,7,3.5,9.4,Heart Disease,3.9
+S0214,P0946,2021-04-13,High Protein,Active,Never,Never,9.1,2,1.0,5.9,Cancer,2.1
+S0215,P0091,2023-08-16,Vegetarian,Sedentary,Never,Never,9.4,2,3.0,5.8,Hypertension,1.2
+S0216,P0281,2021-07-22,High Protein,Moderate,Former,Occasionally,6.9,1,3.9,1.8,Heart Disease,2.7
+S0217,P0816,2020-01-20,Vegetarian,Moderate,Never,Regularly,8.4,7,1.8,4.0,Diabetes,4.5
+S0218,P0670,2022-01-31,Vegan,Active,Former,Regularly,4.0,2,1.9,5.1,Stroke,2.4
+S0219,P0198,2024-01-25,Non-Vegetarian,Very Active,Current,Occasionally,6.2,7,2.4,4.3,Diabetes,4.2
+S0220,P0630,2020-02-13,High Protein,Light,Never,Never,4.0,6,1.2,9.6,Heart Disease,4.6
+S0221,P0652,2020-02-17,Diabetic Diet,Sedentary,Former,Occasionally,4.7,3,1.7,10.2,Heart Disease,4.1
+S0222,P0330,2021-02-21,Vegan,Light,Current,Regularly,9.0,4,1.0,6.4,Not Recorded,3.8
+S0223,P0153,2023-03-31,Non-Vegetarian,Sedentary,Current,Regularly,7.8,2,2.1,4.9,Diabetes,3.5
+S0224,P0443,2022-03-26,Vegetarian,Active,Current,Never,4.7,8,1.7,10.3,Heart Disease,6.0
+S0225,P0122,2020-09-01,Diabetic Diet,Very Active,Current,Regularly,6.0,1,2.4,7.7,Stroke,1.3
+S0226,P0292,2022-04-24,Diabetic Diet,Sedentary,Current,Regularly,4.6,4,2.2,1.5,Heart Disease,4.0
+S0227,P0884,2020-10-31,Non-Vegetarian,Very Active,Current,Never,7.7,5,1.1,8.4,Heart Disease,4.4
+S0228,P0464,2024-10-05,Low Sodium,Very Active,Current,Regularly,7.1,9,1.5,9.6,Heart Disease,5.4
+S0229,P0759,2022-03-13,Low Sodium,Active,Never,Occasionally,7.7,6,4.0,11.1,Hypertension,5.2
+S0230,P0037,2023-03-13,High Protein,Active,Never,Occasionally,4.1,4,1.8,10.0,Not Recorded,4.7
+S0231,P0200,2024-10-10,Non-Vegetarian,Active,Former,Never,4.1,6,3.2,2.0,Cancer,5.4
+S0232,P0991,2020-05-15,Vegan,Sedentary,Current,Never,6.7,7,3.7,3.0,Cancer,5.0
+S0233,P0850,2024-09-01,Vegetarian,Light,Former,Never,5.9,7,2.3,4.6,Not Recorded,4.7
+S0234,P0830,2024-05-21,Non-Vegetarian,Sedentary,Former,Regularly,8.0,5,2.2,3.6,Not Recorded,2.4
+S0235,P0670,2024-08-26,Low Sodium,Sedentary,Former,Never,8.8,2,2.5,1.8,Hypertension,1.2
+S0236,P0027,2021-07-18,Diabetic Diet,Very Active,Never,Occasionally,8.8,7,2.3,4.4,Not Recorded,4.7
+S0237,P0825,2023-01-23,Vegetarian,Moderate,Never,Regularly,4.4,5,3.3,7.8,Hypertension,3.7
+S0238,P0887,2023-12-11,High Protein,Sedentary,Current,Regularly,7.4,8,1.5,9.7,Not Recorded,5.6
+S0239,P0865,2022-05-22,High Protein,Sedentary,Current,Occasionally,4.3,10,3.5,6.7,Cancer,6.0
+S0240,P0655,2022-05-23,High Protein,Active,Never,Never,9.2,5,2.4,6.1,Hypertension,2.9
+S0241,P0420,2024-12-24,Diabetic Diet,Sedentary,Current,Never,5.7,10,2.0,6.7,Cancer,6.8
+S0242,P0012,2021-06-06,Low Sodium,Active,Former,Regularly,4.9,9,3.1,11.7,Cancer,6.7
+S0243,P0035,2021-04-17,Vegetarian,Light,Never,Occasionally,5.1,8,1.2,9.7,Heart Disease,6.4
+S0244,P0624,2022-06-10,Non-Vegetarian,Light,Current,Occasionally,6.7,2,2.8,8.0,Heart Disease,3.0
+S0245,P0625,2021-07-07,Low Sodium,Moderate,Current,Never,5.6,7,1.5,5.0,Not Recorded,5.9
+S0246,P0882,2024-10-29,Diabetic Diet,Light,Never,Occasionally,4.2,10,3.8,10.2,Hypertension,4.2
+S0247,P0779,2022-08-27,Vegetarian,Very Active,Former,Regularly,9.5,8,1.9,8.5,Heart Disease,4.0
+S0248,P0762,2022-01-08,High Protein,Moderate,Former,Never,5.0,9,3.1,3.8,Hypertension,5.6
+S0249,P0121,2020-09-04,Vegan,Moderate,Former,Occasionally,5.4,2,2.8,9.6,Stroke,3.4
+S0250,P0638,2023-01-22,Vegan,Moderate,Never,Never,9.2,6,3.7,3.3,Cancer,2.3
+S0251,P0507,2021-05-11,Vegetarian,Active,Former,Never,7.0,1,3.4,2.6,Stroke,1.5
+S0252,P0716,2020-10-23,Vegetarian,Light,Current,Occasionally,4.9,4,3.4,6.3,Not Recorded,2.9
+S0253,P0565,2020-01-14,Diabetic Diet,Light,Never,Occasionally,6.0,7,1.1,5.6,Cancer,4.2
+S0254,P0046,2021-09-16,Low Sodium,Light,Current,Occasionally,8.6,6,1.1,10.4,Not Recorded,4.2
+S0255,P0753,2021-12-12,Low Sodium,Active,Current,Never,7.1,3,2.7,10.5,Stroke,2.0
+S0256,P0771,2020-11-18,High Protein,Moderate,Never,Never,4.1,8,3.2,5.2,Not Recorded,4.9
+S0257,P0847,2023-10-17,Non-Vegetarian,Active,Never,Never,6.2,1,3.8,8.3,Heart Disease,2.7
+S0258,P0087,2022-01-27,Non-Vegetarian,Light,Current,Occasionally,6.2,8,3.2,11.9,Hypertension,3.2
+S0259,P0896,2021-08-07,Diabetic Diet,Active,Former,Occasionally,8.6,5,3.6,7.0,Stroke,4.3
+S0260,P0243,2022-06-19,Low Sodium,Very Active,Current,Occasionally,5.3,7,1.0,1.3,Stroke,4.5
+S0261,P0958,2023-04-09,Low Sodium,Sedentary,Never,Regularly,5.5,6,1.5,9.6,Hypertension,3.3
+S0262,P0464,2023-11-09,High Protein,Moderate,Never,Regularly,6.3,10,2.5,9.4,Cancer,6.2
+S0263,P0336,2022-02-24,Non-Vegetarian,Light,Never,Never,6.0,5,2.6,10.6,Hypertension,2.8
+S0264,P0693,2021-07-04,Non-Vegetarian,Very Active,Current,Regularly,8.6,5,3.2,2.3,Not Recorded,4.3
+S0265,P0904,2022-02-09,Vegetarian,Active,Current,Regularly,6.7,1,3.4,3.2,Not Recorded,2.6
+S0266,P0394,2023-09-09,Low Sodium,Light,Current,Regularly,6.0,5,1.5,2.5,Heart Disease,2.4
+S0267,P0749,2022-02-12,Vegetarian,Moderate,Current,Never,9.8,3,2.5,5.1,Heart Disease,2.5
+S0268,P0667,2021-01-25,High Protein,Sedentary,Former,Occasionally,8.5,2,2.8,8.2,Stroke,1.6
+S0269,P0036,2023-11-07,Low Sodium,Active,Current,Occasionally,9.5,7,1.2,3.4,Hypertension,3.1
+S0270,P0692,2024-06-13,Vegetarian,Very Active,Current,Regularly,7.2,9,3.8,9.4,Not Recorded,5.1
+S0271,P0472,2020-07-22,Vegan,Very Active,Current,Never,4.6,2,3.7,3.2,Heart Disease,4.4
+S0272,P0524,2020-03-01,Low Sodium,Moderate,Current,Regularly,5.5,1,2.5,3.9,Cancer,4.1
+S0273,P0799,2020-08-19,Non-Vegetarian,Light,Former,Regularly,8.8,4,3.1,11.9,Heart Disease,2.9
+S0274,P0230,2024-05-07,Vegetarian,Very Active,Never,Regularly,9.2,4,3.8,1.6,Cancer,3.7
+S0275,P0247,2020-04-05,Low Sodium,Active,Current,Occasionally,7.1,4,2.0,9.5,Not Recorded,2.7
+S0276,P0570,2024-04-03,Vegetarian,Sedentary,Current,Regularly,5.1,5,2.4,6.1,Not Recorded,4.1
+S0277,P0234,2020-08-02,Vegetarian,Light,Former,Occasionally,8.3,2,2.9,5.8,Heart Disease,3.0
+S0278,P0218,2020-08-06,Non-Vegetarian,Sedentary,Never,Never,5.3,1,1.3,9.7,Diabetes,1.6
+S0279,P0144,2022-10-08,Vegan,Very Active,Current,Regularly,5.1,5,1.3,1.9,Cancer,3.2
+S0280,P0224,2020-02-19,Vegan,Sedentary,Former,Occasionally,8.9,10,1.4,6.0,Heart Disease,3.3
+S0281,P0010,2023-03-23,Vegan,Light,Never,Never,7.3,2,1.1,10.9,Diabetes,2.8
+S0282,P0776,2021-10-25,Vegetarian,Light,Former,Regularly,7.6,8,1.5,3.1,Stroke,5.4
+S0283,P0978,2020-03-06,Non-Vegetarian,Sedentary,Current,Regularly,4.5,1,3.7,10.8,Diabetes,3.4
+S0284,P0938,2024-03-27,Vegan,Active,Current,Occasionally,5.9,10,1.2,8.7,Heart Disease,4.0
+S0285,P0916,2022-10-02,Non-Vegetarian,Sedentary,Current,Regularly,9.6,1,1.8,1.5,Stroke,1.9
+S0286,P0754,2024-09-21,Non-Vegetarian,Moderate,Never,Never,9.7,10,3.9,5.0,Diabetes,3.1
+S0287,P0334,2020-05-19,Vegetarian,Moderate,Current,Occasionally,8.3,7,2.1,2.3,Hypertension,3.7
+S0288,P0077,2024-07-17,High Protein,Moderate,Never,Never,9.3,1,1.7,2.4,Not Recorded,1.5
+S0289,P0886,2023-04-16,Non-Vegetarian,Moderate,Never,Occasionally,6.7,7,1.9,8.0,Hypertension,2.9
+S0290,P0425,2021-11-22,Non-Vegetarian,Light,Current,Never,7.4,6,1.7,5.2,Stroke,4.4
+S0291,P0285,2021-02-14,Non-Vegetarian,Very Active,Never,Regularly,9.7,9,2.0,6.5,Stroke,3.8
+S0292,P0105,2022-03-13,Non-Vegetarian,Active,Former,Occasionally,4.2,1,1.1,8.8,Heart Disease,3.1
+S0293,P0401,2022-01-12,Vegetarian,Sedentary,Never,Regularly,5.4,9,1.8,8.0,Cancer,4.0
+S0294,P0736,2021-08-17,Diabetic Diet,Moderate,Current,Never,7.1,6,1.2,6.5,Stroke,4.4
+S0295,P0003,2020-07-13,Diabetic Diet,Moderate,Never,Regularly,4.1,10,2.6,11.2,Diabetes,4.8
+S0296,P0115,2024-10-10,Diabetic Diet,Moderate,Never,Occasionally,8.5,7,3.9,2.3,Stroke,4.9
+S0297,P0926,2022-08-03,Diabetic Diet,Moderate,Never,Occasionally,9.5,10,2.2,10.7,Stroke,4.3
+S0298,P0930,2022-11-21,High Protein,Moderate,Never,Regularly,8.0,3,2.8,5.7,Heart Disease,3.3
+S0299,P0572,2024-08-30,High Protein,Active,Never,Never,9.3,9,1.4,1.0,Not Recorded,5.5
+S0300,P0233,2022-02-24,High Protein,Moderate,Never,Occasionally,4.5,8,2.5,9.3,Diabetes,3.6
+S0301,P0987,2023-12-26,High Protein,Active,Never,Regularly,5.7,5,3.7,11.3,Cancer,2.8
+S0302,P0373,2023-04-03,Vegan,Moderate,Never,Regularly,5.3,6,3.9,1.5,Stroke,5.3
+S0303,P0737,2023-04-08,Vegan,Moderate,Former,Never,9.4,10,3.9,5.7,Cancer,6.1
+S0304,P0608,2021-06-04,Non-Vegetarian,Active,Current,Never,8.9,3,1.1,9.6,Diabetes,3.2
+S0305,P0332,2020-04-26,High Protein,Very Active,Never,Occasionally,7.1,10,3.1,8.3,Heart Disease,4.1
+S0306,P0007,2022-06-19,Vegan,Sedentary,Former,Never,4.9,1,3.4,1.1,Hypertension,1.9
+S0307,P0938,2021-02-18,High Protein,Sedentary,Never,Occasionally,5.0,6,3.2,6.0,Hypertension,3.8
+S0308,P0355,2021-09-04,Vegetarian,Active,Former,Occasionally,7.3,3,3.0,2.1,Hypertension,4.2
+S0309,P0563,2021-07-03,Low Sodium,Light,Current,Never,7.7,8,2.3,7.7,Hypertension,3.9
+S0310,P0926,2020-07-30,Vegetarian,Very Active,Never,Regularly,8.5,10,2.3,8.3,Cancer,5.2
+S0311,P0063,2024-05-19,Diabetic Diet,Moderate,Former,Occasionally,9.7,7,3.2,10.2,Heart Disease,2.6
+S0312,P0365,2022-02-22,Non-Vegetarian,Moderate,Never,Regularly,5.6,7,1.8,4.9,Stroke,4.6
+S0313,P0966,2021-09-18,Non-Vegetarian,Very Active,Current,Regularly,7.9,2,1.5,6.2,Diabetes,4.0
+S0314,P0443,2020-09-02,Vegetarian,Light,Current,Occasionally,7.5,10,2.9,9.4,Diabetes,4.0
+S0315,P0157,2021-10-22,High Protein,Moderate,Never,Never,5.4,5,1.7,11.3,Stroke,4.4
+S0316,P0578,2020-08-29,Low Sodium,Sedentary,Current,Regularly,8.6,9,1.1,4.8,Not Recorded,4.0
+S0317,P0903,2020-03-28,Vegan,Light,Never,Occasionally,8.9,4,2.5,10.8,Stroke,3.7
+S0318,P0576,2022-12-15,Vegan,Sedentary,Never,Regularly,5.3,9,2.3,6.2,Heart Disease,3.8
+S0319,P0067,2023-04-06,High Protein,Sedentary,Current,Never,4.9,10,2.0,10.3,Diabetes,6.1
+S0320,P0497,2021-08-23,Vegan,Moderate,Current,Occasionally,6.7,10,1.1,5.8,Diabetes,5.5
+S0321,P0445,2022-08-22,Non-Vegetarian,Very Active,Current,Occasionally,5.5,5,1.7,9.5,Stroke,3.8
+S0322,P0508,2022-05-19,Low Sodium,Moderate,Current,Occasionally,8.5,6,2.9,7.2,Hypertension,3.2
+S0323,P0224,2020-12-08,Vegan,Light,Former,Never,5.4,7,1.6,10.5,Not Recorded,5.2
+S0324,P0335,2022-04-17,Diabetic Diet,Moderate,Current,Never,7.4,2,3.8,3.9,Stroke,4.1
+S0325,P0460,2022-03-24,Low Sodium,Light,Never,Regularly,5.8,4,3.3,5.9,Stroke,2.1
+S0326,P0442,2020-03-09,Vegan,Sedentary,Current,Never,4.5,9,2.4,1.1,Stroke,5.7
+S0327,P0768,2021-05-07,Diabetic Diet,Moderate,Current,Regularly,5.1,5,1.6,3.7,Diabetes,3.2
+S0328,P0270,2021-01-29,Vegan,Sedentary,Never,Occasionally,5.3,2,3.6,6.3,Diabetes,1.8
+S0329,P0128,2020-05-13,Vegetarian,Moderate,Former,Occasionally,8.5,7,3.8,2.9,Heart Disease,2.8
+S0330,P0908,2024-06-08,Non-Vegetarian,Moderate,Former,Never,5.5,4,1.8,11.6,Cancer,3.7
+S0331,P0960,2021-02-01,Vegetarian,Sedentary,Former,Regularly,9.2,7,2.6,7.5,Heart Disease,3.6
+S0332,P0020,2020-01-29,Low Sodium,Very Active,Current,Occasionally,5.4,7,1.7,3.1,Diabetes,4.9
+S0333,P0520,2024-02-15,Vegetarian,Active,Former,Occasionally,7.3,5,1.0,6.8,Diabetes,3.1
+S0334,P0636,2020-03-18,High Protein,Light,Former,Occasionally,9.4,5,3.8,9.9,Hypertension,3.1
+S0335,P0068,2022-08-15,Non-Vegetarian,Moderate,Current,Occasionally,7.2,9,1.1,11.3,Not Recorded,3.8
+S0336,P0855,2021-02-16,Vegetarian,Moderate,Current,Never,5.3,8,3.1,6.7,Hypertension,5.8
+S0337,P0604,2024-02-20,Non-Vegetarian,Very Active,Current,Never,9.5,8,1.9,1.1,Hypertension,4.8
+S0338,P0807,2024-02-21,Non-Vegetarian,Moderate,Current,Never,8.7,1,3.0,5.4,Heart Disease,2.5
+S0339,P0489,2021-02-08,Low Sodium,Active,Current,Never,5.5,7,1.6,3.6,Stroke,3.6
+S0340,P0166,2023-07-25,Diabetic Diet,Very Active,Never,Regularly,7.9,8,1.2,4.8,Hypertension,5.5
+S0341,P0548,2021-05-25,Vegetarian,Light,Never,Never,5.1,10,2.2,1.7,Diabetes,6.0
+S0342,P0936,2024-01-26,Diabetic Diet,Very Active,Former,Occasionally,5.5,4,1.0,6.6,Cancer,3.0
+S0343,P0424,2023-11-16,High Protein,Moderate,Current,Regularly,10.0,10,1.2,4.7,Diabetes,4.4
+S0344,P0550,2020-06-01,Non-Vegetarian,Very Active,Current,Regularly,7.5,4,1.7,7.7,Hypertension,3.0
+S0345,P0650,2023-03-07,Non-Vegetarian,Sedentary,Current,Never,7.9,10,3.9,9.7,Heart Disease,4.4
+S0346,P0357,2021-05-26,Low Sodium,Moderate,Never,Occasionally,4.6,9,2.8,9.0,Hypertension,5.1
+S0347,P0308,2024-07-25,Low Sodium,Active,Never,Regularly,4.3,3,1.3,5.7,Stroke,2.5
+S0348,P0712,2022-03-07,Diabetic Diet,Very Active,Never,Never,5.4,3,3.0,4.1,Heart Disease,2.0
+S0349,P0080,2024-10-04,Non-Vegetarian,Very Active,Never,Occasionally,10.0,1,1.9,2.2,Hypertension,1.1
+S0350,P0430,2020-09-19,Vegan,Very Active,Never,Never,9.9,1,2.5,5.4,Hypertension,0.9
+S0351,P0436,2023-12-09,Vegetarian,Active,Never,Never,7.3,8,3.4,6.1,Heart Disease,5.9
+S0352,P0193,2023-06-05,High Protein,Moderate,Current,Never,8.2,1,3.1,5.5,Not Recorded,3.6
+S0353,P0486,2021-08-20,Vegetarian,Active,Current,Regularly,4.3,10,1.8,3.4,Heart Disease,5.2
+S0354,P0253,2022-09-01,High Protein,Moderate,Former,Never,9.6,7,3.7,6.6,Cancer,2.9
+S0355,P0732,2022-10-12,Low Sodium,Moderate,Current,Never,6.1,4,3.1,4.0,Cancer,3.3
+S0356,P0997,2023-10-26,Low Sodium,Light,Former,Occasionally,5.4,9,1.9,10.6,Hypertension,3.8
+S0357,P0387,2020-03-17,Vegan,Light,Former,Occasionally,8.6,4,2.0,3.0,Heart Disease,4.1
+S0358,P0491,2024-07-21,Low Sodium,Light,Current,Occasionally,7.8,8,3.4,7.5,Not Recorded,3.3
+S0359,P0741,2020-01-07,Non-Vegetarian,Active,Current,Occasionally,9.5,2,1.6,2.8,Cancer,3.0
+S0360,P0840,2024-01-27,Vegetarian,Moderate,Never,Occasionally,5.3,1,1.8,7.9,Heart Disease,3.6
+S0361,P0010,2022-11-15,High Protein,Active,Former,Occasionally,9.4,10,3.6,1.2,Heart Disease,4.8
+S0362,P0940,2020-01-07,Diabetic Diet,Very Active,Never,Regularly,7.7,2,3.4,8.5,Hypertension,2.8
+S0363,P0693,2022-08-22,Vegan,Very Active,Former,Never,7.7,3,2.1,1.5,Heart Disease,1.5
+S0364,P0487,2021-09-09,Low Sodium,Active,Never,Regularly,6.7,6,1.4,1.8,Diabetes,3.6
+S0365,P0804,2021-11-29,Diabetic Diet,Sedentary,Former,Occasionally,8.0,8,2.4,6.8,Stroke,5.1
+S0366,P0007,2024-05-14,Vegetarian,Active,Former,Never,4.7,5,2.2,11.7,Stroke,4.3
+S0367,P0082,2022-06-21,Diabetic Diet,Active,Never,Regularly,8.0,2,1.5,4.2,Cancer,1.6
+S0368,P0094,2022-11-11,Vegetarian,Moderate,Never,Never,7.6,7,3.3,10.9,Heart Disease,4.7
+S0369,P0341,2024-09-30,Vegan,Moderate,Former,Never,9.9,10,2.2,3.1,Hypertension,4.0
+S0370,P0892,2022-12-10,Low Sodium,Light,Current,Occasionally,4.1,7,2.8,7.5,Heart Disease,3.9
+S0371,P0560,2023-12-13,High Protein,Sedentary,Current,Occasionally,6.4,10,3.3,6.7,Diabetes,5.9
+S0372,P0198,2022-05-08,Non-Vegetarian,Moderate,Current,Occasionally,4.6,5,1.8,2.2,Stroke,4.5
+S0373,P0247,2024-11-09,Diabetic Diet,Very Active,Never,Never,4.7,7,1.5,9.2,Not Recorded,4.9
+S0374,P0705,2021-08-19,Vegan,Light,Never,Regularly,9.3,4,1.5,9.7,Cancer,3.1
+S0375,P0626,2023-05-06,Vegetarian,Sedentary,Former,Never,6.0,6,2.0,5.3,Not Recorded,3.9
+S0376,P0391,2023-08-05,Non-Vegetarian,Active,Former,Occasionally,4.8,8,3.6,11.7,Heart Disease,4.2
+S0377,P0989,2024-05-31,Vegetarian,Moderate,Never,Never,7.9,2,2.2,6.0,Heart Disease,2.1
+S0378,P0673,2023-11-20,High Protein,Light,Current,Never,7.6,8,3.2,2.5,Not Recorded,5.3
+S0379,P0604,2022-05-13,Diabetic Diet,Moderate,Former,Occasionally,6.9,7,2.7,2.3,Hypertension,4.1
+S0380,P0271,2023-10-04,Vegetarian,Light,Current,Regularly,9.0,1,2.9,8.6,Cancer,1.4
+S0381,P0142,2022-02-11,Low Sodium,Active,Former,Regularly,7.4,4,1.8,2.3,Stroke,3.9
+S0382,P0560,2022-12-02,Diabetic Diet,Very Active,Current,Regularly,6.3,7,2.2,10.6,Not Recorded,3.6
+S0383,P0935,2020-06-10,Vegan,Sedentary,Current,Regularly,7.1,8,1.7,7.4,Stroke,3.7
+S0384,P0289,2024-06-05,Vegan,Moderate,Former,Occasionally,5.7,10,1.6,1.6,Hypertension,4.0
+S0385,P0155,2022-09-10,Low Sodium,Active,Never,Never,5.8,6,2.8,3.8,Stroke,3.7
+S0386,P0057,2022-07-23,Vegan,Sedentary,Current,Never,7.3,3,2.8,11.2,Heart Disease,2.3
+S0387,P0573,2024-12-11,Vegetarian,Light,Former,Occasionally,5.4,1,2.6,7.6,Stroke,2.9
+S0388,P0668,2023-08-17,Vegan,Very Active,Former,Occasionally,8.1,2,2.4,10.8,Heart Disease,1.0
+S0389,P0670,2023-10-08,Low Sodium,Light,Current,Regularly,4.2,6,1.5,4.5,Heart Disease,3.5
+S0390,P0490,2023-11-17,Vegan,Active,Never,Never,9.6,10,3.3,6.3,Heart Disease,6.1
+S0391,P0417,2024-02-06,Diabetic Diet,Very Active,Former,Never,7.1,2,2.2,3.6,Hypertension,1.7
+S0392,P0123,2021-05-10,Vegetarian,Light,Never,Regularly,6.4,9,3.4,2.4,Stroke,5.8
+S0393,P0625,2021-06-01,Diabetic Diet,Active,Former,Occasionally,7.1,10,2.7,6.0,Cancer,4.5
+S0394,P0979,2024-07-02,Non-Vegetarian,Moderate,Current,Regularly,6.4,4,2.0,2.1,Diabetes,2.7
+S0395,P0554,2023-08-28,Vegetarian,Sedentary,Current,Never,6.3,8,3.6,7.8,Cancer,3.3
+S0396,P0025,2024-06-05,High Protein,Very Active,Never,Never,5.0,9,2.1,10.4,Cancer,3.7
+S0397,P0538,2022-05-23,Low Sodium,Active,Current,Never,5.7,1,1.1,1.9,Hypertension,2.2
+S0398,P0324,2020-09-29,Vegan,Sedentary,Former,Never,5.1,4,3.8,8.0,Cancer,4.5
+S0399,P0149,2022-08-04,Diabetic Diet,Very Active,Former,Never,8.1,9,3.0,2.9,Heart Disease,5.2
+S0400,P0248,2021-04-08,Non-Vegetarian,Moderate,Former,Regularly,8.5,10,1.9,2.7,Diabetes,3.9
+S0401,P0459,2022-03-17,Diabetic Diet,Sedentary,Former,Regularly,5.6,9,3.0,2.9,Not Recorded,6.0
+S0402,P0067,2020-01-29,Non-Vegetarian,Sedentary,Current,Occasionally,4.3,6,1.2,8.2,Heart Disease,4.2
+S0403,P0378,2024-08-19,Non-Vegetarian,Light,Former,Regularly,8.0,4,4.0,5.1,Cancer,3.5
+S0404,P0838,2023-09-11,Vegetarian,Light,Current,Occasionally,6.6,5,3.2,5.5,Stroke,2.4
+S0405,P0054,2020-06-04,Low Sodium,Very Active,Current,Never,6.6,3,3.1,6.6,Not Recorded,2.5
+S0406,P0848,2021-11-14,Non-Vegetarian,Moderate,Current,Occasionally,9.4,2,3.5,4.8,Stroke,2.8
+S0407,P0685,2024-11-03,Diabetic Diet,Sedentary,Former,Regularly,4.8,7,4.0,1.9,Hypertension,6.1
+S0408,P0815,2021-11-13,Vegetarian,Light,Current,Occasionally,5.7,9,3.3,6.1,Cancer,5.7
+S0409,P0325,2020-02-07,Vegan,Very Active,Never,Never,4.5,10,1.8,9.3,Stroke,6.7
+S0410,P0360,2020-06-08,Non-Vegetarian,Sedentary,Former,Regularly,8.6,6,1.1,7.9,Heart Disease,3.3
+S0411,P0740,2021-12-15,Low Sodium,Active,Never,Regularly,4.6,2,2.3,4.6,Diabetes,4.5
+S0412,P0388,2021-09-25,Non-Vegetarian,Very Active,Former,Occasionally,4.7,4,3.7,9.3,Not Recorded,3.9
+S0413,P0018,2020-05-05,Low Sodium,Light,Current,Never,8.1,1,1.3,4.9,Diabetes,1.4
+S0414,P0902,2024-10-10,Vegan,Light,Current,Never,7.4,8,3.5,3.6,Cancer,3.6
+S0415,P0163,2024-12-07,Diabetic Diet,Light,Never,Occasionally,9.7,4,3.0,9.5,Cancer,3.5
+S0416,P0392,2024-08-04,Non-Vegetarian,Very Active,Former,Regularly,9.6,6,2.5,5.2,Cancer,4.1
+S0417,P0830,2021-04-14,Low Sodium,Light,Current,Regularly,7.3,8,3.3,3.3,Diabetes,3.6
+S0418,P0553,2022-10-30,Low Sodium,Moderate,Former,Regularly,8.1,10,2.3,11.1,Not Recorded,3.6
+S0419,P0494,2021-01-03,High Protein,Very Active,Never,Regularly,8.1,1,2.3,3.2,Stroke,2.4
+S0420,P0834,2022-01-10,High Protein,Very Active,Current,Regularly,7.4,2,1.9,9.3,Stroke,2.8
+S0421,P0350,2024-11-14,Diabetic Diet,Light,Current,Occasionally,9.0,1,3.0,5.1,Heart Disease,2.8
+S0422,P0459,2020-07-22,Low Sodium,Very Active,Former,Occasionally,9.4,1,2.6,10.0,Diabetes,3.2
+S0423,P0136,2020-03-11,Diabetic Diet,Moderate,Current,Never,7.3,10,1.1,5.4,Not Recorded,3.6
+S0424,P0214,2023-04-04,Vegetarian,Active,Former,Regularly,9.3,1,1.8,12.0,Hypertension,3.4
+S0425,P0645,2024-06-14,Vegan,Moderate,Never,Regularly,5.0,10,2.4,8.0,Not Recorded,4.4
+S0426,P0640,2024-03-13,High Protein,Sedentary,Never,Never,4.5,8,1.5,9.3,Heart Disease,5.1
+S0427,P0994,2023-08-22,Vegetarian,Active,Current,Regularly,9.5,8,1.8,2.4,Heart Disease,4.3
+S0428,P0402,2022-04-30,High Protein,Active,Former,Occasionally,9.9,2,1.2,1.3,Stroke,2.9
+S0429,P0350,2022-05-10,Vegan,Light,Current,Regularly,5.3,10,1.1,3.7,Stroke,4.5
+S0430,P0755,2022-03-02,Vegetarian,Very Active,Never,Never,4.1,4,1.3,2.7,Not Recorded,2.4
+S0431,P0303,2020-05-22,High Protein,Active,Former,Regularly,4.4,1,3.1,3.3,Diabetes,4.3
+S0432,P0152,2023-02-13,High Protein,Light,Never,Occasionally,6.3,9,2.5,3.3,Cancer,5.8
+S0433,P0288,2022-08-29,Vegetarian,Sedentary,Former,Never,9.0,7,3.4,1.7,Heart Disease,3.1
+S0434,P0545,2024-12-18,Low Sodium,Light,Never,Occasionally,6.9,4,1.4,2.3,Diabetes,3.2
+S0435,P0516,2023-09-15,Vegan,Active,Current,Regularly,5.0,8,3.2,9.0,Stroke,5.2
+S0436,P0786,2022-03-11,Vegan,Active,Current,Regularly,6.7,2,2.3,4.6,Stroke,3.5
+S0437,P0607,2020-02-13,Non-Vegetarian,Light,Former,Regularly,6.7,6,2.4,9.0,Stroke,3.6
+S0438,P0787,2022-09-28,Low Sodium,Sedentary,Never,Regularly,8.5,10,3.3,8.9,Not Recorded,6.1
+S0439,P0542,2021-08-01,Low Sodium,Active,Former,Never,8.5,4,1.7,1.5,Diabetes,4.3
+S0440,P0271,2024-12-01,Non-Vegetarian,Sedentary,Former,Regularly,5.9,5,3.5,2.9,Heart Disease,3.0
+S0441,P0976,2024-04-24,Diabetic Diet,Moderate,Former,Occasionally,4.0,1,2.3,3.2,Stroke,2.0
+S0442,P0729,2020-07-02,Diabetic Diet,Light,Current,Never,6.6,10,2.0,2.1,Hypertension,4.6
+S0443,P0358,2022-11-04,Non-Vegetarian,Sedentary,Former,Never,4.3,4,3.9,11.5,Stroke,4.9
+S0444,P0929,2020-04-18,High Protein,Moderate,Current,Regularly,9.2,4,4.0,1.1,Stroke,3.0
+S0445,P0081,2020-08-07,Non-Vegetarian,Moderate,Current,Never,8.3,9,1.9,8.7,Hypertension,5.7
+S0446,P0849,2024-05-14,Diabetic Diet,Active,Never,Never,6.4,1,1.3,5.9,Stroke,2.0
+S0447,P0544,2020-07-13,High Protein,Active,Former,Occasionally,7.1,7,3.9,11.0,Hypertension,2.7
+S0448,P0496,2021-02-17,High Protein,Active,Never,Never,6.0,2,1.0,9.4,Heart Disease,4.2
+S0449,P0281,2022-05-08,High Protein,Moderate,Never,Occasionally,6.5,9,2.4,3.6,Not Recorded,5.3
+S0450,P0197,2023-07-26,Diabetic Diet,Moderate,Never,Occasionally,6.6,5,1.5,6.1,Heart Disease,3.9
+S0451,P0712,2022-10-03,High Protein,Active,Never,Regularly,7.5,9,3.5,5.1,Heart Disease,4.9
+S0452,P0998,2023-09-30,High Protein,Light,Current,Occasionally,4.2,7,3.2,1.3,Cancer,5.4
+S0453,P0662,2020-05-06,High Protein,Active,Current,Never,9.3,1,2.1,12.0,Diabetes,1.5
+S0454,P0684,2023-07-16,High Protein,Light,Never,Never,7.7,10,1.2,4.4,Heart Disease,4.6
+S0455,P0078,2023-12-08,Vegetarian,Moderate,Current,Regularly,6.0,3,2.8,8.8,Stroke,3.5
+S0456,P0793,2021-08-19,Vegetarian,Active,Never,Regularly,5.4,4,3.4,8.5,Diabetes,4.5
+S0457,P0522,2020-06-27,Vegan,Active,Former,Never,5.1,7,3.0,9.7,Hypertension,5.3
+S0458,P0060,2021-12-20,Vegetarian,Very Active,Never,Occasionally,9.8,1,3.8,4.0,Not Recorded,2.1
+S0459,P0541,2020-05-05,High Protein,Very Active,Former,Occasionally,6.4,4,2.8,11.1,Hypertension,2.9
+S0460,P0719,2021-06-17,Vegetarian,Active,Former,Occasionally,6.9,5,1.4,9.8,Heart Disease,3.0
+S0461,P0293,2022-10-20,Vegan,Light,Current,Regularly,5.4,5,1.6,5.3,Hypertension,4.3
+S0462,P0737,2023-07-31,Non-Vegetarian,Very Active,Former,Never,7.1,5,2.3,2.9,Stroke,2.2
+S0463,P0272,2022-12-13,Non-Vegetarian,Active,Never,Occasionally,4.2,10,2.4,3.3,Diabetes,5.1
+S0464,P0687,2024-04-22,Low Sodium,Active,Former,Occasionally,6.0,3,1.7,1.1,Diabetes,2.0
+S0465,P0259,2021-06-19,Diabetic Diet,Active,Former,Regularly,6.7,10,1.5,9.5,Cancer,6.3
+S0466,P0818,2021-11-09,Vegetarian,Active,Current,Never,9.1,7,1.2,5.1,Heart Disease,3.5
+S0467,P0148,2023-07-12,Low Sodium,Moderate,Former,Occasionally,5.5,2,2.9,1.3,Stroke,3.6
+S0468,P0825,2024-12-16,Diabetic Diet,Moderate,Current,Occasionally,4.0,6,3.1,11.5,Heart Disease,3.1
+S0469,P0531,2021-09-02,Vegetarian,Light,Current,Regularly,6.5,7,1.7,3.0,Heart Disease,4.4
+S0470,P0202,2021-12-18,Low Sodium,Moderate,Current,Never,7.0,1,2.9,10.6,Hypertension,3.2
+S0471,P0977,2024-07-03,Low Sodium,Very Active,Never,Occasionally,6.2,5,3.6,8.3,Cancer,3.1
+S0472,P0717,2024-08-26,Vegan,Moderate,Former,Never,5.9,4,3.4,2.1,Stroke,3.5
+S0473,P0103,2021-08-22,High Protein,Active,Never,Regularly,7.9,10,2.9,8.5,Diabetes,3.5
+S0474,P0668,2021-04-26,Vegan,Very Active,Former,Occasionally,9.0,3,2.7,10.8,Diabetes,2.6
+S0475,P0139,2024-12-20,Diabetic Diet,Active,Current,Never,4.8,2,3.7,5.2,Not Recorded,3.1
+S0476,P0005,2024-09-02,Low Sodium,Sedentary,Current,Occasionally,5.2,6,1.8,6.4,Cancer,5.3
+S0477,P0197,2020-02-28,Low Sodium,Very Active,Current,Never,9.5,1,1.5,8.0,Heart Disease,0.4
+S0478,P0783,2022-03-07,Vegan,Very Active,Current,Occasionally,9.0,5,1.1,8.6,Hypertension,3.5
+S0479,P0842,2022-05-01,High Protein,Moderate,Current,Occasionally,6.5,8,3.9,6.8,Hypertension,4.1
+S0480,P0430,2020-12-31,Diabetic Diet,Sedentary,Never,Never,7.3,4,1.0,7.4,Diabetes,2.9
+S0481,P0524,2020-01-28,Vegetarian,Light,Never,Never,9.2,2,2.0,3.1,Not Recorded,3.1
+S0482,P0537,2024-02-16,Diabetic Diet,Light,Current,Regularly,7.3,3,3.5,2.7,Hypertension,2.6
+S0483,P0880,2023-01-15,Vegetarian,Active,Current,Regularly,6.7,1,1.5,2.8,Stroke,1.1
+S0484,P0401,2020-12-08,Vegetarian,Moderate,Former,Never,6.8,10,2.0,11.8,Diabetes,6.5
+S0485,P0003,2024-09-13,High Protein,Light,Former,Regularly,10.0,10,1.4,8.3,Stroke,3.2
+S0486,P0159,2023-09-18,Low Sodium,Active,Never,Occasionally,5.8,10,2.6,10.4,Cancer,6.3
+S0487,P0206,2023-02-19,Low Sodium,Very Active,Former,Regularly,5.0,10,3.0,7.8,Cancer,6.6
+S0488,P0790,2024-05-03,High Protein,Light,Never,Occasionally,4.5,10,2.1,6.8,Cancer,5.9
+S0489,P0528,2023-08-23,Non-Vegetarian,Moderate,Former,Regularly,9.1,8,1.6,6.7,Not Recorded,3.0
+S0490,P0615,2020-02-24,Vegan,Moderate,Current,Occasionally,9.3,2,2.1,1.2,Stroke,1.0
+S0491,P0737,2023-04-13,Low Sodium,Sedentary,Current,Regularly,7.5,3,1.9,5.7,Not Recorded,1.7
+S0492,P0044,2021-01-18,Diabetic Diet,Very Active,Current,Regularly,7.8,6,3.0,8.6,Cancer,2.7
+S0493,P0083,2024-07-16,Vegetarian,Very Active,Current,Never,9.1,6,2.4,2.8,Cancer,4.7
+S0494,P0757,2022-09-17,Vegan,Very Active,Former,Never,8.7,6,3.5,7.3,Hypertension,3.0
+S0495,P0530,2022-03-25,Vegan,Very Active,Never,Occasionally,5.1,7,3.0,11.9,Diabetes,5.8
+S0496,P0468,2024-06-30,Vegetarian,Sedentary,Current,Occasionally,7.8,9,1.9,3.3,Stroke,3.2
+S0497,P0674,2023-06-17,Non-Vegetarian,Moderate,Former,Regularly,6.7,6,3.3,10.6,Heart Disease,4.5
+S0498,P0275,2022-05-19,Low Sodium,Sedentary,Never,Never,4.1,9,2.0,8.2,Diabetes,5.9
+S0499,P0157,2021-07-13,High Protein,Light,Former,Regularly,8.7,3,2.9,8.5,Heart Disease,2.3
+S0500,P0354,2020-08-25,Low Sodium,Sedentary,Former,Regularly,4.0,1,2.3,2.5,Stroke,4.4
+S0501,P0962,2022-01-06,Diabetic Diet,Active,Never,Occasionally,8.7,5,2.6,6.3,Heart Disease,1.9
+S0502,P0056,2023-11-06,Low Sodium,Light,Former,Occasionally,5.5,7,1.4,6.9,Diabetes,5.7
+S0503,P0059,2020-03-16,High Protein,Active,Never,Occasionally,4.6,10,2.9,4.4,Stroke,6.4
+S0504,P0911,2024-05-05,Non-Vegetarian,Sedentary,Current,Never,7.0,2,1.5,1.2,Not Recorded,3.7
+S0505,P0220,2024-05-10,Diabetic Diet,Very Active,Current,Never,9.3,8,3.8,10.3,Heart Disease,3.9
+S0506,P0366,2021-12-11,Non-Vegetarian,Moderate,Current,Occasionally,9.7,6,2.7,11.3,Not Recorded,2.9
+S0507,P0781,2022-02-26,Vegan,Very Active,Former,Regularly,4.1,6,1.5,5.4,Not Recorded,5.8
+S0508,P0056,2020-12-25,Vegan,Moderate,Former,Occasionally,4.7,8,2.9,4.7,Hypertension,3.6
+S0509,P0358,2020-10-06,Low Sodium,Moderate,Current,Regularly,5.7,4,3.9,4.1,Heart Disease,3.9
+S0510,P0716,2021-09-29,Vegan,Sedentary,Former,Regularly,5.7,1,3.2,3.3,Hypertension,1.5
+S0511,P0343,2023-08-21,Vegetarian,Sedentary,Current,Never,4.2,8,2.8,8.1,Hypertension,5.4
+S0512,P0373,2023-09-03,Low Sodium,Moderate,Former,Regularly,7.9,9,1.8,3.0,Not Recorded,5.7
+S0513,P0954,2023-08-19,Non-Vegetarian,Moderate,Never,Regularly,8.0,2,3.0,6.1,Heart Disease,1.7
+S0514,P0111,2024-01-01,High Protein,Active,Former,Regularly,4.5,2,3.4,4.2,Hypertension,1.7
+S0515,P0639,2020-01-06,Low Sodium,Very Active,Former,Regularly,4.3,7,1.5,2.1,Cancer,4.0
+S0516,P0278,2022-08-21,Vegan,Very Active,Never,Regularly,8.1,4,1.9,6.3,Stroke,3.3
+S0517,P0518,2022-05-05,Vegetarian,Active,Current,Regularly,7.2,9,1.3,11.1,Stroke,3.9
+S0518,P0991,2024-01-29,Vegan,Very Active,Current,Never,8.8,8,2.6,3.1,Not Recorded,3.8
+S0519,P0069,2023-11-22,Diabetic Diet,Very Active,Current,Never,7.8,7,2.9,1.3,Cancer,3.0
+S0520,P0430,2020-02-10,Vegan,Moderate,Never,Never,8.0,4,1.9,2.5,Stroke,2.0
+S0521,P0345,2023-06-26,Vegan,Very Active,Former,Occasionally,8.5,9,2.7,5.1,Diabetes,3.9
+S0522,P0036,2022-10-12,Low Sodium,Light,Former,Never,6.5,3,1.3,6.7,Stroke,1.9
+S0523,P0112,2020-12-16,High Protein,Light,Current,Occasionally,6.1,4,2.0,8.9,Hypertension,4.7
+S0524,P0058,2024-03-14,Non-Vegetarian,Moderate,Former,Occasionally,8.9,3,3.5,1.9,Diabetes,3.2
+S0525,P0477,2021-07-06,Non-Vegetarian,Moderate,Never,Occasionally,10.0,7,2.8,6.7,Heart Disease,4.5
+S0526,P0158,2021-02-24,Vegetarian,Active,Former,Regularly,4.8,4,3.7,1.4,Not Recorded,4.3
+S0527,P0800,2023-07-16,Diabetic Diet,Active,Never,Occasionally,4.3,2,1.8,3.3,Stroke,2.9
+S0528,P0990,2024-12-20,High Protein,Active,Never,Never,4.0,7,3.2,5.4,Diabetes,5.2
+S0529,P0561,2023-09-21,Diabetic Diet,Sedentary,Never,Occasionally,7.8,7,1.5,5.0,Stroke,4.3
+S0530,P0745,2021-04-11,Vegan,Sedentary,Former,Never,5.6,2,2.9,8.4,Not Recorded,3.4
+S0531,P0814,2023-09-11,Vegan,Very Active,Former,Never,4.3,6,2.2,8.0,Hypertension,5.1
+S0532,P0158,2024-12-01,Non-Vegetarian,Moderate,Never,Occasionally,6.0,4,3.8,11.3,Hypertension,4.0
+S0533,P0985,2020-08-25,Non-Vegetarian,Very Active,Never,Never,8.6,1,1.8,8.2,Not Recorded,3.3
+S0534,P0170,2021-02-06,Vegan,Sedentary,Current,Occasionally,6.8,3,1.1,5.1,Not Recorded,4.1
+S0535,P0367,2022-04-02,Non-Vegetarian,Very Active,Former,Regularly,5.3,4,2.7,6.8,Hypertension,3.2
+S0536,P0578,2024-05-12,Diabetic Diet,Moderate,Current,Occasionally,5.6,9,2.7,1.5,Cancer,4.2
+S0537,P0846,2024-11-03,Non-Vegetarian,Very Active,Never,Occasionally,6.9,6,2.9,9.1,Hypertension,5.3
+S0538,P0690,2021-08-14,Vegetarian,Moderate,Former,Occasionally,7.8,7,3.7,5.1,Diabetes,2.5
+S0539,P0423,2023-10-23,Diabetic Diet,Moderate,Former,Regularly,8.8,8,2.8,7.7,Stroke,2.7
+S0540,P0956,2022-03-23,Low Sodium,Active,Current,Regularly,7.9,1,3.1,2.8,Hypertension,1.7
+S0541,P0019,2020-05-05,Diabetic Diet,Light,Current,Never,5.1,5,2.7,10.5,Heart Disease,3.2
+S0542,P0757,2024-10-02,Non-Vegetarian,Active,Never,Occasionally,6.8,10,2.8,9.4,Diabetes,6.2
+S0543,P0051,2024-09-08,Non-Vegetarian,Very Active,Former,Never,9.9,5,1.4,2.6,Hypertension,2.0
+S0544,P0996,2024-04-06,Vegetarian,Moderate,Never,Regularly,6.5,9,3.3,8.0,Cancer,6.0
+S0545,P0609,2020-11-15,Non-Vegetarian,Moderate,Never,Never,4.8,5,1.4,8.6,Stroke,3.3
+S0546,P0133,2022-07-05,Low Sodium,Very Active,Never,Regularly,4.1,1,3.0,2.8,Stroke,1.8
+S0547,P0857,2022-09-27,Low Sodium,Sedentary,Current,Never,6.0,4,2.0,9.3,Not Recorded,3.9
+S0548,P0964,2022-09-19,Diabetic Diet,Light,Current,Occasionally,9.8,6,3.7,8.7,Cancer,2.2
+S0549,P0293,2020-04-24,Low Sodium,Very Active,Former,Occasionally,8.4,7,2.7,5.0,Heart Disease,4.8
+S0550,P0194,2020-01-01,High Protein,Active,Never,Regularly,9.4,2,1.2,3.7,Hypertension,0.7
+S0551,P0193,2020-09-06,High Protein,Moderate,Former,Occasionally,4.3,7,3.5,2.8,Diabetes,4.7
+S0552,P0203,2022-05-29,Non-Vegetarian,Very Active,Never,Occasionally,8.5,8,2.0,7.6,Not Recorded,5.4
+S0553,P0466,2021-02-04,Low Sodium,Light,Current,Occasionally,6.8,10,1.6,6.5,Diabetes,5.0
+S0554,P0170,2021-01-16,Non-Vegetarian,Very Active,Never,Never,6.6,5,2.6,9.7,Hypertension,4.0
+S0555,P0740,2020-11-30,Non-Vegetarian,Moderate,Never,Never,9.6,9,2.2,6.3,Diabetes,3.8
+S0556,P0838,2024-10-09,Vegetarian,Sedentary,Former,Occasionally,9.2,10,1.2,4.4,Hypertension,4.0
+S0557,P0831,2022-01-27,Diabetic Diet,Active,Current,Never,7.5,3,2.6,10.1,Not Recorded,1.9
+S0558,P0896,2023-11-29,High Protein,Moderate,Never,Occasionally,7.5,4,2.2,2.7,Not Recorded,2.4
+S0559,P0286,2020-08-19,Vegan,Light,Former,Regularly,5.2,4,3.5,9.0,Hypertension,5.0
+S0560,P0660,2023-04-07,Vegan,Very Active,Never,Regularly,8.3,4,3.7,11.2,Diabetes,2.9
+S0561,P0655,2024-03-04,Vegan,Moderate,Current,Occasionally,5.5,6,2.1,4.8,Not Recorded,2.8
+S0562,P0133,2021-04-05,Non-Vegetarian,Light,Never,Never,6.1,3,2.4,7.2,Diabetes,4.4
+S0563,P0516,2024-08-18,Vegan,Active,Current,Occasionally,6.6,9,1.9,8.9,Cancer,5.8
+S0564,P0561,2021-05-26,High Protein,Moderate,Current,Occasionally,8.5,3,3.6,1.5,Stroke,1.5
+S0565,P0143,2022-07-27,High Protein,Sedentary,Current,Never,7.4,7,2.0,2.4,Stroke,4.6
+S0566,P0724,2021-06-25,High Protein,Sedentary,Never,Regularly,8.8,6,3.0,10.8,Cancer,3.9
+S0567,P0311,2020-05-26,Non-Vegetarian,Active,Current,Occasionally,8.4,6,2.3,10.9,Not Recorded,2.7
+S0568,P0848,2021-06-27,Vegetarian,Moderate,Current,Occasionally,8.7,1,1.9,1.4,Hypertension,3.4
+S0569,P0296,2024-09-21,Vegan,Light,Current,Never,8.9,7,1.1,4.5,Stroke,2.8
+S0570,P0069,2021-08-27,Non-Vegetarian,Moderate,Never,Regularly,4.8,4,3.0,10.8,Hypertension,3.5
+S0571,P0863,2023-12-27,Vegan,Light,Never,Never,4.4,8,2.8,4.7,Heart Disease,4.0
+S0572,P0634,2024-02-18,Vegan,Light,Current,Never,5.5,9,3.2,3.0,Cancer,6.3
+S0573,P0283,2023-04-16,Diabetic Diet,Moderate,Former,Regularly,8.4,3,2.4,5.8,Stroke,3.5
+S0574,P0424,2023-07-08,Non-Vegetarian,Sedentary,Former,Regularly,5.7,7,3.2,6.1,Diabetes,3.4
+S0575,P0112,2020-10-03,Vegan,Moderate,Current,Never,8.4,1,2.1,7.7,Cancer,2.8
+S0576,P0494,2021-09-21,High Protein,Very Active,Current,Never,4.6,3,1.1,3.8,Diabetes,4.2
+S0577,P0064,2022-06-18,Non-Vegetarian,Light,Current,Never,7.9,1,3.2,9.9,Not Recorded,3.1
+S0578,P0616,2021-03-01,Vegetarian,Active,Former,Never,10.0,3,3.7,1.9,Diabetes,1.7
+S0579,P0282,2023-11-03,Non-Vegetarian,Sedentary,Never,Occasionally,6.8,1,2.1,1.1,Diabetes,3.0
+S0580,P0563,2021-10-10,Vegetarian,Active,Former,Never,8.4,6,3.3,5.9,Cancer,3.7
+S0581,P0234,2021-12-08,Vegetarian,Moderate,Former,Never,5.6,2,2.7,2.3,Stroke,2.3
+S0582,P0702,2020-11-15,Vegetarian,Moderate,Never,Regularly,9.6,3,2.2,2.2,Cancer,2.4
+S0583,P0445,2020-12-22,High Protein,Active,Never,Occasionally,4.7,2,1.6,5.1,Hypertension,4.4
+S0584,P0663,2024-10-21,Diabetic Diet,Moderate,Never,Regularly,4.7,5,1.8,8.7,Heart Disease,3.7
+S0585,P0125,2024-10-05,High Protein,Sedentary,Former,Never,9.7,3,2.5,1.8,Hypertension,2.0
+S0586,P0033,2023-01-22,High Protein,Moderate,Former,Regularly,6.6,1,3.2,4.3,Diabetes,1.9
+S0587,P0036,2024-02-23,Low Sodium,Active,Current,Regularly,7.1,9,1.4,9.4,Hypertension,5.4
+S0588,P0016,2023-04-07,High Protein,Very Active,Current,Never,6.4,4,3.3,10.2,Not Recorded,2.2
+S0589,P0276,2024-05-01,Vegetarian,Sedentary,Current,Regularly,9.7,2,3.0,2.3,Stroke,2.8
+S0590,P0811,2023-04-17,Non-Vegetarian,Light,Current,Regularly,6.7,10,2.3,10.9,Stroke,5.8
+S0591,P0926,2021-06-10,Low Sodium,Light,Former,Occasionally,6.0,2,2.9,4.3,Cancer,3.2
+S0592,P0661,2020-12-21,Diabetic Diet,Light,Current,Regularly,4.9,1,2.3,7.5,Heart Disease,2.6
+S0593,P0900,2020-06-19,Vegetarian,Moderate,Never,Never,9.4,7,2.7,9.0,Stroke,3.9
+S0594,P0020,2024-02-16,Diabetic Diet,Active,Former,Occasionally,4.9,8,2.9,3.6,Heart Disease,4.2
+S0595,P0506,2020-01-07,Low Sodium,Light,Former,Never,6.8,8,2.5,9.7,Stroke,3.2
+S0596,P0908,2021-03-24,Non-Vegetarian,Sedentary,Former,Occasionally,4.5,6,2.7,1.6,Hypertension,5.0
+S0597,P0849,2023-12-26,Diabetic Diet,Light,Never,Never,8.7,4,2.3,11.7,Hypertension,2.6
+S0598,P0120,2023-10-23,Non-Vegetarian,Active,Current,Occasionally,8.9,10,1.2,8.5,Heart Disease,4.2
+S0599,P0090,2024-10-08,Vegetarian,Very Active,Former,Never,6.5,10,3.0,7.9,Stroke,4.0
+S0600,P0969,2022-09-04,Diabetic Diet,Active,Never,Occasionally,5.1,10,1.1,6.8,Hypertension,5.9
+S0601,P0664,2021-12-10,Vegetarian,Active,Former,Regularly,5.3,4,2.2,12.0,Heart Disease,3.9
+S0602,P0021,2022-12-13,High Protein,Sedentary,Current,Never,8.8,1,2.0,11.1,Stroke,1.6
+S0603,P0427,2023-07-05,Low Sodium,Light,Former,Never,4.3,10,3.1,7.5,Not Recorded,4.8
+S0604,P0380,2024-12-30,Diabetic Diet,Moderate,Former,Never,6.1,1,2.8,9.2,Diabetes,4.0
+S0605,P0402,2020-04-08,Vegan,Sedentary,Current,Never,5.6,3,2.8,9.3,Not Recorded,3.0
+S0606,P0095,2023-04-05,Vegetarian,Very Active,Never,Regularly,9.8,10,3.7,4.4,Not Recorded,4.4
+S0607,P0625,2020-01-30,Non-Vegetarian,Light,Never,Occasionally,6.5,4,2.3,7.2,Stroke,3.5
+S0608,P0446,2022-06-17,Vegan,Moderate,Never,Regularly,9.8,2,4.0,9.7,Cancer,2.9
+S0609,P0892,2021-02-11,High Protein,Sedentary,Former,Occasionally,9.0,4,2.1,11.3,Hypertension,2.4
+S0610,P0552,2021-05-22,Low Sodium,Active,Never,Never,7.7,3,3.8,1.6,Heart Disease,1.5
+S0611,P0871,2022-01-07,Diabetic Diet,Active,Former,Never,5.7,8,3.3,4.6,Diabetes,4.5
+S0612,P0506,2021-08-05,Non-Vegetarian,Very Active,Never,Occasionally,5.5,6,1.0,2.2,Diabetes,4.7
+S0613,P0733,2020-02-22,Non-Vegetarian,Active,Current,Never,7.3,8,3.6,2.3,Hypertension,5.2
+S0614,P0156,2024-09-30,Non-Vegetarian,Moderate,Never,Occasionally,8.8,3,1.0,8.5,Diabetes,1.2
+S0615,P0533,2022-12-31,Vegan,Sedentary,Former,Occasionally,6.8,10,1.3,1.2,Heart Disease,5.1
+S0616,P0050,2021-07-28,Non-Vegetarian,Very Active,Former,Regularly,5.9,5,3.0,10.8,Heart Disease,5.0
+S0617,P0129,2023-11-13,Non-Vegetarian,Active,Current,Occasionally,6.6,2,1.4,2.2,Cancer,3.2
+S0618,P0970,2020-03-18,Non-Vegetarian,Active,Never,Regularly,8.7,5,3.5,6.8,Cancer,4.1
+S0619,P0146,2020-07-05,High Protein,Very Active,Current,Occasionally,6.1,7,2.1,6.6,Heart Disease,3.9
+S0620,P0920,2021-03-20,Non-Vegetarian,Very Active,Former,Occasionally,9.2,5,2.1,10.6,Diabetes,3.5
+S0621,P0302,2023-02-13,Diabetic Diet,Active,Never,Regularly,4.3,9,1.9,3.8,Stroke,4.5
+S0622,P0926,2021-04-19,Diabetic Diet,Sedentary,Current,Never,8.0,4,2.5,5.8,Hypertension,3.9
+S0623,P0772,2021-03-18,Vegetarian,Very Active,Current,Never,7.6,8,3.0,3.0,Not Recorded,4.2
+S0624,P0608,2020-12-05,High Protein,Active,Current,Occasionally,4.1,1,1.5,3.2,Heart Disease,2.3
+S0625,P0920,2020-11-22,Vegetarian,Active,Former,Occasionally,5.9,2,3.2,10.0,Not Recorded,3.8
+S0626,P0969,2022-05-24,Vegan,Very Active,Current,Occasionally,4.3,7,2.5,2.8,Cancer,3.3
+S0627,P0370,2023-02-05,Non-Vegetarian,Very Active,Never,Regularly,8.4,3,3.5,3.8,Stroke,3.8
+S0628,P0302,2023-07-06,Vegan,Sedentary,Current,Never,7.8,1,3.6,7.1,Hypertension,1.6
+S0629,P0260,2022-02-11,Diabetic Diet,Very Active,Never,Regularly,9.3,9,1.4,3.8,Not Recorded,3.4
+S0630,P0620,2023-12-27,Diabetic Diet,Moderate,Never,Never,6.3,9,3.1,8.8,Hypertension,3.6
+S0631,P0023,2022-09-08,Vegetarian,Active,Current,Never,6.1,2,2.9,9.8,Stroke,4.2
+S0632,P0967,2020-02-16,Vegetarian,Moderate,Never,Regularly,8.2,9,3.1,8.0,Hypertension,4.6
+S0633,P0327,2020-05-24,Non-Vegetarian,Very Active,Current,Never,9.6,4,2.8,8.1,Cancer,2.1
+S0634,P0214,2021-02-12,Diabetic Diet,Very Active,Current,Never,5.6,6,1.9,6.4,Stroke,2.9
+S0635,P0469,2024-07-02,Vegan,Light,Current,Never,4.9,5,1.1,3.2,Cancer,3.6
+S0636,P0454,2022-11-07,Diabetic Diet,Active,Former,Occasionally,7.9,1,2.0,1.4,Cancer,3.1
+S0637,P0815,2024-10-07,High Protein,Active,Current,Never,9.8,4,3.0,5.3,Heart Disease,2.2
+S0638,P0276,2021-01-05,Vegan,Active,Former,Never,5.3,4,4.0,9.4,Diabetes,3.3
+S0639,P0324,2022-06-13,Diabetic Diet,Sedentary,Current,Occasionally,8.4,7,2.5,9.5,Stroke,2.9
+S0640,P0248,2022-05-03,Vegan,Very Active,Former,Never,9.8,3,2.3,2.8,Heart Disease,1.7
+S0641,P0062,2024-04-10,Diabetic Diet,Sedentary,Former,Occasionally,8.5,6,1.1,6.4,Cancer,3.5
+S0642,P0920,2024-01-26,Vegetarian,Sedentary,Current,Regularly,7.6,2,1.5,5.5,Not Recorded,2.0
+S0643,P0950,2023-05-14,High Protein,Active,Never,Occasionally,9.4,4,2.6,7.9,Not Recorded,3.4
+S0644,P0267,2020-01-01,Non-Vegetarian,Light,Former,Occasionally,6.9,8,3.3,4.1,Diabetes,4.2
+S0645,P0007,2024-05-15,Non-Vegetarian,Very Active,Current,Never,6.7,4,2.3,4.9,Stroke,3.8
+S0646,P0229,2023-09-29,Diabetic Diet,Active,Former,Occasionally,9.8,7,1.5,5.1,Cancer,2.7
+S0647,P0240,2024-05-14,Vegan,Very Active,Current,Regularly,8.0,6,3.3,11.7,Hypertension,3.0
+S0648,P0338,2021-04-30,Diabetic Diet,Moderate,Current,Never,6.7,10,1.5,1.5,Not Recorded,5.5
+S0649,P0907,2021-06-16,Diabetic Diet,Active,Former,Regularly,6.6,5,3.6,8.7,Not Recorded,3.2
+S0650,P0671,2022-08-17,Diabetic Diet,Very Active,Never,Occasionally,4.4,1,1.2,10.4,Not Recorded,3.1
+S0651,P0887,2024-11-17,Low Sodium,Active,Never,Occasionally,6.0,9,3.3,6.7,Cancer,5.7
+S0652,P0597,2023-06-23,High Protein,Active,Current,Never,5.3,5,2.6,4.4,Hypertension,2.8
+S0653,P0788,2021-06-15,Low Sodium,Sedentary,Former,Regularly,4.4,5,2.3,6.8,Stroke,4.5
+S0654,P0637,2020-04-05,Low Sodium,Active,Former,Never,8.3,10,3.7,10.2,Stroke,5.0
+S0655,P0825,2022-08-11,Vegetarian,Sedentary,Former,Occasionally,6.9,3,2.6,3.1,Not Recorded,2.4
+S0656,P0860,2024-12-13,Diabetic Diet,Light,Never,Regularly,6.0,2,2.5,5.2,Heart Disease,2.6
+S0657,P0508,2021-02-08,Vegetarian,Moderate,Never,Regularly,5.4,2,2.9,3.4,Diabetes,3.1
+S0658,P0436,2022-04-30,High Protein,Sedentary,Former,Never,8.1,10,1.9,8.4,Heart Disease,3.7
+S0659,P0592,2023-08-09,High Protein,Active,Former,Occasionally,8.3,10,1.5,9.1,Not Recorded,4.9
+S0660,P0998,2023-07-12,High Protein,Light,Never,Occasionally,5.1,3,2.5,8.2,Not Recorded,3.3
+S0661,P0467,2020-07-28,Diabetic Diet,Active,Never,Regularly,6.6,7,1.8,8.3,Cancer,5.7
+S0662,P0550,2022-01-28,High Protein,Light,Never,Occasionally,7.7,8,4.0,7.6,Diabetes,3.9
+S0663,P0777,2020-05-23,Non-Vegetarian,Active,Never,Occasionally,8.7,1,2.0,2.4,Cancer,1.1
+S0664,P0099,2020-05-14,Vegan,Moderate,Current,Never,9.0,8,3.6,11.4,Not Recorded,5.1
+S0665,P0456,2020-07-07,Low Sodium,Sedentary,Former,Never,9.0,2,2.3,6.2,Heart Disease,1.8
+S0666,P0215,2020-07-18,Diabetic Diet,Moderate,Former,Never,5.2,10,2.7,3.1,Cancer,6.6
+S0667,P0876,2021-04-01,Vegan,Light,Never,Regularly,6.1,3,3.8,9.2,Hypertension,4.6
+S0668,P0971,2021-09-06,High Protein,Active,Former,Occasionally,4.2,2,3.3,7.6,Cancer,2.2
+S0669,P0870,2023-03-15,Diabetic Diet,Active,Never,Never,7.5,10,1.3,9.9,Diabetes,5.3
+S0670,P0129,2022-01-27,Low Sodium,Light,Never,Never,6.6,6,1.2,3.9,Hypertension,4.5
+S0671,P0937,2024-11-04,Non-Vegetarian,Active,Former,Regularly,5.8,6,2.5,8.6,Hypertension,3.8
+S0672,P0648,2024-10-10,Vegan,Moderate,Current,Occasionally,7.0,7,3.7,6.6,Diabetes,3.4
+S0673,P0199,2024-03-19,Non-Vegetarian,Active,Former,Never,8.0,1,2.7,8.0,Heart Disease,3.5
+S0674,P0595,2021-08-26,Non-Vegetarian,Very Active,Current,Never,5.6,1,3.3,2.0,Hypertension,3.8
+S0675,P0658,2024-04-07,High Protein,Moderate,Never,Occasionally,6.7,5,2.8,6.3,Hypertension,5.0
+S0676,P0515,2022-09-10,Non-Vegetarian,Sedentary,Never,Never,7.5,1,3.8,3.4,Hypertension,3.0
+S0677,P0775,2024-08-07,Low Sodium,Sedentary,Never,Occasionally,7.7,10,3.7,9.6,Stroke,4.0
+S0678,P0502,2022-05-22,Vegetarian,Active,Current,Never,7.7,6,3.2,11.7,Not Recorded,5.1
+S0679,P0745,2024-10-16,Vegetarian,Sedentary,Former,Regularly,9.7,1,3.9,4.0,Heart Disease,0.5
+S0680,P0788,2021-02-14,Vegetarian,Moderate,Never,Never,4.1,9,2.2,11.1,Heart Disease,6.3
+S0681,P0904,2020-08-08,Vegetarian,Moderate,Former,Regularly,5.2,5,2.0,7.9,Stroke,2.8
+S0682,P0700,2022-08-28,Low Sodium,Sedentary,Current,Occasionally,4.8,10,3.5,11.9,Not Recorded,4.3
+S0683,P0389,2021-08-22,Vegetarian,Active,Current,Occasionally,7.6,1,2.0,8.7,Hypertension,1.0
+S0684,P0588,2021-09-11,Low Sodium,Light,Former,Never,9.5,1,3.7,11.9,Diabetes,2.9
+S0685,P0775,2020-06-17,Vegan,Light,Current,Occasionally,8.9,7,1.1,5.2,Hypertension,2.4
+S0686,P0201,2023-09-03,Vegan,Very Active,Former,Never,5.8,10,1.4,1.0,Not Recorded,5.7
+S0687,P0202,2021-11-16,Non-Vegetarian,Sedentary,Former,Never,4.2,7,1.5,9.5,Heart Disease,3.6
+S0688,P0575,2023-01-24,High Protein,Very Active,Current,Regularly,9.6,3,3.5,6.9,Cancer,3.0
+S0689,P0283,2023-02-03,High Protein,Moderate,Former,Occasionally,7.0,10,3.9,2.1,Heart Disease,4.4
+S0690,P0290,2020-03-05,Vegan,Active,Never,Never,8.4,10,1.3,11.0,Not Recorded,3.8
+S0691,P0642,2020-01-04,Non-Vegetarian,Very Active,Current,Regularly,6.2,4,1.2,5.4,Heart Disease,3.7
+S0692,P0889,2023-10-20,Vegan,Light,Never,Regularly,6.6,8,3.7,4.7,Not Recorded,3.2
+S0693,P0268,2023-11-24,Non-Vegetarian,Very Active,Former,Never,7.2,7,2.8,1.4,Not Recorded,4.8
+S0694,P0793,2024-06-01,Low Sodium,Moderate,Former,Regularly,7.5,9,3.4,7.7,Not Recorded,3.6
+S0695,P0464,2022-08-23,Non-Vegetarian,Sedentary,Never,Never,5.2,1,2.1,7.1,Not Recorded,1.3
+S0696,P0532,2021-12-27,Non-Vegetarian,Sedentary,Former,Occasionally,7.4,7,2.6,11.4,Diabetes,4.7
+S0697,P0607,2021-12-15,High Protein,Sedentary,Former,Never,5.5,4,2.0,9.2,Not Recorded,2.2
+S0698,P0396,2020-06-02,Diabetic Diet,Sedentary,Never,Never,5.5,2,3.9,6.7,Cancer,4.0
+S0699,P0871,2024-04-27,High Protein,Light,Current,Never,8.4,5,3.0,6.6,Diabetes,2.1
+S0700,P0695,2021-10-28,Non-Vegetarian,Moderate,Former,Never,9.2,1,3.1,5.2,Cancer,2.2
+S0701,P0104,2020-11-14,High Protein,Very Active,Current,Occasionally,6.6,6,1.2,11.0,Diabetes,3.3
+S0702,P0342,2020-10-25,Low Sodium,Moderate,Never,Occasionally,5.1,10,3.4,2.2,Diabetes,4.4
+S0703,P0257,2024-03-16,High Protein,Sedentary,Current,Occasionally,7.1,5,3.2,11.2,Hypertension,2.8
+S0704,P0398,2024-08-01,Diabetic Diet,Very Active,Former,Regularly,8.9,7,1.3,8.7,Stroke,2.7
+S0705,P0727,2021-02-28,Non-Vegetarian,Sedentary,Never,Occasionally,4.0,1,2.4,10.1,Cancer,1.7
+S0706,P0476,2021-05-18,Non-Vegetarian,Light,Current,Regularly,7.8,6,2.9,11.8,Hypertension,3.4
+S0707,P0247,2021-09-21,Vegan,Active,Never,Never,7.0,7,3.4,1.2,Heart Disease,3.0
+S0708,P0322,2021-02-13,Low Sodium,Very Active,Current,Never,8.0,5,2.0,7.8,Diabetes,3.8
+S0709,P0994,2021-07-07,Non-Vegetarian,Very Active,Current,Never,8.6,10,2.3,3.5,Hypertension,6.0
+S0710,P0088,2020-02-23,High Protein,Very Active,Former,Never,9.7,6,2.4,11.5,Diabetes,3.3
+S0711,P0082,2021-12-17,High Protein,Active,Current,Regularly,9.0,1,3.2,9.2,Diabetes,1.6
+S0712,P0320,2023-04-29,Vegan,Moderate,Never,Regularly,6.0,6,2.3,3.7,Cancer,2.9
+S0713,P0132,2023-02-03,Vegan,Light,Former,Regularly,4.8,3,2.4,8.1,Hypertension,3.4
+S0714,P0024,2024-12-30,Non-Vegetarian,Very Active,Never,Regularly,7.2,10,3.8,11.9,Heart Disease,5.5
+S0715,P0250,2024-01-12,Vegan,Light,Never,Occasionally,8.6,6,2.9,10.3,Not Recorded,4.0
+S0716,P0298,2022-01-13,Diabetic Diet,Light,Current,Occasionally,9.9,2,1.7,3.4,Hypertension,1.4
+S0717,P0016,2020-08-24,Vegetarian,Light,Never,Occasionally,9.1,5,2.3,10.2,Hypertension,2.3
+S0718,P0490,2022-10-25,High Protein,Sedentary,Former,Occasionally,5.7,2,3.0,7.8,Stroke,2.9
+S0719,P0025,2023-09-14,Non-Vegetarian,Active,Never,Regularly,9.3,3,1.9,6.1,Not Recorded,3.9
+S0720,P0531,2022-07-10,High Protein,Light,Former,Occasionally,7.7,8,3.0,5.8,Cancer,5.1
+S0721,P0875,2022-07-06,High Protein,Active,Former,Regularly,4.4,2,2.9,6.0,Stroke,2.8
+S0722,P0579,2022-04-21,Low Sodium,Sedentary,Never,Occasionally,8.2,8,1.3,2.2,Cancer,3.3
+S0723,P0800,2021-12-30,High Protein,Light,Never,Never,5.9,8,1.3,2.6,Heart Disease,5.2
+S0724,P0980,2023-12-03,Vegan,Very Active,Current,Never,8.4,1,1.7,8.9,Hypertension,1.0
+S0725,P0312,2021-04-20,Non-Vegetarian,Sedentary,Former,Never,8.6,4,2.3,5.5,Not Recorded,1.7
+S0726,P0899,2022-04-26,Low Sodium,Active,Never,Occasionally,5.8,8,1.3,7.6,Not Recorded,4.2
+S0727,P0113,2020-08-29,Vegan,Active,Current,Occasionally,6.0,10,1.4,7.4,Hypertension,4.0
+S0728,P0959,2022-11-22,Diabetic Diet,Sedentary,Never,Occasionally,4.7,8,1.9,3.3,Hypertension,5.4
+S0729,P0739,2021-08-07,High Protein,Active,Current,Regularly,6.0,5,3.6,5.9,Cancer,3.8
+S0730,P0886,2020-02-22,Low Sodium,Sedentary,Former,Regularly,7.9,8,3.1,7.9,Diabetes,4.3
+S0731,P0286,2020-04-10,Vegetarian,Light,Current,Occasionally,7.2,8,3.5,9.5,Not Recorded,4.9
+S0732,P0237,2022-06-23,Low Sodium,Light,Former,Occasionally,5.0,5,2.3,1.6,Cancer,3.4
+S0733,P0753,2022-07-28,Vegetarian,Sedentary,Current,Regularly,8.5,9,1.2,1.7,Hypertension,5.4
+S0734,P0303,2024-08-13,Diabetic Diet,Active,Former,Regularly,8.3,8,2.3,11.7,Stroke,4.7
+S0735,P0918,2021-04-26,High Protein,Light,Current,Regularly,6.2,5,2.9,8.0,Not Recorded,2.6
+S0736,P0876,2021-08-06,Vegetarian,Light,Former,Occasionally,5.9,2,2.9,10.6,Cancer,2.9
+S0737,P0653,2024-07-11,Vegetarian,Active,Current,Regularly,8.0,6,1.2,10.8,Stroke,4.0
+S0738,P0383,2021-11-21,Non-Vegetarian,Sedentary,Never,Never,9.0,1,2.5,2.1,Cancer,2.4
+S0739,P0360,2023-04-18,Non-Vegetarian,Sedentary,Current,Never,4.9,2,2.7,7.1,Heart Disease,2.1
+S0740,P0376,2022-01-19,Vegan,Light,Former,Never,8.1,8,2.5,4.2,Not Recorded,3.6
+S0741,P0666,2022-04-06,Vegan,Light,Current,Occasionally,6.6,6,1.6,4.4,Not Recorded,2.9
+S0742,P0131,2020-04-15,Vegan,Sedentary,Never,Occasionally,8.7,3,1.9,7.3,Diabetes,1.2
+S0743,P0732,2020-05-06,High Protein,Sedentary,Current,Occasionally,5.0,8,2.5,5.6,Not Recorded,4.4
+S0744,P0175,2022-02-04,Vegetarian,Sedentary,Current,Never,6.7,7,4.0,11.7,Stroke,3.5
+S0745,P0638,2021-02-03,Non-Vegetarian,Sedentary,Former,Regularly,6.1,10,1.0,9.0,Diabetes,5.9
+S0746,P0644,2020-08-20,High Protein,Moderate,Current,Regularly,9.4,7,1.8,8.4,Hypertension,3.4
+S0747,P0271,2020-05-27,Vegetarian,Sedentary,Never,Regularly,6.4,4,1.5,6.9,Heart Disease,3.7
+S0748,P0060,2024-06-04,Diabetic Diet,Light,Never,Never,6.4,8,1.3,5.0,Stroke,3.2
+S0749,P0485,2023-04-23,Non-Vegetarian,Very Active,Former,Never,5.9,8,2.0,5.7,Hypertension,5.0
+S0750,P0217,2021-07-07,Non-Vegetarian,Light,Never,Never,9.7,2,3.5,10.9,Hypertension,2.7
+S0751,P0467,2022-07-25,Non-Vegetarian,Light,Never,Regularly,8.7,2,2.4,7.8,Not Recorded,1.0
+S0752,P0752,2022-03-30,Diabetic Diet,Moderate,Never,Regularly,9.5,6,3.2,1.4,Heart Disease,3.6
+S0753,P0483,2023-09-29,Low Sodium,Active,Never,Regularly,9.9,7,3.3,6.7,Diabetes,4.2
+S0754,P0669,2021-12-17,Non-Vegetarian,Very Active,Never,Never,4.4,2,2.6,5.0,Hypertension,2.3
+S0755,P0046,2021-07-06,Vegan,Very Active,Never,Occasionally,5.3,3,3.0,7.9,Cancer,3.3
+S0756,P0563,2021-05-27,Diabetic Diet,Sedentary,Former,Never,7.3,5,3.8,8.8,Heart Disease,3.9
+S0757,P0333,2023-07-16,Vegan,Light,Former,Regularly,6.4,2,1.7,8.2,Not Recorded,3.6
+S0758,P0906,2021-09-01,High Protein,Active,Never,Regularly,4.3,8,2.2,10.1,Diabetes,3.9
+S0759,P0052,2020-10-31,Low Sodium,Active,Current,Regularly,6.8,5,2.9,5.0,Cancer,3.3
+S0760,P0816,2021-06-27,Non-Vegetarian,Active,Former,Never,7.5,2,1.5,8.3,Heart Disease,1.2
+S0761,P0424,2024-05-13,Non-Vegetarian,Light,Former,Never,6.0,1,3.9,4.0,Stroke,1.7
+S0762,P0828,2022-03-24,Vegetarian,Moderate,Current,Occasionally,8.6,5,3.6,1.9,Not Recorded,4.7
+S0763,P0403,2024-02-08,Non-Vegetarian,Light,Never,Regularly,9.5,1,2.2,7.7,Diabetes,1.4
+S0764,P0117,2021-01-03,Vegan,Very Active,Current,Never,8.9,2,3.0,3.0,Not Recorded,2.3
+S0765,P0143,2024-04-11,Non-Vegetarian,Light,Current,Never,6.4,2,3.8,3.7,Cancer,2.2
+S0766,P0882,2022-09-06,Diabetic Diet,Sedentary,Former,Occasionally,7.3,2,2.1,6.3,Hypertension,2.1
+S0767,P0861,2022-12-02,Low Sodium,Light,Former,Occasionally,9.2,5,1.0,7.4,Hypertension,4.4
+S0768,P0527,2021-02-15,High Protein,Light,Former,Regularly,10.0,4,1.7,10.4,Diabetes,2.0
+S0769,P0873,2022-03-07,Diabetic Diet,Very Active,Former,Occasionally,9.0,6,2.9,1.3,Diabetes,3.7
+S0770,P0245,2020-04-14,Vegetarian,Sedentary,Never,Never,7.5,8,2.5,5.0,Not Recorded,4.2
+S0771,P0017,2021-07-29,Diabetic Diet,Sedentary,Current,Never,8.2,4,2.7,3.6,Hypertension,3.5
+S0772,P0699,2020-08-16,Non-Vegetarian,Active,Former,Occasionally,8.8,8,3.5,6.5,Not Recorded,3.4
+S0773,P0702,2022-04-14,High Protein,Very Active,Current,Occasionally,7.5,4,3.6,4.6,Hypertension,3.6
+S0774,P0129,2023-06-04,Non-Vegetarian,Light,Former,Regularly,8.9,8,2.7,11.6,Hypertension,4.8
+S0775,P0483,2020-12-22,Low Sodium,Sedentary,Current,Occasionally,8.5,3,2.8,2.2,Stroke,1.3
+S0776,P0027,2023-04-22,Low Sodium,Sedentary,Current,Regularly,9.5,7,2.7,1.7,Diabetes,4.2
+S0777,P0182,2022-06-15,Non-Vegetarian,Moderate,Former,Occasionally,5.2,10,3.5,3.0,Cancer,5.1
+S0778,P0239,2024-06-20,Non-Vegetarian,Active,Never,Never,5.6,10,3.7,2.1,Cancer,5.0
+S0779,P0796,2020-07-16,Diabetic Diet,Very Active,Current,Never,5.4,6,3.3,3.0,Heart Disease,3.7
+S0780,P0682,2022-03-19,Vegan,Sedentary,Former,Never,6.2,5,2.6,2.9,Cancer,2.5
+S0781,P0231,2021-02-12,Low Sodium,Active,Former,Regularly,8.7,10,1.0,9.1,Cancer,5.9
+S0782,P0589,2022-04-11,Diabetic Diet,Moderate,Former,Never,5.9,8,3.9,2.0,Diabetes,3.7
+S0783,P0004,2022-07-17,Non-Vegetarian,Light,Current,Regularly,9.5,4,1.4,8.8,Not Recorded,1.7
+S0784,P0374,2024-10-28,Vegetarian,Active,Never,Occasionally,9.8,5,2.7,8.3,Not Recorded,2.5
+S0785,P0994,2022-02-13,Diabetic Diet,Active,Current,Occasionally,10.0,6,2.1,7.8,Not Recorded,4.2
+S0786,P0845,2022-04-24,Low Sodium,Active,Former,Never,9.6,2,3.2,2.5,Heart Disease,2.5
+S0787,P0588,2024-06-12,Vegan,Sedentary,Former,Never,9.9,5,2.4,1.0,Cancer,3.2
+S0788,P0159,2021-08-30,Low Sodium,Sedentary,Former,Never,9.3,4,2.3,2.3,Heart Disease,2.1
+S0789,P0280,2020-10-29,Non-Vegetarian,Light,Never,Never,8.6,8,3.0,2.4,Stroke,4.8
+S0790,P0862,2022-09-09,Non-Vegetarian,Very Active,Never,Regularly,8.9,2,3.2,9.8,Not Recorded,3.2
+S0791,P0209,2020-07-31,Diabetic Diet,Moderate,Never,Never,9.5,1,3.0,7.5,Cancer,1.2
+S0792,P0016,2022-11-02,High Protein,Light,Never,Never,5.4,9,2.4,1.3,Cancer,5.3
+S0793,P0989,2021-03-21,Vegan,Active,Current,Never,8.4,4,4.0,8.8,Hypertension,2.5
+S0794,P0620,2023-10-11,High Protein,Sedentary,Former,Never,8.2,2,3.8,3.2,Cancer,3.8
+S0795,P0368,2024-11-20,Vegan,Light,Never,Regularly,6.7,5,2.9,11.4,Hypertension,2.4
+S0796,P0421,2023-01-20,Low Sodium,Light,Current,Regularly,5.8,6,1.4,5.4,Not Recorded,4.1
+S0797,P0924,2024-01-26,Vegan,Moderate,Current,Regularly,7.4,3,1.1,11.2,Cancer,3.4
+S0798,P0428,2023-03-19,High Protein,Sedentary,Current,Regularly,6.8,6,2.9,11.7,Heart Disease,4.5
+S0799,P0620,2021-02-04,Vegetarian,Moderate,Former,Never,6.2,3,3.2,4.7,Hypertension,2.5
+S0800,P0114,2024-05-30,Non-Vegetarian,Active,Former,Regularly,9.5,4,1.9,5.2,Heart Disease,4.2
+S0801,P0280,2021-05-08,Non-Vegetarian,Active,Current,Never,6.6,2,2.5,8.4,Stroke,1.3
+S0802,P0511,2023-12-06,Vegan,Active,Never,Occasionally,6.3,4,2.8,11.1,Cancer,2.2
+S0803,P0465,2024-06-04,Low Sodium,Very Active,Former,Never,8.8,4,3.0,5.3,Heart Disease,2.0
+S0804,P0145,2024-10-15,Vegetarian,Moderate,Never,Regularly,9.9,3,2.3,7.7,Diabetes,2.2
+S0805,P0387,2024-12-25,Diabetic Diet,Very Active,Current,Occasionally,8.5,10,1.9,8.6,Not Recorded,3.6
+S0806,P0265,2020-01-30,Vegetarian,Very Active,Never,Regularly,8.1,7,2.1,3.7,Diabetes,4.0
+S0807,P0002,2021-06-17,Diabetic Diet,Sedentary,Former,Never,9.8,8,1.9,3.6,Stroke,3.4
+S0808,P0478,2020-09-14,Diabetic Diet,Active,Former,Occasionally,4.3,5,2.0,5.6,Not Recorded,4.4
+S0809,P0133,2021-12-29,High Protein,Sedentary,Current,Occasionally,7.5,1,2.2,5.5,Stroke,1.1
+S0810,P0330,2020-11-24,Low Sodium,Very Active,Never,Never,5.3,1,1.3,3.3,Not Recorded,2.2
+S0811,P0222,2024-08-12,Vegan,Light,Former,Regularly,10.0,10,3.1,8.4,Not Recorded,4.5
+S0812,P0904,2024-05-06,Diabetic Diet,Active,Never,Regularly,4.6,10,2.1,11.2,Stroke,5.9
+S0813,P0663,2023-11-29,Vegan,Light,Former,Regularly,4.9,10,2.2,5.6,Hypertension,5.0
+S0814,P0832,2020-08-25,Diabetic Diet,Moderate,Never,Regularly,7.0,9,2.0,9.3,Cancer,3.5
+S0815,P0827,2020-04-07,Diabetic Diet,Very Active,Current,Regularly,7.6,4,2.0,9.6,Hypertension,4.5
+S0816,P0801,2024-06-30,Vegetarian,Very Active,Current,Regularly,5.6,10,2.4,2.7,Cancer,5.1
+S0817,P0458,2023-04-03,Non-Vegetarian,Very Active,Former,Never,8.2,6,1.3,10.9,Stroke,3.0
+S0818,P0365,2021-05-31,Vegan,Sedentary,Current,Occasionally,5.6,2,2.4,5.3,Cancer,4.2
+S0819,P0507,2021-06-19,Vegetarian,Moderate,Never,Occasionally,7.3,3,1.5,8.4,Heart Disease,4.3
+S0820,P0206,2022-01-24,Vegan,Active,Former,Occasionally,10.0,8,3.8,9.8,Hypertension,4.8
+S0821,P0675,2024-12-10,Diabetic Diet,Very Active,Current,Occasionally,9.8,1,2.0,8.3,Diabetes,2.7
+S0822,P0363,2024-04-18,Vegetarian,Very Active,Former,Never,4.2,10,2.5,10.1,Hypertension,6.3
+S0823,P0372,2024-01-27,Vegetarian,Moderate,Never,Regularly,9.7,5,3.2,6.5,Not Recorded,2.8
+S0824,P0602,2020-10-20,Vegan,Sedentary,Current,Never,7.4,3,2.9,1.0,Not Recorded,1.8
+S0825,P0096,2021-09-14,Diabetic Diet,Moderate,Current,Occasionally,4.3,6,1.5,7.3,Stroke,5.3
+S0826,P0247,2022-09-13,Low Sodium,Light,Current,Regularly,10.0,6,1.1,7.7,Heart Disease,2.8
+S0827,P0321,2022-02-10,Low Sodium,Moderate,Former,Never,6.9,6,3.5,3.6,Hypertension,4.7
+S0828,P0572,2023-01-19,Vegan,Active,Former,Never,8.7,4,2.7,1.5,Stroke,4.0
+S0829,P0573,2020-10-09,Vegan,Sedentary,Never,Never,7.4,5,1.4,9.7,Heart Disease,4.4
+S0830,P0824,2023-04-06,Vegetarian,Light,Former,Regularly,8.0,5,3.2,3.7,Cancer,4.1
+S0831,P0758,2024-12-15,High Protein,Light,Never,Occasionally,9.8,2,3.2,8.2,Stroke,2.7
+S0832,P0939,2022-07-18,Vegetarian,Very Active,Current,Never,9.7,1,3.5,2.1,Not Recorded,2.5
+S0833,P0018,2024-12-16,Diabetic Diet,Light,Current,Never,4.6,3,3.9,1.7,Heart Disease,3.1
+S0834,P0117,2023-10-14,Vegetarian,Sedentary,Current,Never,9.9,8,1.5,10.6,Not Recorded,4.4
+S0835,P0592,2023-10-24,Diabetic Diet,Sedentary,Current,Never,5.4,9,3.4,8.4,Cancer,4.8
+S0836,P0802,2022-01-02,Diabetic Diet,Moderate,Former,Regularly,7.6,8,1.2,1.8,Stroke,3.8
+S0837,P0463,2023-11-22,Non-Vegetarian,Very Active,Former,Never,6.1,4,2.8,7.2,Heart Disease,4.7
+S0838,P0161,2021-04-19,Low Sodium,Moderate,Current,Never,5.8,3,1.2,1.8,Stroke,1.8
+S0839,P0011,2023-05-28,Vegetarian,Very Active,Current,Never,7.7,6,3.0,7.8,Cancer,3.0
+S0840,P0631,2021-05-09,Low Sodium,Moderate,Never,Regularly,4.8,8,3.9,9.6,Diabetes,6.1
+S0841,P0232,2021-03-26,Non-Vegetarian,Very Active,Never,Occasionally,6.3,1,2.2,11.9,Hypertension,3.2
+S0842,P0183,2023-11-18,Vegan,Very Active,Former,Occasionally,7.2,5,2.6,7.3,Hypertension,2.2
+S0843,P0354,2024-01-23,Vegan,Light,Never,Never,9.8,4,1.0,11.2,Stroke,2.3
+S0844,P0316,2023-02-01,Vegan,Active,Current,Never,8.1,6,1.0,4.0,Cancer,3.1
+S0845,P0563,2024-10-18,Diabetic Diet,Sedentary,Never,Regularly,8.8,2,1.4,2.1,Stroke,3.3
+S0846,P0056,2020-10-01,Vegan,Moderate,Current,Regularly,6.7,8,2.8,12.0,Hypertension,4.9
+S0847,P0214,2020-12-26,Vegetarian,Moderate,Never,Regularly,4.4,10,1.2,8.0,Hypertension,7.0
+S0848,P0154,2024-03-20,Low Sodium,Active,Never,Regularly,8.6,9,2.0,10.2,Cancer,3.1
+S0849,P0442,2021-03-15,Diabetic Diet,Sedentary,Current,Never,9.3,6,2.5,7.7,Stroke,2.3
+S0850,P0186,2020-11-20,Vegan,Sedentary,Former,Occasionally,5.2,4,2.3,10.2,Not Recorded,2.2
+S0851,P0501,2021-08-08,Diabetic Diet,Light,Never,Never,5.0,10,1.6,5.0,Stroke,6.7
+S0852,P0970,2022-01-22,Diabetic Diet,Moderate,Former,Never,7.4,6,1.2,11.5,Not Recorded,4.2
+S0853,P0918,2024-02-12,Low Sodium,Moderate,Former,Never,9.1,6,3.3,6.5,Hypertension,2.1
+S0854,P0463,2024-04-07,Low Sodium,Light,Former,Occasionally,6.6,8,3.8,9.5,Cancer,3.7
+S0855,P0510,2022-06-13,Diabetic Diet,Very Active,Former,Regularly,6.6,9,2.0,6.5,Stroke,4.3
+S0856,P0883,2022-01-18,Vegetarian,Active,Former,Regularly,5.9,1,3.2,7.4,Cancer,2.8
+S0857,P0657,2020-01-11,Vegan,Very Active,Never,Never,4.4,6,2.2,6.0,Cancer,4.0
+S0858,P0626,2022-10-20,Low Sodium,Moderate,Never,Regularly,6.5,3,2.6,9.6,Cancer,2.7
+S0859,P0975,2023-07-10,Diabetic Diet,Light,Current,Regularly,6.4,7,3.3,10.1,Not Recorded,2.8
+S0860,P0428,2020-10-18,Diabetic Diet,Moderate,Never,Never,4.2,6,2.9,1.3,Not Recorded,3.8
+S0861,P0189,2024-04-17,Non-Vegetarian,Very Active,Never,Never,5.1,3,2.7,8.4,Cancer,2.4
+S0862,P0900,2024-09-20,Non-Vegetarian,Active,Former,Never,8.2,5,2.0,8.9,Cancer,3.0
+S0863,P0483,2023-07-14,Vegetarian,Moderate,Current,Never,6.8,9,1.4,7.6,Cancer,5.1
+S0864,P0613,2021-05-07,High Protein,Very Active,Former,Never,6.2,5,3.7,11.9,Hypertension,4.7
+S0865,P0585,2023-06-01,High Protein,Very Active,Current,Regularly,7.0,6,3.5,1.7,Not Recorded,4.4
+S0866,P0781,2023-08-14,High Protein,Very Active,Current,Occasionally,5.3,6,1.4,7.1,Heart Disease,3.8
+S0867,P0586,2023-11-20,Vegetarian,Sedentary,Current,Never,4.5,6,2.5,4.3,Not Recorded,5.9
+S0868,P0082,2021-08-11,Low Sodium,Active,Never,Never,5.5,8,2.3,1.3,Not Recorded,3.5
+S0869,P0056,2021-10-06,High Protein,Sedentary,Former,Regularly,8.3,10,4.0,4.5,Heart Disease,6.1
+S0870,P0665,2021-07-05,Vegetarian,Sedentary,Current,Occasionally,7.7,2,2.9,5.0,Not Recorded,2.4
+S0871,P0298,2022-01-02,Low Sodium,Moderate,Never,Never,5.6,4,1.0,4.3,Diabetes,4.1
+S0872,P0898,2022-11-18,Non-Vegetarian,Very Active,Current,Occasionally,9.4,9,2.0,7.3,Heart Disease,5.3
+S0873,P0036,2023-12-17,Vegan,Moderate,Never,Occasionally,6.7,9,4.0,2.3,Diabetes,4.3
+S0874,P0459,2024-04-03,Diabetic Diet,Sedentary,Former,Regularly,5.2,10,4.0,8.2,Diabetes,5.1
+S0875,P0602,2021-07-18,Vegetarian,Light,Former,Never,4.6,7,1.5,7.0,Not Recorded,5.2
+S0876,P0796,2024-05-26,Vegan,Very Active,Former,Regularly,6.3,4,3.9,6.3,Stroke,3.7
+S0877,P0867,2020-09-26,Non-Vegetarian,Active,Current,Regularly,8.2,1,1.3,5.1,Not Recorded,2.4
+S0878,P0022,2024-10-08,Low Sodium,Light,Former,Occasionally,7.6,5,1.4,1.1,Stroke,3.3
+S0879,P0141,2020-02-25,Low Sodium,Moderate,Former,Regularly,6.1,4,3.1,5.2,Diabetes,2.2
+S0880,P0721,2021-06-18,Low Sodium,Moderate,Never,Regularly,9.7,6,2.0,8.0,Heart Disease,3.3
+S0881,P0888,2022-11-14,High Protein,Moderate,Current,Regularly,5.2,4,1.3,9.1,Stroke,3.2
+S0882,P0892,2020-01-06,Vegetarian,Very Active,Current,Never,9.3,8,2.9,8.3,Stroke,4.1
+S0883,P0816,2022-08-27,Low Sodium,Moderate,Current,Never,4.7,2,1.6,2.0,Hypertension,2.4
+S0884,P0453,2020-01-26,High Protein,Active,Never,Never,5.7,3,2.5,6.3,Not Recorded,3.6
+S0885,P0497,2024-04-04,Low Sodium,Sedentary,Current,Regularly,5.4,7,1.2,8.4,Hypertension,5.3
+S0886,P0961,2020-10-17,Non-Vegetarian,Sedentary,Former,Occasionally,8.4,3,2.6,8.2,Stroke,3.7
+S0887,P0503,2022-11-20,Low Sodium,Sedentary,Former,Occasionally,9.2,4,2.8,6.2,Diabetes,1.7
+S0888,P0349,2023-06-28,Low Sodium,Sedentary,Never,Regularly,9.8,5,3.3,8.0,Not Recorded,3.5
+S0889,P0100,2022-10-18,Vegetarian,Sedentary,Current,Regularly,5.0,5,3.5,11.8,Stroke,3.3
+S0890,P0283,2021-03-05,Vegan,Sedentary,Never,Never,5.4,2,3.5,9.1,Heart Disease,3.0
+S0891,P0655,2020-07-05,Diabetic Diet,Light,Never,Never,5.0,10,3.8,6.7,Hypertension,6.1
+S0892,P0049,2020-06-16,High Protein,Moderate,Never,Regularly,7.0,7,3.9,8.6,Not Recorded,5.0
+S0893,P0414,2020-12-25,Vegetarian,Sedentary,Former,Occasionally,7.3,7,1.0,1.6,Hypertension,5.6
+S0894,P0844,2020-09-28,Vegan,Sedentary,Former,Regularly,7.1,1,2.1,4.1,Stroke,3.7
+S0895,P0157,2024-08-23,Low Sodium,Light,Never,Regularly,8.0,6,1.7,9.0,Diabetes,2.8
+S0896,P0947,2023-05-25,Diabetic Diet,Very Active,Current,Regularly,4.6,2,2.0,7.5,Not Recorded,2.5
+S0897,P0521,2023-04-14,Low Sodium,Moderate,Former,Occasionally,9.1,2,3.0,8.9,Cancer,2.4
+S0898,P0478,2024-09-21,Non-Vegetarian,Sedentary,Former,Occasionally,6.6,10,1.8,10.2,Hypertension,4.7
+S0899,P0237,2023-03-11,Vegan,Very Active,Never,Occasionally,6.7,2,3.4,4.6,Cancer,2.3
+S0900,P0821,2022-01-13,Diabetic Diet,Moderate,Current,Never,5.6,5,3.4,9.1,Hypertension,3.6
+S0901,P0775,2022-11-12,Low Sodium,Active,Former,Occasionally,4.8,6,2.0,1.2,Not Recorded,5.5
+S0902,P0244,2020-06-17,Diabetic Diet,Very Active,Never,Never,5.4,10,1.2,11.3,Diabetes,4.0
+S0903,P0633,2022-10-19,Vegan,Moderate,Current,Never,8.7,4,2.8,6.4,Heart Disease,3.6
+S0904,P0756,2020-09-06,Vegan,Moderate,Never,Never,8.5,3,1.8,2.8,Cancer,4.2
+S0905,P0694,2021-03-07,Vegan,Sedentary,Never,Never,8.3,1,2.4,3.0,Heart Disease,3.2
+S0906,P0071,2023-05-12,Diabetic Diet,Moderate,Never,Occasionally,4.3,3,1.1,8.4,Heart Disease,2.9
+S0907,P0947,2023-05-22,Low Sodium,Very Active,Former,Occasionally,5.0,4,1.6,11.5,Hypertension,4.0
+S0908,P0939,2022-12-20,Non-Vegetarian,Active,Former,Occasionally,10.0,2,3.0,7.0,Hypertension,2.2
+S0909,P0090,2022-12-16,Low Sodium,Moderate,Former,Never,9.7,7,3.2,7.1,Cancer,2.6
+S0910,P0529,2023-12-25,High Protein,Sedentary,Current,Never,7.4,9,3.7,9.8,Not Recorded,5.3
+S0911,P0509,2024-08-02,High Protein,Very Active,Never,Occasionally,5.6,10,1.4,8.1,Heart Disease,5.6
+S0912,P0603,2024-03-06,High Protein,Moderate,Former,Never,5.1,5,3.4,3.2,Cancer,4.5
+S0913,P0788,2023-05-05,Diabetic Diet,Light,Current,Never,8.1,10,1.8,10.1,Not Recorded,5.5
+S0914,P0794,2021-02-05,High Protein,Sedentary,Never,Regularly,5.1,4,2.9,8.5,Heart Disease,2.6
+S0915,P0137,2021-08-23,High Protein,Light,Never,Regularly,4.7,4,2.5,9.8,Heart Disease,2.8
+S0916,P0245,2024-09-14,Low Sodium,Sedentary,Former,Never,5.8,3,3.7,1.9,Hypertension,3.2
+S0917,P0966,2023-04-19,Diabetic Diet,Very Active,Never,Never,7.0,6,1.4,10.4,Not Recorded,4.8
+S0918,P0483,2024-04-16,Non-Vegetarian,Moderate,Former,Regularly,9.0,9,2.9,2.9,Diabetes,4.9
+S0919,P0835,2020-06-06,Vegan,Light,Current,Never,6.3,8,1.3,11.3,Not Recorded,4.9
+S0920,P0110,2022-05-22,Diabetic Diet,Moderate,Never,Never,7.0,8,3.6,1.5,Cancer,4.7
+S0921,P0148,2022-08-13,Diabetic Diet,Active,Never,Never,5.8,5,3.0,2.4,Diabetes,2.4
+S0922,P0377,2020-07-07,Vegetarian,Sedentary,Never,Never,4.8,7,2.2,5.5,Not Recorded,5.7
+S0923,P0600,2024-05-13,Diabetic Diet,Light,Current,Occasionally,6.8,6,3.6,6.0,Stroke,3.4
+S0924,P0822,2022-01-19,Low Sodium,Sedentary,Former,Never,8.5,2,3.6,11.2,Diabetes,2.5
+S0925,P0163,2021-01-28,Diabetic Diet,Light,Former,Never,7.6,3,2.0,2.2,Hypertension,1.6
+S0926,P0762,2024-11-17,Non-Vegetarian,Sedentary,Never,Never,8.0,10,2.1,3.6,Diabetes,6.2
+S0927,P0690,2021-08-26,Low Sodium,Light,Current,Occasionally,4.2,6,1.5,12.0,Not Recorded,5.3
+S0928,P0821,2022-03-16,Vegan,Moderate,Former,Occasionally,6.0,3,1.7,1.8,Not Recorded,4.2
+S0929,P0610,2024-09-21,Vegetarian,Light,Former,Occasionally,5.8,2,1.7,12.0,Cancer,2.5
+S0930,P0164,2021-06-07,Diabetic Diet,Active,Former,Occasionally,9.0,3,3.2,2.4,Heart Disease,1.7
+S0931,P0660,2022-06-20,Low Sodium,Sedentary,Former,Occasionally,6.3,8,4.0,4.7,Hypertension,4.6
+S0932,P0709,2020-03-29,Vegan,Very Active,Former,Occasionally,5.8,3,3.9,2.6,Cancer,4.0
+S0933,P0279,2021-04-14,Diabetic Diet,Sedentary,Current,Regularly,6.7,10,3.8,1.4,Stroke,3.8
+S0934,P0524,2023-06-28,Diabetic Diet,Light,Never,Never,5.7,4,2.3,2.4,Heart Disease,4.3
+S0935,P0618,2022-01-28,Non-Vegetarian,Sedentary,Never,Regularly,5.4,6,2.9,11.4,Cancer,5.4
+S0936,P0096,2021-12-12,Vegetarian,Moderate,Never,Regularly,8.9,5,2.4,11.7,Diabetes,2.5
+S0937,P0544,2024-07-05,Low Sodium,Light,Former,Regularly,6.5,9,3.2,5.1,Cancer,5.0
+S0938,P0438,2021-06-18,Vegan,Moderate,Current,Regularly,7.9,9,2.3,9.4,Heart Disease,6.0
+S0939,P0495,2021-06-16,Non-Vegetarian,Moderate,Current,Occasionally,7.4,10,3.8,8.0,Stroke,5.8
+S0940,P0219,2022-02-26,Low Sodium,Light,Former,Occasionally,8.4,1,2.2,3.8,Heart Disease,3.2
+S0941,P0912,2022-07-16,Low Sodium,Active,Former,Never,6.0,9,3.3,3.6,Not Recorded,5.9
+S0942,P0880,2022-04-07,Diabetic Diet,Very Active,Current,Regularly,6.0,2,1.8,2.2,Not Recorded,1.4
+S0943,P0823,2021-08-03,Diabetic Diet,Active,Never,Regularly,8.1,4,3.1,7.2,Not Recorded,4.1
+S0944,P0450,2020-08-04,Vegetarian,Sedentary,Never,Never,6.8,3,3.2,7.8,Cancer,2.1
+S0945,P0076,2024-06-29,Low Sodium,Active,Former,Occasionally,7.8,10,1.2,3.2,Hypertension,4.0
+S0946,P0079,2021-03-29,High Protein,Sedentary,Never,Occasionally,7.4,1,1.9,5.5,Diabetes,1.6
+S0947,P0578,2024-08-29,High Protein,Moderate,Never,Regularly,9.7,10,1.2,5.7,Cancer,3.5
+S0948,P0800,2024-01-14,Non-Vegetarian,Light,Current,Regularly,9.7,9,3.3,9.0,Not Recorded,3.9
+S0949,P0468,2020-06-07,Non-Vegetarian,Sedentary,Never,Regularly,4.2,5,2.5,7.8,Diabetes,5.5
+S0950,P0606,2020-04-26,Low Sodium,Active,Former,Regularly,5.6,9,1.7,3.4,Stroke,6.1
+S0951,P0814,2020-10-20,Diabetic Diet,Moderate,Current,Never,9.8,2,2.5,5.6,Diabetes,3.0
+S0952,P0653,2023-06-01,High Protein,Active,Former,Occasionally,4.3,2,1.2,7.5,Heart Disease,4.6
+S0953,P0380,2023-07-13,High Protein,Active,Former,Regularly,4.4,1,3.6,7.0,Heart Disease,2.1
+S0954,P0806,2021-05-14,Diabetic Diet,Sedentary,Never,Occasionally,4.0,2,1.2,1.2,Diabetes,4.5
+S0955,P0120,2020-12-12,High Protein,Active,Current,Never,8.5,3,3.6,11.4,Diabetes,1.6
+S0956,P0125,2024-08-31,Vegetarian,Very Active,Never,Regularly,4.6,6,2.1,3.2,Cancer,5.1
+S0957,P0938,2022-08-06,Diabetic Diet,Very Active,Current,Occasionally,4.7,10,3.5,1.4,Diabetes,6.4
+S0958,P0811,2024-07-03,Diabetic Diet,Light,Never,Regularly,7.7,5,1.4,2.7,Diabetes,2.2
+S0959,P0934,2023-04-23,Vegan,Very Active,Current,Occasionally,6.3,10,1.4,5.9,Diabetes,6.1
+S0960,P0889,2024-05-22,Non-Vegetarian,Moderate,Former,Occasionally,9.4,2,3.4,7.5,Cancer,2.2
+S0961,P0283,2024-02-22,Non-Vegetarian,Sedentary,Current,Regularly,4.2,6,3.9,2.6,Cancer,3.4
+S0962,P0713,2022-08-13,Vegan,Very Active,Former,Never,7.8,5,3.9,2.9,Hypertension,2.1
+S0963,P0221,2021-05-16,Vegan,Light,Never,Never,7.9,5,3.0,7.9,Cancer,2.3
+S0964,P0865,2023-11-06,Non-Vegetarian,Light,Never,Never,6.7,9,1.0,2.0,Hypertension,6.2
+S0965,P0241,2020-08-04,Low Sodium,Active,Former,Occasionally,8.8,10,3.5,9.6,Heart Disease,3.6
+S0966,P0183,2022-11-11,High Protein,Active,Current,Never,5.8,5,2.5,3.1,Diabetes,5.0
+S0967,P0627,2022-06-04,Non-Vegetarian,Sedentary,Current,Regularly,9.5,1,3.7,5.6,Heart Disease,3.1
+S0968,P0648,2020-11-16,High Protein,Very Active,Former,Regularly,5.0,7,1.9,7.7,Diabetes,4.2
+S0969,P0126,2022-04-29,Vegan,Very Active,Former,Occasionally,5.5,1,4.0,11.7,Stroke,3.3
+S0970,P0932,2022-04-13,Vegan,Active,Former,Regularly,9.1,9,3.8,3.7,Stroke,5.1
+S0971,P0172,2022-08-11,Low Sodium,Very Active,Never,Regularly,4.7,8,3.5,6.7,Heart Disease,4.1
+S0972,P0178,2024-07-08,Diabetic Diet,Active,Former,Occasionally,4.9,4,1.8,9.1,Stroke,4.6
+S0973,P0787,2023-05-01,Vegan,Active,Current,Occasionally,4.8,5,2.0,4.0,Diabetes,5.1
+S0974,P0029,2020-11-14,High Protein,Sedentary,Former,Never,9.4,4,2.2,4.6,Not Recorded,1.4
+S0975,P0568,2023-02-06,Non-Vegetarian,Light,Never,Never,6.2,5,1.9,11.5,Stroke,5.0
+S0976,P0528,2024-07-14,Non-Vegetarian,Light,Current,Regularly,5.3,4,3.9,9.4,Cancer,3.3
+S0977,P0924,2023-07-23,Non-Vegetarian,Sedentary,Never,Regularly,8.0,8,2.8,1.0,Hypertension,3.7
+S0978,P0407,2020-05-29,Low Sodium,Sedentary,Former,Regularly,8.9,4,2.4,11.7,Diabetes,2.8
+S0979,P0081,2021-12-30,High Protein,Very Active,Never,Regularly,9.3,5,2.1,2.7,Diabetes,2.0
+S0980,P0562,2020-05-30,Vegetarian,Moderate,Current,Occasionally,5.5,6,3.6,11.1,Cancer,3.5
+S0981,P0207,2023-05-14,Diabetic Diet,Moderate,Never,Occasionally,7.5,1,3.7,10.0,Not Recorded,1.0
+S0982,P0066,2020-03-19,High Protein,Very Active,Current,Never,4.7,3,1.2,8.1,Cancer,4.4
+S0983,P0471,2022-09-26,Non-Vegetarian,Light,Never,Regularly,5.3,5,2.1,5.4,Cancer,2.5
+S0984,P0194,2023-02-07,Vegetarian,Very Active,Never,Occasionally,6.7,3,3.6,11.3,Heart Disease,2.8
+S0985,P0657,2020-07-24,Vegetarian,Moderate,Never,Never,6.5,8,3.2,6.0,Hypertension,3.8
+S0986,P0882,2022-09-01,Vegetarian,Moderate,Never,Occasionally,7.0,10,3.6,11.6,Heart Disease,6.2
+S0987,P0814,2022-02-09,High Protein,Moderate,Current,Occasionally,4.8,5,3.7,4.1,Hypertension,3.2
+S0988,P0746,2022-11-02,High Protein,Sedentary,Former,Occasionally,8.4,9,1.9,9.0,Stroke,5.5
+S0989,P0931,2021-09-28,Vegetarian,Moderate,Current,Occasionally,8.4,9,3.0,3.9,Not Recorded,5.5
+S0990,P0137,2024-06-19,Low Sodium,Very Active,Former,Never,5.8,10,3.0,4.7,Not Recorded,6.5
+S0991,P0604,2023-01-17,Non-Vegetarian,Light,Former,Occasionally,9.5,8,2.0,4.2,Stroke,4.2
+S0992,P0116,2021-09-06,High Protein,Very Active,Current,Occasionally,4.9,5,1.4,9.4,Heart Disease,2.6
+S0993,P0381,2021-03-03,Low Sodium,Sedentary,Current,Occasionally,7.2,8,2.3,7.8,Heart Disease,5.4
+S0994,P0442,2023-05-02,Non-Vegetarian,Light,Never,Regularly,9.6,7,2.0,3.7,Stroke,5.1
+S0995,P0917,2020-09-18,High Protein,Moderate,Current,Occasionally,4.2,1,3.8,7.5,Stroke,3.5
+S0996,P0710,2021-02-26,Diabetic Diet,Active,Current,Regularly,9.2,3,1.7,2.9,Cancer,2.2
+S0997,P0861,2022-09-29,Vegetarian,Sedentary,Never,Never,5.9,3,3.2,2.3,Heart Disease,3.3
+S0998,P0212,2022-01-17,Low Sodium,Light,Never,Never,4.7,6,3.7,10.2,Stroke,3.6
+S0999,P0440,2023-04-01,Vegan,Moderate,Never,Regularly,4.7,3,2.5,7.0,Diabetes,2.2
+S1000,P0974,2023-11-02,Low Sodium,Light,Former,Regularly,9.6,8,3.0,8.5,Diabetes,3.2

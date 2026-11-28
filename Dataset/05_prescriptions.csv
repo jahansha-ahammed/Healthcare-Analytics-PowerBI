@@ -1,0 +1,1001 @@
+prescription_id,patient_id,prescribed_date,medication,dosage_mg,frequency,duration_days,doctor,refills_remaining,pharmacy,cost_inr,side_effects_reported
+R0001,P0272,2021-03-31,Levothyroxine,0.15,Twice daily,30,Dr. Reddy,4,Local Pharmacy,1268,No
+R0002,P0182,2020-08-17,Salbutamol,4,Once daily,30,Dr. Iyer,0,Apollo Pharmacy,1083,No
+R0003,P0066,2020-01-11,Metformin,500,Three times daily,30,Dr. Iyer,4,Jan Aushadhi,831,No
+R0004,P0001,2021-09-05,Metformin,500,As needed,60,Dr. Reddy,3,Jan Aushadhi,991,No
+R0005,P0753,2023-04-08,Amlodipine,10,Once daily,60,Dr. Patel,1,Apollo Pharmacy,287,No
+R0006,P0046,2024-03-25,Atorvastatin,80,Weekly,60,Dr. Menon,2,Hospital Pharmacy,1665,No
+R0007,P0728,2022-10-26,Amlodipine,10,Weekly,7,Dr. Sharma,2,MedPlus,692,No
+R0008,P0221,2021-03-19,Not Recorded,,Weekly,60,Dr. Iyer,0,MedPlus,1718,No
+R0009,P0528,2021-10-04,Not Recorded,,Once daily,7,Dr. Kumar,4,Jan Aushadhi,1658,No
+R0010,P0198,2024-06-05,Metformin,500,Once daily,7,Dr. Kumar,2,Jan Aushadhi,1803,No
+R0011,P0097,2023-01-14,Amlodipine,10,Weekly,7,Dr. Iyer,5,MedPlus,1274,No
+R0012,P0623,2023-03-09,Amlodipine,10,As needed,30,Dr. Sharma,2,Jan Aushadhi,297,Yes
+R0013,P0688,2024-07-22,Atorvastatin,80,Weekly,60,Dr. Singh,0,Hospital Pharmacy,936,No
+R0014,P0079,2022-09-16,Metformin,500,Once daily,30,Dr. Kumar,4,Apollo Pharmacy,1498,No
+R0015,P0770,2024-09-07,Not Recorded,,As needed,7,Dr. Iyer,0,Apollo Pharmacy,1260,No
+R0016,P0213,2024-07-22,Salbutamol,4,Twice daily,30,Dr. Menon,1,Apollo Pharmacy,136,No
+R0017,P0043,2023-09-25,Metformin,500,Twice daily,60,Dr. Patel,3,Local Pharmacy,793,No
+R0018,P0395,2020-11-12,Aspirin,75,Weekly,7,Dr. Iyer,3,MedPlus,189,No
+R0019,P0927,2022-04-28,Salbutamol,4,Once daily,14,Dr. Sharma,3,Hospital Pharmacy,1750,No
+R0020,P0966,2020-05-30,Ibuprofen,200,As needed,7,Dr. Kumar,0,MedPlus,1185,No
+R0021,P0050,2024-08-29,Amlodipine,10,Once daily,7,Dr. Kumar,5,Apollo Pharmacy,1841,No
+R0022,P0201,2020-05-01,Salbutamol,4,Three times daily,90,Dr. Singh,4,Apollo Pharmacy,171,No
+R0023,P0807,2020-11-04,Atorvastatin,10,Three times daily,30,Dr. Iyer,4,Hospital Pharmacy,1485,Yes
+R0024,P0867,2020-02-11,Ibuprofen,200,Once daily,90,Dr. Iyer,4,MedPlus,640,No
+R0025,P0032,2021-12-05,Salbutamol,4,Once daily,14,Dr. Sharma,1,Local Pharmacy,62,Yes
+R0026,P0415,2024-05-28,Levothyroxine,0.15,Once daily,90,Dr. Sharma,2,Jan Aushadhi,1580,No
+R0027,P0860,2020-03-28,Amlodipine,10,Weekly,60,Dr. Patel,2,MedPlus,1697,No
+R0028,P0280,2022-05-20,Not Recorded,,Three times daily,90,Dr. Menon,0,Local Pharmacy,73,No
+R0029,P0849,2022-10-24,Metformin,500,Twice daily,60,Dr. Reddy,2,Local Pharmacy,935,No
+R0030,P0701,2023-06-20,Not Recorded,,Once daily,60,Dr. Reddy,1,Hospital Pharmacy,611,Yes
+R0031,P0313,2020-10-20,Metformin,500,Weekly,30,Dr. Singh,5,Local Pharmacy,1908,No
+R0032,P0184,2021-10-09,Atorvastatin,80,Weekly,30,Dr. Singh,3,Local Pharmacy,1288,Yes
+R0033,P0900,2023-05-14,Not Recorded,,Once daily,7,Dr. Iyer,2,Local Pharmacy,334,No
+R0034,P0127,2022-08-19,Levothyroxine,0.15,As needed,90,Dr. Menon,4,MedPlus,325,No
+R0035,P0133,2023-05-31,Aspirin,75,Once daily,7,Dr. Iyer,3,Apollo Pharmacy,1624,No
+R0036,P0446,2020-01-17,Atorvastatin,20,Weekly,90,Dr. Kumar,2,Local Pharmacy,1844,No
+R0037,P0495,2023-08-25,Metformin,500,As needed,30,Dr. Iyer,1,Local Pharmacy,1577,No
+R0038,P0842,2023-11-01,Levothyroxine,0.15,Twice daily,7,Dr. Menon,3,Apollo Pharmacy,472,Yes
+R0039,P0735,2020-10-29,Not Recorded,,Three times daily,14,Dr. Nair,2,Apollo Pharmacy,749,No
+R0040,P0852,2020-03-10,Metformin,500,Three times daily,90,Dr. Reddy,4,Local Pharmacy,1849,Yes
+R0041,P0464,2021-01-03,Amlodipine,10,Once daily,30,Dr. Kumar,0,Jan Aushadhi,1909,No
+R0042,P0339,2021-02-11,Amlodipine,10,Once daily,90,Dr. Reddy,2,Local Pharmacy,84,No
+R0043,P0628,2024-08-25,Atorvastatin,20,Twice daily,14,Dr. Kumar,1,MedPlus,63,Yes
+R0044,P0905,2020-10-27,Levothyroxine,0.15,Twice daily,7,Dr. Reddy,5,MedPlus,625,Yes
+R0045,P0827,2023-01-07,Aspirin,75,Twice daily,30,Dr. Nair,5,Local Pharmacy,1843,No
+R0046,P0606,2024-04-09,Salbutamol,4,Three times daily,7,Dr. Kumar,0,MedPlus,924,No
+R0047,P0234,2020-07-08,Atorvastatin,40,Weekly,90,Dr. Patel,4,MedPlus,1387,Yes
+R0048,P0984,2020-03-28,Ibuprofen,200,Three times daily,14,Dr. Iyer,2,Local Pharmacy,1113,No
+R0049,P0831,2021-03-20,Not Recorded,,Weekly,60,Dr. Singh,2,Jan Aushadhi,1825,No
+R0050,P0428,2021-03-12,Levothyroxine,0.15,Weekly,90,Dr. Kumar,1,Local Pharmacy,1737,No
+R0051,P0323,2021-09-28,Levothyroxine,0.15,Twice daily,14,Dr. Menon,1,Jan Aushadhi,289,Yes
+R0052,P0921,2022-08-12,Salbutamol,4,Once daily,30,Dr. Sharma,1,Jan Aushadhi,738,No
+R0053,P0236,2023-02-08,Salbutamol,4,As needed,14,Dr. Sharma,2,Local Pharmacy,862,No
+R0054,P0446,2022-02-16,Ibuprofen,200,Once daily,90,Dr. Kumar,4,Hospital Pharmacy,1064,No
+R0055,P0329,2023-12-18,Aspirin,75,Twice daily,7,Dr. Singh,2,Apollo Pharmacy,197,No
+R0056,P0734,2022-03-09,Not Recorded,,Twice daily,7,Dr. Menon,5,Apollo Pharmacy,861,No
+R0057,P0098,2023-09-06,Metformin,500,Three times daily,7,Dr. Reddy,2,Apollo Pharmacy,57,Yes
+R0058,P0016,2024-07-07,Ibuprofen,200,Three times daily,30,Dr. Menon,1,Hospital Pharmacy,1664,No
+R0059,P0954,2021-09-18,Not Recorded,,As needed,30,Dr. Reddy,1,Apollo Pharmacy,191,No
+R0060,P0100,2024-07-18,Amlodipine,10,Three times daily,14,Dr. Nair,1,Jan Aushadhi,1658,No
+R0061,P0169,2023-06-28,Ibuprofen,400,Weekly,60,Dr. Sharma,0,MedPlus,1586,Yes
+R0062,P0765,2021-02-25,Levothyroxine,0.15,Three times daily,30,Dr. Singh,2,Hospital Pharmacy,1485,No
+R0063,P0834,2023-02-03,Ibuprofen,200,Once daily,90,Dr. Patel,3,Hospital Pharmacy,876,Yes
+R0064,P0971,2023-12-26,Salbutamol,4,Three times daily,90,Dr. Kumar,3,Hospital Pharmacy,572,No
+R0065,P0468,2022-06-14,Atorvastatin,80,Twice daily,60,Dr. Reddy,4,MedPlus,2000,No
+R0066,P0220,2020-08-28,Salbutamol,4,Twice daily,14,Dr. Menon,2,Hospital Pharmacy,133,No
+R0067,P0015,2021-08-16,Aspirin,75,Once daily,30,Dr. Nair,3,Hospital Pharmacy,998,No
+R0068,P0471,2022-08-23,Aspirin,75,Once daily,60,Dr. Sharma,1,Local Pharmacy,838,No
+R0069,P0881,2024-04-10,Not Recorded,,Once daily,7,Dr. Singh,3,Apollo Pharmacy,381,No
+R0070,P0124,2024-11-07,Salbutamol,4,Weekly,14,Dr. Patel,4,Apollo Pharmacy,1808,No
+R0071,P0886,2023-01-05,Salbutamol,4,Weekly,30,Dr. Singh,1,Local Pharmacy,585,No
+R0072,P0614,2021-02-25,Atorvastatin,80,Once daily,30,Dr. Menon,5,Hospital Pharmacy,1767,No
+R0073,P0584,2020-12-06,Metformin,500,As needed,60,Dr. Sharma,2,Hospital Pharmacy,771,No
+R0074,P0097,2021-01-07,Atorvastatin,20,Three times daily,14,Dr. Menon,4,Jan Aushadhi,1234,Yes
+R0075,P0116,2022-12-02,Levothyroxine,0.15,As needed,30,Dr. Patel,1,Jan Aushadhi,421,Yes
+R0076,P0030,2024-11-22,Ibuprofen,200,Twice daily,60,Dr. Patel,3,MedPlus,678,No
+R0077,P0809,2022-02-09,Levothyroxine,0.15,Weekly,7,Dr. Patel,5,Local Pharmacy,1538,No
+R0078,P0594,2021-12-17,Not Recorded,,Weekly,30,Dr. Reddy,1,MedPlus,1325,No
+R0079,P0512,2023-03-21,Atorvastatin,10,Twice daily,60,Dr. Nair,5,Local Pharmacy,739,No
+R0080,P0182,2022-09-28,Ibuprofen,200,As needed,90,Dr. Singh,3,Local Pharmacy,799,No
+R0081,P0370,2024-06-02,Ibuprofen,200,Twice daily,30,Dr. Patel,3,Jan Aushadhi,1269,Yes
+R0082,P0599,2021-12-09,Atorvastatin,80,Weekly,7,Dr. Reddy,1,Local Pharmacy,1661,No
+R0083,P0876,2020-09-23,Atorvastatin,10,Weekly,90,Dr. Sharma,5,Local Pharmacy,1789,No
+R0084,P0118,2022-01-14,Metformin,500,Once daily,7,Dr. Patel,1,Hospital Pharmacy,267,No
+R0085,P0316,2022-12-12,Metformin,500,Three times daily,14,Dr. Nair,3,Jan Aushadhi,1072,No
+R0086,P0777,2020-06-01,Levothyroxine,0.15,Weekly,7,Dr. Patel,0,Hospital Pharmacy,1997,No
+R0087,P0100,2024-06-26,Ibuprofen,400,Three times daily,60,Dr. Sharma,2,Hospital Pharmacy,1218,Yes
+R0088,P0351,2022-09-12,Atorvastatin,80,Once daily,60,Dr. Singh,4,Hospital Pharmacy,830,No
+R0089,P0683,2021-04-18,Ibuprofen,200,Twice daily,7,Dr. Iyer,0,MedPlus,1690,No
+R0090,P0780,2021-01-31,Aspirin,75,As needed,30,Dr. Nair,5,Apollo Pharmacy,167,No
+R0091,P0522,2024-06-23,Ibuprofen,200,Weekly,60,Dr. Kumar,2,Jan Aushadhi,1320,No
+R0092,P0107,2023-09-23,Not Recorded,,As needed,90,Dr. Nair,1,Local Pharmacy,1006,Yes
+R0093,P0122,2020-08-24,Not Recorded,,Weekly,7,Dr. Singh,5,Local Pharmacy,471,No
+R0094,P0748,2024-09-09,Ibuprofen,200,Weekly,60,Dr. Menon,3,Hospital Pharmacy,1180,No
+R0095,P0773,2020-05-08,Metformin,500,Weekly,30,Dr. Singh,1,Jan Aushadhi,1075,No
+R0096,P0992,2022-09-07,Levothyroxine,0.15,Twice daily,14,Dr. Iyer,2,Jan Aushadhi,1859,No
+R0097,P0053,2020-12-10,Ibuprofen,200,Twice daily,60,Dr. Iyer,3,Local Pharmacy,1862,No
+R0098,P0609,2022-03-17,Levothyroxine,0.15,Three times daily,90,Dr. Singh,5,Local Pharmacy,838,No
+R0099,P0839,2023-04-09,Levothyroxine,0.15,Once daily,30,Dr. Menon,5,Apollo Pharmacy,613,No
+R0100,P0929,2021-06-01,Not Recorded,,Once daily,14,Dr. Reddy,0,Jan Aushadhi,544,No
+R0101,P0508,2020-12-13,Metformin,500,Three times daily,90,Dr. Iyer,2,Apollo Pharmacy,1364,No
+R0102,P0341,2024-12-02,Metformin,500,As needed,30,Dr. Reddy,4,MedPlus,1632,No
+R0103,P0538,2020-01-15,Not Recorded,,Weekly,14,Dr. Nair,5,Hospital Pharmacy,811,No
+R0104,P0595,2021-01-21,Salbutamol,4,Weekly,7,Dr. Nair,3,Hospital Pharmacy,827,No
+R0105,P1000,2024-02-25,Metformin,500,Three times daily,7,Dr. Singh,1,Local Pharmacy,478,Yes
+R0106,P0991,2024-07-02,Levothyroxine,0.15,Three times daily,7,Dr. Iyer,1,Apollo Pharmacy,1710,No
+R0107,P0859,2020-03-01,Not Recorded,,Once daily,14,Dr. Iyer,2,Hospital Pharmacy,521,No
+R0108,P0647,2023-04-05,Ibuprofen,200,Twice daily,30,Dr. Iyer,3,Jan Aushadhi,1376,No
+R0109,P0273,2023-11-17,Ibuprofen,400,As needed,7,Dr. Nair,1,Apollo Pharmacy,1900,No
+R0110,P0202,2024-08-10,Aspirin,75,Once daily,30,Dr. Kumar,0,Hospital Pharmacy,630,Yes
+R0111,P0055,2024-12-01,Amlodipine,5,Twice daily,60,Dr. Iyer,0,Local Pharmacy,1696,Yes
+R0112,P0699,2024-11-24,Not Recorded,,As needed,30,Dr. Reddy,4,Local Pharmacy,1024,No
+R0113,P0208,2022-11-27,Atorvastatin,10,Once daily,60,Dr. Patel,2,Jan Aushadhi,490,No
+R0114,P0458,2024-10-31,Not Recorded,,As needed,90,Dr. Nair,2,MedPlus,1987,No
+R0115,P0685,2024-03-31,Salbutamol,4,Once daily,14,Dr. Singh,0,Local Pharmacy,1812,No
+R0116,P0343,2022-06-05,Aspirin,75,As needed,7,Dr. Patel,1,Hospital Pharmacy,423,No
+R0117,P0905,2024-01-12,Ibuprofen,200,Twice daily,90,Dr. Patel,1,Apollo Pharmacy,1057,No
+R0118,P0260,2022-01-15,Levothyroxine,0.15,Once daily,14,Dr. Nair,3,Local Pharmacy,1965,No
+R0119,P0010,2021-11-15,Metformin,500,Weekly,7,Dr. Sharma,5,Local Pharmacy,1780,No
+R0120,P0122,2024-12-20,Metformin,500,As needed,30,Dr. Sharma,3,MedPlus,981,No
+R0121,P0780,2023-01-06,Levothyroxine,0.15,Weekly,30,Dr. Nair,0,Apollo Pharmacy,570,No
+R0122,P0474,2021-03-12,Ibuprofen,400,Three times daily,30,Dr. Sharma,2,Jan Aushadhi,1320,No
+R0123,P0491,2021-01-13,Metformin,500,Once daily,14,Dr. Patel,3,Hospital Pharmacy,1829,No
+R0124,P0811,2023-09-20,Ibuprofen,400,Three times daily,14,Dr. Patel,3,Local Pharmacy,1574,No
+R0125,P0765,2023-07-02,Levothyroxine,0.15,Three times daily,7,Dr. Menon,5,Hospital Pharmacy,491,Yes
+R0126,P0205,2021-01-16,Metformin,500,Three times daily,60,Dr. Sharma,5,Jan Aushadhi,366,No
+R0127,P0635,2023-07-03,Metformin,500,Three times daily,14,Dr. Nair,5,MedPlus,1891,No
+R0128,P0622,2023-05-09,Ibuprofen,200,Twice daily,14,Dr. Sharma,4,Apollo Pharmacy,1914,No
+R0129,P0367,2024-10-06,Ibuprofen,200,Three times daily,7,Dr. Nair,0,Local Pharmacy,1273,Yes
+R0130,P0823,2021-12-24,Levothyroxine,0.15,Once daily,14,Dr. Singh,1,Apollo Pharmacy,102,Yes
+R0131,P0150,2024-11-09,Not Recorded,,Once daily,90,Dr. Menon,0,MedPlus,648,No
+R0132,P0206,2020-06-09,Salbutamol,4,Once daily,60,Dr. Kumar,0,Jan Aushadhi,1132,Yes
+R0133,P0801,2023-11-20,Metformin,500,Twice daily,7,Dr. Menon,2,Hospital Pharmacy,639,No
+R0134,P0223,2022-11-23,Not Recorded,,As needed,90,Dr. Singh,1,Hospital Pharmacy,1711,No
+R0135,P0278,2024-08-28,Not Recorded,,Three times daily,14,Dr. Patel,2,MedPlus,1147,No
+R0136,P0498,2020-10-24,Atorvastatin,80,Weekly,14,Dr. Iyer,2,Apollo Pharmacy,1251,No
+R0137,P0889,2020-07-20,Not Recorded,,Three times daily,30,Dr. Singh,5,Local Pharmacy,1635,Yes
+R0138,P0345,2021-11-24,Metformin,500,Once daily,90,Dr. Patel,4,Local Pharmacy,1540,No
+R0139,P0866,2021-09-13,Levothyroxine,0.15,Weekly,60,Dr. Iyer,0,Jan Aushadhi,80,No
+R0140,P0525,2023-02-09,Levothyroxine,0.15,Once daily,30,Dr. Sharma,4,Hospital Pharmacy,328,No
+R0141,P0296,2022-04-13,Levothyroxine,0.15,Twice daily,30,Dr. Sharma,3,Local Pharmacy,1269,No
+R0142,P0355,2024-05-24,Not Recorded,,Twice daily,30,Dr. Menon,4,Hospital Pharmacy,209,Yes
+R0143,P0520,2024-03-29,Salbutamol,4,Twice daily,60,Dr. Singh,2,Jan Aushadhi,965,No
+R0144,P0643,2022-10-14,Aspirin,75,Three times daily,90,Dr. Kumar,2,Jan Aushadhi,1850,Yes
+R0145,P0130,2021-03-20,Aspirin,75,Three times daily,90,Dr. Nair,3,Hospital Pharmacy,1012,Yes
+R0146,P0018,2022-10-07,Metformin,500,Three times daily,30,Dr. Menon,4,Jan Aushadhi,1171,No
+R0147,P0583,2023-11-10,Ibuprofen,200,Three times daily,7,Dr. Iyer,3,Apollo Pharmacy,454,No
+R0148,P0808,2022-05-13,Aspirin,75,Twice daily,30,Dr. Menon,4,Apollo Pharmacy,753,Yes
+R0149,P0953,2020-12-11,Aspirin,75,As needed,30,Dr. Sharma,3,Jan Aushadhi,303,No
+R0150,P0934,2024-05-07,Salbutamol,4,Twice daily,60,Dr. Iyer,2,Apollo Pharmacy,1699,Yes
+R0151,P0965,2021-08-02,Not Recorded,,Twice daily,30,Dr. Patel,3,MedPlus,164,No
+R0152,P0290,2022-01-16,Not Recorded,,Twice daily,30,Dr. Menon,2,Hospital Pharmacy,738,No
+R0153,P0946,2022-06-10,Salbutamol,4,As needed,90,Dr. Nair,1,Jan Aushadhi,1676,No
+R0154,P0717,2024-10-28,Ibuprofen,200,Weekly,7,Dr. Menon,0,Jan Aushadhi,1695,Yes
+R0155,P0031,2022-10-26,Ibuprofen,400,Once daily,30,Dr. Nair,0,Local Pharmacy,231,No
+R0156,P0933,2021-11-06,Aspirin,75,Three times daily,14,Dr. Patel,5,Hospital Pharmacy,985,No
+R0157,P0229,2022-03-11,Ibuprofen,200,Weekly,14,Dr. Patel,5,Local Pharmacy,123,No
+R0158,P0662,2023-10-23,Metformin,500,Once daily,30,Dr. Menon,4,Apollo Pharmacy,1273,Yes
+R0159,P0096,2020-08-09,Not Recorded,,Twice daily,14,Dr. Sharma,1,Local Pharmacy,633,Yes
+R0160,P0034,2023-06-05,Atorvastatin,80,Twice daily,14,Dr. Iyer,1,Local Pharmacy,1253,Yes
+R0161,P0190,2020-01-05,Atorvastatin,80,Weekly,60,Dr. Kumar,5,MedPlus,1196,No
+R0162,P0541,2021-08-31,Levothyroxine,0.15,Weekly,7,Dr. Iyer,3,Local Pharmacy,877,No
+R0163,P0766,2024-12-11,Levothyroxine,0.15,Twice daily,7,Dr. Nair,2,Hospital Pharmacy,1482,Yes
+R0164,P0191,2021-08-25,Salbutamol,4,As needed,60,Dr. Reddy,3,Jan Aushadhi,354,No
+R0165,P0315,2021-07-16,Metformin,500,As needed,90,Dr. Nair,5,Apollo Pharmacy,1609,No
+R0166,P0614,2024-08-07,Ibuprofen,200,Twice daily,60,Dr. Menon,4,MedPlus,1448,No
+R0167,P0455,2024-08-16,Levothyroxine,0.15,Weekly,90,Dr. Kumar,2,Local Pharmacy,1128,No
+R0168,P0680,2020-06-29,Levothyroxine,0.15,As needed,90,Dr. Nair,4,Hospital Pharmacy,1490,No
+R0169,P0256,2020-07-07,Not Recorded,,As needed,60,Dr. Reddy,5,Apollo Pharmacy,451,No
+R0170,P0011,2020-11-08,Ibuprofen,400,Weekly,7,Dr. Iyer,2,Hospital Pharmacy,845,No
+R0171,P0429,2023-09-29,Amlodipine,5,Weekly,14,Dr. Kumar,4,Apollo Pharmacy,547,No
+R0172,P0273,2022-02-24,Aspirin,75,Twice daily,7,Dr. Nair,3,Apollo Pharmacy,521,No
+R0173,P0724,2023-02-16,Levothyroxine,0.15,As needed,7,Dr. Nair,4,Local Pharmacy,1057,No
+R0174,P0724,2024-12-13,Not Recorded,,Weekly,14,Dr. Sharma,2,Jan Aushadhi,721,No
+R0175,P0703,2024-06-26,Not Recorded,,As needed,60,Dr. Menon,3,Hospital Pharmacy,839,Yes
+R0176,P0056,2024-12-20,Not Recorded,,Once daily,14,Dr. Iyer,5,Local Pharmacy,1384,No
+R0177,P0268,2023-08-01,Levothyroxine,0.15,Three times daily,14,Dr. Iyer,1,Apollo Pharmacy,1006,Yes
+R0178,P0377,2022-04-21,Amlodipine,10,As needed,30,Dr. Nair,2,Jan Aushadhi,413,Yes
+R0179,P0063,2021-08-20,Salbutamol,4,Weekly,60,Dr. Singh,2,Local Pharmacy,1515,Yes
+R0180,P0887,2022-01-25,Salbutamol,4,Twice daily,30,Dr. Patel,5,Hospital Pharmacy,239,No
+R0181,P0687,2023-09-08,Metformin,500,Three times daily,60,Dr. Menon,5,MedPlus,532,No
+R0182,P0325,2024-12-05,Not Recorded,,Weekly,7,Dr. Reddy,1,Apollo Pharmacy,1755,No
+R0183,P0727,2023-02-26,Aspirin,75,As needed,14,Dr. Kumar,3,Hospital Pharmacy,1466,Yes
+R0184,P0799,2021-07-25,Salbutamol,4,Twice daily,90,Dr. Patel,0,Local Pharmacy,133,Yes
+R0185,P0755,2024-08-13,Aspirin,75,Once daily,30,Dr. Kumar,1,Hospital Pharmacy,216,No
+R0186,P0358,2022-07-29,Levothyroxine,0.15,As needed,30,Dr. Sharma,2,Apollo Pharmacy,1018,Yes
+R0187,P0721,2021-01-04,Not Recorded,,Weekly,60,Dr. Patel,0,Jan Aushadhi,491,No
+R0188,P0926,2022-10-28,Atorvastatin,10,Three times daily,7,Dr. Singh,3,Jan Aushadhi,302,No
+R0189,P0042,2022-05-26,Amlodipine,5,Weekly,14,Dr. Kumar,0,Local Pharmacy,1175,No
+R0190,P0295,2021-11-25,Atorvastatin,80,As needed,7,Dr. Reddy,3,Apollo Pharmacy,1758,No
+R0191,P0045,2021-08-03,Atorvastatin,10,Weekly,14,Dr. Singh,2,Apollo Pharmacy,1688,Yes
+R0192,P0184,2022-04-27,Ibuprofen,200,Three times daily,60,Dr. Sharma,1,Apollo Pharmacy,462,No
+R0193,P0089,2022-04-27,Not Recorded,,Weekly,7,Dr. Iyer,1,Jan Aushadhi,979,No
+R0194,P0340,2021-11-23,Salbutamol,4,As needed,14,Dr. Sharma,5,Apollo Pharmacy,879,No
+R0195,P0766,2020-04-27,Salbutamol,4,Three times daily,7,Dr. Sharma,0,Jan Aushadhi,1900,No
+R0196,P0564,2022-09-25,Metformin,500,Weekly,7,Dr. Menon,3,MedPlus,1632,Yes
+R0197,P0995,2020-12-30,Amlodipine,10,Weekly,7,Dr. Iyer,3,Hospital Pharmacy,464,No
+R0198,P0996,2021-05-08,Not Recorded,,Twice daily,90,Dr. Nair,5,Apollo Pharmacy,84,No
+R0199,P0280,2022-12-20,Levothyroxine,0.15,Weekly,30,Dr. Patel,3,Jan Aushadhi,1018,Yes
+R0200,P0918,2022-06-24,Levothyroxine,0.15,Twice daily,7,Dr. Nair,0,Apollo Pharmacy,605,No
+R0201,P0406,2023-10-31,Levothyroxine,0.15,Weekly,30,Dr. Menon,5,MedPlus,1224,Yes
+R0202,P0147,2024-01-16,Metformin,500,Once daily,7,Dr. Menon,5,Jan Aushadhi,1164,Yes
+R0203,P0798,2021-10-09,Amlodipine,5,Weekly,14,Dr. Nair,2,Local Pharmacy,1636,No
+R0204,P0741,2021-05-22,Atorvastatin,40,Twice daily,14,Dr. Sharma,2,Local Pharmacy,1501,No
+R0205,P0717,2021-09-11,Atorvastatin,40,Once daily,7,Dr. Reddy,0,Local Pharmacy,1629,No
+R0206,P0239,2022-07-12,Aspirin,75,Twice daily,7,Dr. Singh,0,Jan Aushadhi,952,Yes
+R0207,P0114,2024-08-04,Salbutamol,4,Weekly,14,Dr. Nair,1,Hospital Pharmacy,1575,No
+R0208,P0095,2022-07-08,Not Recorded,,Weekly,7,Dr. Singh,3,Hospital Pharmacy,960,No
+R0209,P0038,2021-12-27,Amlodipine,10,Twice daily,90,Dr. Nair,0,MedPlus,167,No
+R0210,P0739,2022-01-13,Amlodipine,10,As needed,90,Dr. Nair,1,MedPlus,1049,No
+R0211,P0911,2022-02-08,Levothyroxine,0.15,As needed,7,Dr. Reddy,5,Jan Aushadhi,138,No
+R0212,P0359,2023-12-13,Levothyroxine,0.15,Three times daily,14,Dr. Menon,4,Apollo Pharmacy,1957,No
+R0213,P0479,2020-02-13,Aspirin,325,As needed,30,Dr. Sharma,4,Jan Aushadhi,852,No
+R0214,P0891,2020-01-26,Aspirin,75,Three times daily,60,Dr. Kumar,5,Apollo Pharmacy,971,Yes
+R0215,P0595,2023-09-17,Salbutamol,4,Once daily,14,Dr. Iyer,5,MedPlus,298,No
+R0216,P0525,2024-10-28,Metformin,500,Once daily,7,Dr. Nair,3,MedPlus,1253,Yes
+R0217,P0604,2021-07-24,Metformin,500,Weekly,7,Dr. Singh,0,MedPlus,1836,No
+R0218,P0140,2022-10-20,Ibuprofen,200,Twice daily,90,Dr. Sharma,2,Hospital Pharmacy,995,No
+R0219,P0844,2022-10-02,Aspirin,325,Once daily,7,Dr. Reddy,5,Hospital Pharmacy,1000,No
+R0220,P0715,2022-02-28,Salbutamol,4,Once daily,90,Dr. Menon,3,Hospital Pharmacy,1911,No
+R0221,P0314,2022-06-07,Metformin,500,As needed,14,Dr. Menon,4,Jan Aushadhi,849,Yes
+R0222,P0608,2024-08-01,Salbutamol,4,Once daily,30,Dr. Patel,1,Jan Aushadhi,871,No
+R0223,P0877,2024-02-02,Aspirin,325,Three times daily,90,Dr. Kumar,2,MedPlus,149,No
+R0224,P0366,2020-08-04,Ibuprofen,200,Three times daily,90,Dr. Iyer,5,Local Pharmacy,437,No
+R0225,P0555,2020-09-04,Salbutamol,4,Once daily,60,Dr. Singh,2,Hospital Pharmacy,970,No
+R0226,P0512,2022-07-12,Atorvastatin,20,Weekly,90,Dr. Menon,5,Hospital Pharmacy,678,No
+R0227,P0550,2021-04-26,Not Recorded,,Weekly,90,Dr. Singh,0,Apollo Pharmacy,768,No
+R0228,P0792,2020-03-14,Amlodipine,10,Twice daily,7,Dr. Iyer,2,Local Pharmacy,1361,Yes
+R0229,P0153,2022-02-20,Aspirin,75,Weekly,7,Dr. Iyer,4,Hospital Pharmacy,437,No
+R0230,P0379,2021-05-04,Metformin,500,Once daily,14,Dr. Singh,4,Apollo Pharmacy,131,No
+R0231,P0657,2022-03-16,Salbutamol,4,As needed,30,Dr. Nair,1,Jan Aushadhi,1776,No
+R0232,P0183,2022-05-17,Salbutamol,4,Twice daily,90,Dr. Reddy,4,Local Pharmacy,569,No
+R0233,P0517,2020-09-10,Amlodipine,10,Weekly,14,Dr. Iyer,4,Hospital Pharmacy,453,No
+R0234,P0764,2022-01-24,Amlodipine,10,Twice daily,90,Dr. Kumar,1,Apollo Pharmacy,1235,No
+R0235,P0085,2022-06-21,Aspirin,75,As needed,30,Dr. Sharma,1,Hospital Pharmacy,1383,No
+R0236,P0703,2024-01-17,Aspirin,75,Once daily,30,Dr. Menon,3,Local Pharmacy,1534,No
+R0237,P0800,2024-09-26,Amlodipine,10,Three times daily,14,Dr. Patel,1,Jan Aushadhi,483,No
+R0238,P0657,2021-10-15,Atorvastatin,20,Twice daily,90,Dr. Patel,0,Jan Aushadhi,1063,No
+R0239,P0033,2024-10-21,Salbutamol,4,Twice daily,7,Dr. Reddy,4,MedPlus,1551,No
+R0240,P0390,2023-04-26,Not Recorded,,Three times daily,60,Dr. Kumar,4,Jan Aushadhi,453,No
+R0241,P0591,2020-07-24,Ibuprofen,200,As needed,60,Dr. Sharma,4,Hospital Pharmacy,695,No
+R0242,P0017,2022-03-29,Levothyroxine,0.15,Weekly,30,Dr. Reddy,0,MedPlus,1659,Yes
+R0243,P0017,2021-09-06,Salbutamol,4,As needed,90,Dr. Singh,2,Hospital Pharmacy,445,No
+R0244,P0286,2024-09-19,Salbutamol,4,Once daily,7,Dr. Patel,4,Hospital Pharmacy,1846,No
+R0245,P0626,2023-06-28,Amlodipine,10,Twice daily,90,Dr. Nair,2,Local Pharmacy,707,No
+R0246,P0542,2021-09-20,Amlodipine,5,Once daily,30,Dr. Singh,0,Apollo Pharmacy,663,No
+R0247,P0379,2022-03-21,Metformin,500,Once daily,60,Dr. Reddy,5,Apollo Pharmacy,837,No
+R0248,P0310,2024-08-31,Not Recorded,,Three times daily,60,Dr. Kumar,0,Apollo Pharmacy,302,No
+R0249,P0350,2023-12-23,Levothyroxine,0.15,As needed,90,Dr. Kumar,1,Apollo Pharmacy,1216,No
+R0250,P0005,2022-09-30,Amlodipine,10,As needed,14,Dr. Reddy,1,Jan Aushadhi,838,No
+R0251,P0935,2020-05-07,Not Recorded,,Three times daily,60,Dr. Sharma,5,MedPlus,904,Yes
+R0252,P0816,2024-06-08,Atorvastatin,80,Weekly,7,Dr. Sharma,3,Hospital Pharmacy,1634,No
+R0253,P0111,2022-03-12,Atorvastatin,20,Twice daily,7,Dr. Reddy,5,MedPlus,1565,No
+R0254,P0001,2020-12-15,Salbutamol,4,Once daily,60,Dr. Menon,3,MedPlus,834,Yes
+R0255,P0928,2023-05-28,Not Recorded,,Three times daily,7,Dr. Menon,2,MedPlus,442,No
+R0256,P0691,2021-02-07,Ibuprofen,200,Three times daily,7,Dr. Kumar,4,Jan Aushadhi,1975,Yes
+R0257,P0337,2022-06-01,Not Recorded,,Once daily,60,Dr. Patel,5,Jan Aushadhi,1538,No
+R0258,P0562,2020-12-15,Metformin,500,Three times daily,14,Dr. Reddy,4,Apollo Pharmacy,398,Yes
+R0259,P0834,2023-04-12,Amlodipine,10,Once daily,30,Dr. Kumar,4,Hospital Pharmacy,1914,No
+R0260,P0516,2020-08-19,Levothyroxine,0.15,Three times daily,7,Dr. Patel,1,Hospital Pharmacy,791,No
+R0261,P0923,2023-03-28,Atorvastatin,80,Once daily,30,Dr. Kumar,3,Jan Aushadhi,365,Yes
+R0262,P0928,2020-09-04,Salbutamol,4,Once daily,7,Dr. Singh,2,MedPlus,361,Yes
+R0263,P0635,2022-11-02,Levothyroxine,0.15,Three times daily,60,Dr. Iyer,3,Jan Aushadhi,1328,No
+R0264,P0557,2020-05-31,Salbutamol,4,Twice daily,90,Dr. Patel,1,Local Pharmacy,986,No
+R0265,P0973,2023-05-27,Amlodipine,10,Three times daily,30,Dr. Patel,2,Apollo Pharmacy,1679,No
+R0266,P0737,2020-08-20,Metformin,500,Once daily,14,Dr. Sharma,4,Jan Aushadhi,1857,No
+R0267,P0223,2020-07-28,Not Recorded,,Weekly,14,Dr. Nair,2,Apollo Pharmacy,1162,No
+R0268,P0957,2024-01-04,Metformin,500,Twice daily,14,Dr. Reddy,3,Apollo Pharmacy,1980,No
+R0269,P0489,2024-09-03,Amlodipine,10,Twice daily,14,Dr. Sharma,1,Jan Aushadhi,555,No
+R0270,P0163,2021-05-10,Ibuprofen,200,Once daily,60,Dr. Singh,3,MedPlus,686,No
+R0271,P0634,2024-02-07,Atorvastatin,80,Weekly,90,Dr. Singh,5,Local Pharmacy,1500,No
+R0272,P0932,2022-08-20,Levothyroxine,0.15,Weekly,60,Dr. Singh,1,MedPlus,131,No
+R0273,P0666,2021-11-23,Salbutamol,4,Three times daily,7,Dr. Sharma,1,Apollo Pharmacy,1481,Yes
+R0274,P0904,2024-06-08,Not Recorded,,Once daily,7,Dr. Singh,1,Jan Aushadhi,1684,No
+R0275,P0824,2020-10-08,Not Recorded,,Twice daily,60,Dr. Menon,2,MedPlus,944,No
+R0276,P0608,2020-12-30,Aspirin,325,As needed,14,Dr. Menon,5,Apollo Pharmacy,499,Yes
+R0277,P0825,2023-02-03,Salbutamol,4,Weekly,90,Dr. Nair,3,Apollo Pharmacy,1423,No
+R0278,P0796,2024-09-04,Aspirin,75,As needed,90,Dr. Sharma,3,MedPlus,611,No
+R0279,P0667,2024-11-29,Atorvastatin,20,As needed,14,Dr. Patel,4,Hospital Pharmacy,1283,No
+R0280,P0593,2021-04-26,Amlodipine,10,Once daily,60,Dr. Kumar,5,MedPlus,1382,No
+R0281,P0327,2021-05-25,Levothyroxine,0.15,As needed,7,Dr. Menon,0,Local Pharmacy,1800,Yes
+R0282,P0508,2022-09-08,Not Recorded,,Weekly,90,Dr. Reddy,4,Jan Aushadhi,1398,No
+R0283,P0203,2024-05-21,Not Recorded,,As needed,90,Dr. Iyer,5,Local Pharmacy,306,Yes
+R0284,P0244,2023-01-24,Metformin,500,Three times daily,90,Dr. Menon,0,Hospital Pharmacy,1649,No
+R0285,P0566,2021-07-26,Not Recorded,,Twice daily,14,Dr. Menon,4,Jan Aushadhi,739,Yes
+R0286,P0201,2024-07-31,Atorvastatin,80,Once daily,30,Dr. Patel,2,Jan Aushadhi,247,No
+R0287,P0214,2023-09-12,Not Recorded,,Once daily,7,Dr. Iyer,3,Jan Aushadhi,751,Yes
+R0288,P0689,2021-04-16,Ibuprofen,200,As needed,30,Dr. Sharma,2,MedPlus,565,Yes
+R0289,P0504,2021-05-01,Aspirin,75,Twice daily,14,Dr. Reddy,1,Local Pharmacy,1823,No
+R0290,P0864,2022-10-25,Aspirin,325,Once daily,14,Dr. Kumar,1,Hospital Pharmacy,279,No
+R0291,P0529,2020-06-13,Aspirin,75,Weekly,90,Dr. Nair,2,Jan Aushadhi,1431,No
+R0292,P0760,2023-10-28,Not Recorded,,Once daily,7,Dr. Kumar,3,Jan Aushadhi,1991,No
+R0293,P0251,2024-03-31,Aspirin,325,Twice daily,7,Dr. Patel,2,Hospital Pharmacy,1772,No
+R0294,P0245,2020-08-03,Metformin,500,Weekly,60,Dr. Kumar,1,MedPlus,1722,No
+R0295,P0750,2024-04-19,Not Recorded,,Weekly,30,Dr. Sharma,0,Apollo Pharmacy,1717,Yes
+R0296,P0522,2024-06-28,Metformin,500,As needed,30,Dr. Menon,5,MedPlus,1437,Yes
+R0297,P0940,2020-04-01,Salbutamol,4,Weekly,14,Dr. Reddy,0,Jan Aushadhi,98,Yes
+R0298,P0459,2020-04-03,Salbutamol,4,Three times daily,60,Dr. Patel,3,Hospital Pharmacy,1013,No
+R0299,P0657,2024-06-11,Atorvastatin,10,Once daily,30,Dr. Singh,0,Apollo Pharmacy,1411,No
+R0300,P0986,2020-02-12,Levothyroxine,0.15,Three times daily,60,Dr. Reddy,1,Apollo Pharmacy,678,No
+R0301,P0133,2020-08-01,Metformin,500,Three times daily,7,Dr. Sharma,0,Jan Aushadhi,1777,No
+R0302,P0002,2020-05-14,Metformin,500,Three times daily,7,Dr. Nair,0,Apollo Pharmacy,738,No
+R0303,P0342,2024-03-06,Aspirin,75,Three times daily,14,Dr. Sharma,5,Local Pharmacy,1606,No
+R0304,P0702,2023-10-26,Salbutamol,4,Twice daily,90,Dr. Menon,3,Local Pharmacy,317,Yes
+R0305,P0501,2022-02-12,Amlodipine,10,Weekly,90,Dr. Singh,5,Hospital Pharmacy,1905,No
+R0306,P0503,2022-05-17,Aspirin,325,As needed,30,Dr. Patel,1,Hospital Pharmacy,1033,No
+R0307,P0673,2020-06-05,Salbutamol,4,Twice daily,90,Dr. Patel,4,Hospital Pharmacy,507,No
+R0308,P0659,2023-07-26,Salbutamol,4,Three times daily,90,Dr. Singh,1,MedPlus,613,No
+R0309,P0120,2023-04-17,Levothyroxine,0.15,Three times daily,90,Dr. Iyer,4,MedPlus,1371,No
+R0310,P0849,2024-01-23,Atorvastatin,20,Once daily,90,Dr. Sharma,3,Hospital Pharmacy,1396,No
+R0311,P0798,2021-09-30,Metformin,500,Once daily,30,Dr. Singh,2,Hospital Pharmacy,728,No
+R0312,P0929,2023-03-10,Amlodipine,10,Weekly,30,Dr. Nair,5,Local Pharmacy,1525,No
+R0313,P0034,2022-01-10,Levothyroxine,0.15,Three times daily,90,Dr. Nair,1,Hospital Pharmacy,424,No
+R0314,P0084,2023-10-12,Not Recorded,,Once daily,60,Dr. Nair,4,Jan Aushadhi,1785,No
+R0315,P0918,2022-07-23,Metformin,500,Once daily,60,Dr. Patel,2,Apollo Pharmacy,989,No
+R0316,P0191,2020-04-22,Not Recorded,,Three times daily,30,Dr. Nair,5,Jan Aushadhi,596,No
+R0317,P0960,2024-04-04,Metformin,500,Weekly,90,Dr. Iyer,3,Local Pharmacy,1480,No
+R0318,P0660,2024-01-05,Salbutamol,4,Once daily,7,Dr. Sharma,3,Apollo Pharmacy,1440,Yes
+R0319,P0948,2021-07-21,Metformin,500,Weekly,30,Dr. Singh,0,MedPlus,1652,No
+R0320,P0303,2022-04-04,Amlodipine,10,As needed,30,Dr. Singh,4,MedPlus,1877,No
+R0321,P0098,2024-12-23,Metformin,500,Three times daily,90,Dr. Iyer,3,Local Pharmacy,217,No
+R0322,P0264,2021-07-13,Salbutamol,4,Twice daily,30,Dr. Reddy,3,MedPlus,1474,No
+R0323,P0577,2023-01-28,Ibuprofen,200,Once daily,7,Dr. Sharma,0,Hospital Pharmacy,998,No
+R0324,P0798,2020-01-29,Atorvastatin,10,Twice daily,30,Dr. Singh,0,Jan Aushadhi,1400,No
+R0325,P0230,2024-05-28,Metformin,500,Twice daily,14,Dr. Reddy,3,Local Pharmacy,1632,No
+R0326,P0674,2021-06-09,Metformin,500,Twice daily,7,Dr. Reddy,1,Hospital Pharmacy,257,No
+R0327,P0453,2023-07-02,Salbutamol,4,As needed,90,Dr. Kumar,2,Local Pharmacy,95,No
+R0328,P0876,2022-12-16,Amlodipine,5,Twice daily,7,Dr. Patel,4,Local Pharmacy,1622,No
+R0329,P0251,2020-10-05,Atorvastatin,10,Three times daily,30,Dr. Iyer,2,MedPlus,1094,Yes
+R0330,P0171,2022-08-07,Not Recorded,,Once daily,60,Dr. Sharma,0,Apollo Pharmacy,605,No
+R0331,P0926,2024-04-03,Aspirin,75,Twice daily,14,Dr. Menon,3,Local Pharmacy,656,Yes
+R0332,P0996,2024-07-22,Not Recorded,,As needed,14,Dr. Menon,0,Apollo Pharmacy,470,Yes
+R0333,P0075,2024-08-09,Not Recorded,,Once daily,7,Dr. Patel,4,MedPlus,1360,No
+R0334,P0029,2022-02-15,Metformin,500,Once daily,14,Dr. Iyer,5,Hospital Pharmacy,467,Yes
+R0335,P0803,2020-03-08,Not Recorded,,Twice daily,14,Dr. Patel,5,Jan Aushadhi,592,No
+R0336,P0663,2024-11-05,Ibuprofen,400,As needed,14,Dr. Menon,1,Hospital Pharmacy,593,No
+R0337,P0324,2024-05-06,Ibuprofen,200,Once daily,60,Dr. Patel,5,Jan Aushadhi,1418,No
+R0338,P0277,2024-02-13,Salbutamol,4,Once daily,90,Dr. Reddy,2,Jan Aushadhi,479,No
+R0339,P0782,2024-05-04,Not Recorded,,Twice daily,60,Dr. Kumar,5,Hospital Pharmacy,805,Yes
+R0340,P0547,2020-08-06,Levothyroxine,0.15,Weekly,90,Dr. Reddy,0,Apollo Pharmacy,1686,No
+R0341,P0137,2021-02-03,Not Recorded,,Three times daily,90,Dr. Nair,2,Hospital Pharmacy,164,No
+R0342,P0972,2023-10-03,Not Recorded,,Twice daily,90,Dr. Sharma,2,MedPlus,1946,No
+R0343,P0324,2020-04-03,Aspirin,325,Weekly,7,Dr. Singh,1,Jan Aushadhi,580,No
+R0344,P0934,2020-09-26,Not Recorded,,Three times daily,60,Dr. Singh,3,Local Pharmacy,568,No
+R0345,P0798,2021-07-14,Ibuprofen,200,Weekly,14,Dr. Sharma,2,Local Pharmacy,628,Yes
+R0346,P0050,2022-06-09,Metformin,500,Weekly,90,Dr. Kumar,3,Jan Aushadhi,1168,No
+R0347,P0129,2024-02-28,Aspirin,75,Three times daily,14,Dr. Singh,3,Hospital Pharmacy,516,No
+R0348,P0925,2023-08-27,Levothyroxine,0.15,As needed,7,Dr. Patel,1,MedPlus,95,No
+R0349,P0025,2022-08-16,Salbutamol,4,Three times daily,30,Dr. Menon,5,Apollo Pharmacy,1285,No
+R0350,P0045,2020-07-08,Ibuprofen,200,Weekly,90,Dr. Nair,1,Jan Aushadhi,1009,Yes
+R0351,P0451,2023-02-28,Salbutamol,4,Twice daily,30,Dr. Patel,5,Local Pharmacy,657,No
+R0352,P0128,2023-11-05,Ibuprofen,400,Once daily,14,Dr. Kumar,2,MedPlus,1379,No
+R0353,P0768,2023-10-25,Levothyroxine,0.15,Weekly,90,Dr. Reddy,2,Apollo Pharmacy,991,No
+R0354,P0160,2023-11-05,Atorvastatin,40,Once daily,60,Dr. Reddy,4,Local Pharmacy,1536,No
+R0355,P0345,2024-06-23,Levothyroxine,0.15,Three times daily,90,Dr. Menon,3,Hospital Pharmacy,1843,Yes
+R0356,P0178,2022-07-07,Atorvastatin,80,Once daily,60,Dr. Reddy,5,Apollo Pharmacy,949,Yes
+R0357,P0542,2021-04-13,Salbutamol,4,Twice daily,30,Dr. Sharma,1,Apollo Pharmacy,1278,No
+R0358,P0404,2024-11-01,Salbutamol,4,As needed,7,Dr. Singh,3,Jan Aushadhi,1505,Yes
+R0359,P0785,2023-09-26,Levothyroxine,0.15,Three times daily,60,Dr. Menon,5,Jan Aushadhi,253,Yes
+R0360,P0168,2023-02-05,Ibuprofen,200,Weekly,7,Dr. Patel,0,Jan Aushadhi,63,No
+R0361,P0725,2024-11-15,Salbutamol,4,Weekly,14,Dr. Sharma,3,Jan Aushadhi,1440,No
+R0362,P0602,2021-12-31,Salbutamol,4,Weekly,14,Dr. Singh,3,Local Pharmacy,1036,No
+R0363,P0187,2021-02-26,Atorvastatin,20,Three times daily,14,Dr. Nair,5,Local Pharmacy,446,No
+R0364,P0733,2022-06-21,Atorvastatin,80,As needed,90,Dr. Kumar,0,Jan Aushadhi,295,Yes
+R0365,P0013,2020-10-09,Ibuprofen,200,As needed,60,Dr. Kumar,0,Jan Aushadhi,446,No
+R0366,P0977,2023-11-28,Ibuprofen,200,As needed,30,Dr. Nair,3,MedPlus,789,No
+R0367,P0488,2021-05-24,Amlodipine,5,Three times daily,14,Dr. Sharma,4,Hospital Pharmacy,1195,No
+R0368,P0068,2023-02-12,Aspirin,75,Once daily,90,Dr. Menon,0,Local Pharmacy,1325,No
+R0369,P0862,2021-04-22,Aspirin,75,Twice daily,7,Dr. Kumar,4,Local Pharmacy,444,No
+R0370,P0964,2020-06-24,Levothyroxine,0.15,Three times daily,7,Dr. Kumar,5,Local Pharmacy,1421,No
+R0371,P0622,2023-08-01,Metformin,500,Twice daily,60,Dr. Sharma,0,Hospital Pharmacy,170,No
+R0372,P0155,2020-12-19,Metformin,500,As needed,7,Dr. Kumar,0,Hospital Pharmacy,1246,No
+R0373,P0356,2021-01-03,Atorvastatin,80,Three times daily,90,Dr. Iyer,0,Apollo Pharmacy,530,No
+R0374,P0078,2024-07-22,Not Recorded,,Weekly,90,Dr. Singh,2,MedPlus,992,No
+R0375,P0457,2024-06-05,Metformin,500,Twice daily,14,Dr. Sharma,4,Hospital Pharmacy,1152,Yes
+R0376,P0814,2022-06-07,Metformin,500,Three times daily,7,Dr. Singh,2,MedPlus,396,No
+R0377,P0125,2021-03-28,Metformin,500,As needed,90,Dr. Iyer,3,Jan Aushadhi,1106,No
+R0378,P0333,2021-11-28,Not Recorded,,Weekly,30,Dr. Patel,2,Jan Aushadhi,138,No
+R0379,P0634,2024-08-24,Aspirin,75,Twice daily,60,Dr. Iyer,4,Jan Aushadhi,1436,No
+R0380,P0132,2022-07-01,Salbutamol,4,As needed,30,Dr. Patel,4,MedPlus,639,No
+R0381,P0041,2021-09-23,Atorvastatin,80,Weekly,30,Dr. Menon,0,Jan Aushadhi,1906,No
+R0382,P0150,2020-08-05,Aspirin,75,Three times daily,14,Dr. Reddy,4,Apollo Pharmacy,1807,No
+R0383,P0110,2022-05-21,Ibuprofen,200,Three times daily,7,Dr. Singh,4,Hospital Pharmacy,1426,No
+R0384,P0578,2022-11-12,Not Recorded,,Three times daily,60,Dr. Reddy,4,MedPlus,1588,Yes
+R0385,P0056,2022-03-20,Ibuprofen,200,Twice daily,60,Dr. Reddy,0,Hospital Pharmacy,966,No
+R0386,P0669,2023-03-31,Aspirin,75,Weekly,30,Dr. Nair,3,Local Pharmacy,157,Yes
+R0387,P0991,2020-11-23,Levothyroxine,0.15,Twice daily,7,Dr. Iyer,5,Jan Aushadhi,779,No
+R0388,P0949,2021-06-13,Atorvastatin,40,Weekly,7,Dr. Reddy,3,MedPlus,649,Yes
+R0389,P0495,2023-07-10,Atorvastatin,40,Three times daily,7,Dr. Singh,2,Local Pharmacy,1660,No
+R0390,P0443,2023-11-28,Salbutamol,4,Once daily,14,Dr. Kumar,3,Apollo Pharmacy,751,No
+R0391,P0121,2020-10-15,Not Recorded,,As needed,14,Dr. Patel,1,Apollo Pharmacy,59,Yes
+R0392,P0566,2024-05-17,Not Recorded,,Weekly,90,Dr. Menon,4,MedPlus,802,No
+R0393,P0146,2023-12-16,Levothyroxine,0.15,Three times daily,60,Dr. Iyer,0,MedPlus,1238,Yes
+R0394,P0897,2024-11-21,Not Recorded,,Weekly,14,Dr. Iyer,5,Hospital Pharmacy,144,No
+R0395,P0032,2021-02-18,Levothyroxine,0.15,Twice daily,60,Dr. Menon,5,Apollo Pharmacy,306,No
+R0396,P0445,2024-02-08,Levothyroxine,0.15,Weekly,60,Dr. Singh,0,Local Pharmacy,1690,Yes
+R0397,P0437,2020-03-31,Metformin,500,Three times daily,60,Dr. Patel,2,Apollo Pharmacy,556,No
+R0398,P0033,2020-04-14,Levothyroxine,0.15,Weekly,7,Dr. Singh,2,Jan Aushadhi,453,No
+R0399,P0574,2022-06-15,Amlodipine,10,As needed,14,Dr. Singh,3,Apollo Pharmacy,1841,Yes
+R0400,P0929,2022-01-02,Aspirin,325,As needed,30,Dr. Sharma,5,Jan Aushadhi,572,No
+R0401,P0854,2022-10-24,Ibuprofen,200,Once daily,90,Dr. Kumar,2,Hospital Pharmacy,1533,No
+R0402,P0315,2020-05-17,Levothyroxine,0.15,As needed,90,Dr. Menon,1,MedPlus,563,Yes
+R0403,P0744,2024-02-12,Aspirin,75,As needed,14,Dr. Reddy,5,Hospital Pharmacy,402,Yes
+R0404,P0649,2020-11-25,Salbutamol,4,Twice daily,90,Dr. Kumar,0,Jan Aushadhi,1203,Yes
+R0405,P0015,2022-08-02,Amlodipine,10,Twice daily,7,Dr. Reddy,5,Jan Aushadhi,1991,No
+R0406,P0946,2024-05-17,Not Recorded,,As needed,60,Dr. Patel,2,Jan Aushadhi,276,No
+R0407,P0666,2023-11-25,Ibuprofen,200,Once daily,30,Dr. Menon,3,Hospital Pharmacy,1256,No
+R0408,P0591,2020-06-22,Amlodipine,10,Three times daily,30,Dr. Singh,5,Local Pharmacy,1056,No
+R0409,P0770,2024-07-26,Ibuprofen,200,As needed,60,Dr. Iyer,3,Jan Aushadhi,1034,No
+R0410,P0048,2023-02-25,Not Recorded,,Once daily,90,Dr. Menon,5,Apollo Pharmacy,1250,No
+R0411,P0319,2021-11-05,Not Recorded,,Once daily,60,Dr. Menon,0,Jan Aushadhi,1223,No
+R0412,P0542,2020-10-02,Aspirin,75,As needed,30,Dr. Reddy,5,Jan Aushadhi,340,No
+R0413,P0006,2022-06-01,Amlodipine,10,Weekly,30,Dr. Sharma,3,Hospital Pharmacy,398,No
+R0414,P0803,2023-10-23,Atorvastatin,80,Weekly,60,Dr. Reddy,0,MedPlus,828,No
+R0415,P0144,2021-09-17,Ibuprofen,400,As needed,14,Dr. Sharma,1,Apollo Pharmacy,1688,Yes
+R0416,P0264,2021-05-21,Metformin,500,Once daily,90,Dr. Nair,4,Apollo Pharmacy,545,Yes
+R0417,P0919,2020-06-10,Amlodipine,5,Weekly,30,Dr. Sharma,3,Jan Aushadhi,565,No
+R0418,P0352,2022-12-07,Aspirin,75,Three times daily,14,Dr. Reddy,2,Apollo Pharmacy,1216,No
+R0419,P0107,2021-12-04,Amlodipine,10,Twice daily,60,Dr. Singh,2,Jan Aushadhi,981,No
+R0420,P0325,2020-05-29,Aspirin,75,Weekly,14,Dr. Singh,5,MedPlus,1394,No
+R0421,P0337,2021-12-15,Ibuprofen,200,Weekly,60,Dr. Nair,5,Apollo Pharmacy,1704,No
+R0422,P0728,2024-12-17,Ibuprofen,200,Three times daily,7,Dr. Singh,5,Hospital Pharmacy,1941,No
+R0423,P0335,2023-10-29,Ibuprofen,200,Once daily,90,Dr. Patel,5,Local Pharmacy,314,No
+R0424,P0882,2022-05-19,Levothyroxine,0.15,As needed,60,Dr. Kumar,4,Apollo Pharmacy,855,No
+R0425,P0141,2022-06-02,Not Recorded,,Once daily,60,Dr. Singh,1,Local Pharmacy,1035,Yes
+R0426,P0093,2024-07-22,Metformin,500,As needed,7,Dr. Sharma,5,Hospital Pharmacy,690,No
+R0427,P0857,2020-01-19,Atorvastatin,80,As needed,14,Dr. Patel,1,MedPlus,1638,No
+R0428,P0653,2020-06-03,Metformin,500,Three times daily,30,Dr. Iyer,1,Jan Aushadhi,1720,No
+R0429,P0428,2023-11-11,Salbutamol,4,Once daily,7,Dr. Iyer,2,Local Pharmacy,885,No
+R0430,P0648,2024-06-09,Atorvastatin,80,Twice daily,30,Dr. Sharma,4,Apollo Pharmacy,639,No
+R0431,P0750,2020-09-26,Ibuprofen,200,Three times daily,14,Dr. Patel,2,MedPlus,531,Yes
+R0432,P0659,2022-10-09,Not Recorded,,Weekly,90,Dr. Reddy,0,Jan Aushadhi,1880,No
+R0433,P0063,2020-10-16,Levothyroxine,0.15,Three times daily,14,Dr. Menon,0,Local Pharmacy,623,No
+R0434,P0015,2024-04-05,Atorvastatin,80,Twice daily,14,Dr. Sharma,4,Hospital Pharmacy,1295,No
+R0435,P0026,2020-10-13,Levothyroxine,0.15,Once daily,30,Dr. Nair,0,MedPlus,1908,Yes
+R0436,P0480,2022-09-18,Amlodipine,10,Weekly,14,Dr. Nair,5,Jan Aushadhi,1488,No
+R0437,P0962,2020-09-21,Aspirin,75,Twice daily,60,Dr. Iyer,2,Jan Aushadhi,576,No
+R0438,P0408,2020-05-12,Aspirin,75,As needed,30,Dr. Singh,1,Jan Aushadhi,706,No
+R0439,P0571,2020-08-06,Levothyroxine,0.15,Once daily,14,Dr. Iyer,3,Local Pharmacy,266,No
+R0440,P0913,2023-10-31,Atorvastatin,80,Twice daily,90,Dr. Kumar,4,Jan Aushadhi,417,No
+R0441,P0725,2020-04-14,Salbutamol,4,Three times daily,7,Dr. Patel,1,Jan Aushadhi,1750,No
+R0442,P0652,2021-05-26,Metformin,500,Twice daily,60,Dr. Menon,4,Apollo Pharmacy,1876,No
+R0443,P0832,2022-07-03,Aspirin,75,Twice daily,90,Dr. Patel,1,Hospital Pharmacy,1821,Yes
+R0444,P0227,2022-07-10,Amlodipine,10,Weekly,7,Dr. Kumar,3,Jan Aushadhi,1277,No
+R0445,P0581,2023-11-28,Not Recorded,,As needed,7,Dr. Reddy,1,MedPlus,1667,Yes
+R0446,P0432,2023-10-11,Salbutamol,4,Once daily,60,Dr. Menon,4,MedPlus,143,Yes
+R0447,P0735,2021-07-19,Levothyroxine,0.15,As needed,30,Dr. Nair,3,Jan Aushadhi,644,No
+R0448,P0216,2024-08-13,Salbutamol,4,Weekly,60,Dr. Patel,2,Apollo Pharmacy,370,Yes
+R0449,P0647,2020-04-25,Aspirin,325,Twice daily,14,Dr. Singh,3,Hospital Pharmacy,539,No
+R0450,P0161,2022-08-03,Metformin,500,Weekly,60,Dr. Menon,5,Local Pharmacy,267,Yes
+R0451,P0617,2021-03-23,Atorvastatin,80,Three times daily,14,Dr. Sharma,0,MedPlus,1254,Yes
+R0452,P0922,2020-05-02,Ibuprofen,200,Twice daily,30,Dr. Iyer,5,Local Pharmacy,1958,No
+R0453,P0906,2021-11-08,Levothyroxine,0.15,Three times daily,90,Dr. Iyer,0,Local Pharmacy,389,No
+R0454,P0988,2022-08-05,Metformin,500,Three times daily,30,Dr. Iyer,5,Apollo Pharmacy,501,No
+R0455,P0729,2021-08-10,Ibuprofen,200,As needed,90,Dr. Reddy,0,Jan Aushadhi,657,No
+R0456,P0753,2021-02-15,Not Recorded,,As needed,30,Dr. Singh,1,Jan Aushadhi,1598,Yes
+R0457,P0838,2022-11-20,Not Recorded,,As needed,60,Dr. Iyer,2,Hospital Pharmacy,789,No
+R0458,P0336,2024-06-04,Ibuprofen,200,Once daily,14,Dr. Nair,3,Jan Aushadhi,364,No
+R0459,P0584,2024-09-22,Ibuprofen,200,Three times daily,90,Dr. Reddy,5,Apollo Pharmacy,230,Yes
+R0460,P0578,2020-11-23,Salbutamol,4,Three times daily,7,Dr. Reddy,2,Jan Aushadhi,1032,No
+R0461,P0860,2024-01-15,Atorvastatin,40,Twice daily,14,Dr. Singh,3,Local Pharmacy,142,No
+R0462,P0072,2021-08-06,Salbutamol,4,Three times daily,14,Dr. Sharma,1,Hospital Pharmacy,1783,No
+R0463,P0048,2023-01-21,Amlodipine,10,As needed,14,Dr. Kumar,4,Hospital Pharmacy,342,Yes
+R0464,P0017,2023-06-23,Atorvastatin,20,Twice daily,30,Dr. Nair,4,Apollo Pharmacy,390,No
+R0465,P0034,2020-06-27,Levothyroxine,0.15,As needed,14,Dr. Reddy,0,Local Pharmacy,1699,No
+R0466,P0694,2023-08-16,Not Recorded,,Weekly,7,Dr. Singh,4,Apollo Pharmacy,1400,No
+R0467,P0770,2022-10-18,Ibuprofen,200,Weekly,7,Dr. Sharma,3,Hospital Pharmacy,369,No
+R0468,P0311,2022-03-28,Ibuprofen,200,As needed,90,Dr. Reddy,5,Hospital Pharmacy,504,No
+R0469,P0952,2023-11-02,Metformin,500,Weekly,30,Dr. Nair,4,Local Pharmacy,1085,No
+R0470,P0900,2023-10-29,Not Recorded,,Once daily,90,Dr. Menon,2,Hospital Pharmacy,420,No
+R0471,P0807,2023-07-20,Ibuprofen,200,Weekly,60,Dr. Kumar,3,Local Pharmacy,1208,No
+R0472,P0216,2024-07-11,Salbutamol,4,As needed,14,Dr. Singh,1,Jan Aushadhi,1520,No
+R0473,P0944,2023-01-11,Salbutamol,4,Once daily,30,Dr. Singh,1,Apollo Pharmacy,1649,No
+R0474,P0260,2023-07-30,Levothyroxine,0.15,As needed,60,Dr. Patel,0,Jan Aushadhi,255,No
+R0475,P0614,2024-02-01,Ibuprofen,200,Weekly,7,Dr. Iyer,4,Local Pharmacy,395,No
+R0476,P0776,2024-02-22,Aspirin,75,Twice daily,30,Dr. Reddy,4,Jan Aushadhi,1871,Yes
+R0477,P0773,2021-05-18,Not Recorded,,Weekly,60,Dr. Menon,3,MedPlus,520,No
+R0478,P0280,2020-04-06,Atorvastatin,80,Twice daily,7,Dr. Nair,4,MedPlus,298,No
+R0479,P0594,2024-02-26,Atorvastatin,20,As needed,60,Dr. Patel,1,Apollo Pharmacy,1061,No
+R0480,P0617,2024-05-26,Atorvastatin,80,Weekly,90,Dr. Sharma,0,Apollo Pharmacy,377,Yes
+R0481,P0079,2022-02-28,Atorvastatin,10,Weekly,30,Dr. Kumar,0,MedPlus,1334,No
+R0482,P0247,2023-04-02,Amlodipine,10,Twice daily,14,Dr. Patel,1,Apollo Pharmacy,1716,No
+R0483,P0653,2024-04-05,Atorvastatin,80,Once daily,30,Dr. Sharma,4,Hospital Pharmacy,413,Yes
+R0484,P0172,2022-09-20,Metformin,500,Twice daily,7,Dr. Iyer,3,Apollo Pharmacy,121,Yes
+R0485,P0188,2023-06-28,Not Recorded,,Once daily,14,Dr. Patel,5,Local Pharmacy,1045,No
+R0486,P0409,2023-03-24,Metformin,500,Once daily,7,Dr. Patel,3,Local Pharmacy,1829,No
+R0487,P0864,2024-12-14,Atorvastatin,80,Twice daily,30,Dr. Reddy,4,Apollo Pharmacy,576,No
+R0488,P0803,2024-11-04,Aspirin,75,Three times daily,7,Dr. Menon,2,Local Pharmacy,673,No
+R0489,P0634,2020-08-24,Amlodipine,10,Once daily,90,Dr. Singh,0,Apollo Pharmacy,1038,No
+R0490,P0546,2021-01-16,Metformin,500,Three times daily,7,Dr. Sharma,4,Apollo Pharmacy,1395,Yes
+R0491,P0882,2024-11-15,Atorvastatin,20,Weekly,7,Dr. Kumar,1,Apollo Pharmacy,281,No
+R0492,P0683,2023-10-27,Metformin,500,Three times daily,90,Dr. Nair,1,Jan Aushadhi,1479,Yes
+R0493,P0560,2021-04-23,Salbutamol,4,Three times daily,14,Dr. Singh,3,Apollo Pharmacy,789,No
+R0494,P0672,2024-11-14,Metformin,500,Once daily,14,Dr. Patel,0,Local Pharmacy,1007,No
+R0495,P0743,2021-08-17,Salbutamol,4,Twice daily,14,Dr. Iyer,3,MedPlus,257,Yes
+R0496,P0411,2022-07-02,Amlodipine,5,As needed,60,Dr. Iyer,5,Apollo Pharmacy,1274,Yes
+R0497,P0184,2021-10-17,Amlodipine,10,Twice daily,90,Dr. Iyer,2,Apollo Pharmacy,935,No
+R0498,P0240,2024-05-15,Metformin,500,Twice daily,7,Dr. Reddy,0,Local Pharmacy,1454,No
+R0499,P0214,2023-08-05,Metformin,500,Once daily,30,Dr. Nair,0,Hospital Pharmacy,1118,No
+R0500,P0799,2020-06-01,Metformin,500,Three times daily,7,Dr. Singh,2,Jan Aushadhi,55,No
+R0501,P0514,2021-10-17,Salbutamol,4,Three times daily,60,Dr. Singh,3,MedPlus,526,No
+R0502,P0517,2021-05-28,Ibuprofen,200,Weekly,60,Dr. Sharma,5,MedPlus,1195,No
+R0503,P0025,2023-08-25,Aspirin,75,Three times daily,30,Dr. Sharma,2,Hospital Pharmacy,525,No
+R0504,P0336,2024-01-10,Metformin,500,As needed,14,Dr. Singh,1,Local Pharmacy,1363,No
+R0505,P0249,2024-01-24,Salbutamol,4,Twice daily,90,Dr. Sharma,0,Hospital Pharmacy,1909,No
+R0506,P0134,2020-01-23,Not Recorded,,Once daily,14,Dr. Patel,1,Jan Aushadhi,106,No
+R0507,P0917,2021-02-04,Ibuprofen,200,Once daily,7,Dr. Sharma,2,MedPlus,416,No
+R0508,P0043,2022-04-01,Not Recorded,,Once daily,60,Dr. Reddy,3,MedPlus,1522,Yes
+R0509,P0472,2020-04-10,Ibuprofen,200,Weekly,30,Dr. Singh,4,Local Pharmacy,1918,No
+R0510,P0975,2021-02-03,Amlodipine,10,Three times daily,7,Dr. Singh,5,Hospital Pharmacy,101,No
+R0511,P0650,2021-09-01,Amlodipine,10,Weekly,90,Dr. Patel,4,MedPlus,1921,Yes
+R0512,P0103,2024-03-22,Levothyroxine,0.15,Three times daily,60,Dr. Singh,5,Local Pharmacy,1001,No
+R0513,P0427,2020-05-25,Not Recorded,,Three times daily,90,Dr. Iyer,5,MedPlus,247,No
+R0514,P0040,2023-03-09,Salbutamol,4,Once daily,60,Dr. Iyer,2,Jan Aushadhi,203,No
+R0515,P0891,2022-08-13,Metformin,500,Twice daily,14,Dr. Sharma,2,Jan Aushadhi,521,No
+R0516,P0463,2022-10-30,Salbutamol,4,As needed,14,Dr. Menon,1,Apollo Pharmacy,171,No
+R0517,P0652,2023-04-19,Salbutamol,4,Three times daily,90,Dr. Singh,1,Jan Aushadhi,1501,No
+R0518,P0179,2022-07-28,Salbutamol,4,Weekly,14,Dr. Nair,5,Jan Aushadhi,1484,No
+R0519,P0914,2023-11-02,Metformin,500,Three times daily,7,Dr. Nair,4,Hospital Pharmacy,871,No
+R0520,P0201,2024-01-02,Levothyroxine,0.15,As needed,30,Dr. Reddy,2,Apollo Pharmacy,1437,No
+R0521,P0255,2023-04-14,Atorvastatin,20,As needed,30,Dr. Kumar,5,Apollo Pharmacy,1284,Yes
+R0522,P0567,2024-02-10,Ibuprofen,200,As needed,60,Dr. Kumar,1,Local Pharmacy,559,No
+R0523,P0997,2024-11-09,Atorvastatin,80,Twice daily,30,Dr. Sharma,3,Apollo Pharmacy,165,Yes
+R0524,P0421,2022-05-18,Atorvastatin,10,Three times daily,7,Dr. Patel,2,Apollo Pharmacy,238,No
+R0525,P0408,2023-11-13,Atorvastatin,20,Three times daily,14,Dr. Iyer,1,Local Pharmacy,400,No
+R0526,P0187,2024-12-21,Atorvastatin,10,Three times daily,60,Dr. Sharma,2,Jan Aushadhi,595,No
+R0527,P0372,2024-06-24,Amlodipine,10,Three times daily,14,Dr. Reddy,2,Apollo Pharmacy,222,Yes
+R0528,P0108,2022-08-14,Not Recorded,,Weekly,30,Dr. Reddy,4,Jan Aushadhi,1029,No
+R0529,P0171,2024-04-16,Amlodipine,10,Weekly,90,Dr. Reddy,1,Jan Aushadhi,825,No
+R0530,P0518,2020-08-12,Not Recorded,,Twice daily,90,Dr. Patel,0,Local Pharmacy,609,No
+R0531,P0658,2023-06-04,Salbutamol,4,As needed,30,Dr. Kumar,4,Hospital Pharmacy,1849,No
+R0532,P0178,2021-06-02,Aspirin,325,Twice daily,30,Dr. Nair,5,Hospital Pharmacy,1316,No
+R0533,P0384,2024-04-15,Amlodipine,10,Twice daily,7,Dr. Sharma,3,Jan Aushadhi,1707,Yes
+R0534,P0268,2022-01-24,Amlodipine,10,Weekly,14,Dr. Reddy,3,Hospital Pharmacy,413,No
+R0535,P0050,2021-11-26,Aspirin,325,Weekly,14,Dr. Reddy,2,Apollo Pharmacy,206,Yes
+R0536,P0742,2022-10-27,Amlodipine,10,Three times daily,60,Dr. Reddy,1,Local Pharmacy,1145,No
+R0537,P0963,2020-12-10,Levothyroxine,0.15,Once daily,7,Dr. Reddy,5,Local Pharmacy,77,No
+R0538,P0431,2024-02-17,Ibuprofen,200,Once daily,60,Dr. Iyer,1,Local Pharmacy,1920,No
+R0539,P0622,2020-07-28,Salbutamol,4,Once daily,90,Dr. Singh,4,MedPlus,840,No
+R0540,P0010,2022-05-19,Amlodipine,10,Three times daily,60,Dr. Patel,2,Hospital Pharmacy,68,Yes
+R0541,P0111,2020-12-03,Not Recorded,,Twice daily,14,Dr. Patel,3,MedPlus,53,No
+R0542,P0780,2020-04-17,Salbutamol,4,Twice daily,90,Dr. Iyer,4,Apollo Pharmacy,1358,No
+R0543,P0116,2020-12-19,Metformin,500,As needed,7,Dr. Reddy,5,Hospital Pharmacy,1172,No
+R0544,P0145,2022-01-31,Metformin,500,As needed,90,Dr. Iyer,3,Hospital Pharmacy,1288,No
+R0545,P0518,2024-11-27,Levothyroxine,0.15,Once daily,7,Dr. Patel,2,MedPlus,619,No
+R0546,P0140,2021-06-11,Ibuprofen,200,As needed,14,Dr. Singh,1,Apollo Pharmacy,1494,No
+R0547,P0070,2024-01-11,Not Recorded,,Three times daily,14,Dr. Menon,5,Hospital Pharmacy,1501,No
+R0548,P0468,2021-10-24,Aspirin,325,As needed,14,Dr. Singh,5,Hospital Pharmacy,1081,No
+R0549,P0608,2021-04-15,Metformin,500,Three times daily,60,Dr. Singh,4,Local Pharmacy,1401,No
+R0550,P0400,2022-06-27,Ibuprofen,200,As needed,30,Dr. Patel,0,Jan Aushadhi,1251,No
+R0551,P0620,2021-07-12,Amlodipine,10,Once daily,30,Dr. Nair,4,MedPlus,534,No
+R0552,P0997,2024-07-13,Ibuprofen,200,Once daily,14,Dr. Menon,4,Local Pharmacy,1317,No
+R0553,P0436,2024-01-07,Metformin,500,Weekly,60,Dr. Nair,2,Jan Aushadhi,1435,No
+R0554,P0929,2022-03-15,Metformin,500,Three times daily,7,Dr. Kumar,0,MedPlus,231,No
+R0555,P0133,2022-03-08,Salbutamol,4,Twice daily,60,Dr. Reddy,5,Jan Aushadhi,1923,Yes
+R0556,P0540,2020-02-17,Salbutamol,4,Three times daily,30,Dr. Reddy,0,Hospital Pharmacy,764,No
+R0557,P0330,2022-04-10,Not Recorded,,Three times daily,14,Dr. Reddy,5,Apollo Pharmacy,1013,No
+R0558,P0783,2024-02-03,Not Recorded,,As needed,60,Dr. Menon,2,Local Pharmacy,1885,No
+R0559,P0498,2024-11-27,Levothyroxine,0.15,Three times daily,14,Dr. Menon,0,Apollo Pharmacy,399,No
+R0560,P0961,2024-08-01,Levothyroxine,0.15,As needed,90,Dr. Sharma,0,Local Pharmacy,1699,No
+R0561,P0792,2020-12-13,Salbutamol,4,As needed,90,Dr. Kumar,4,Jan Aushadhi,1202,No
+R0562,P0336,2024-12-01,Salbutamol,4,Weekly,60,Dr. Singh,2,Hospital Pharmacy,1996,Yes
+R0563,P0146,2020-05-03,Atorvastatin,80,Weekly,30,Dr. Reddy,0,Local Pharmacy,51,Yes
+R0564,P0574,2021-06-21,Amlodipine,10,Weekly,7,Dr. Kumar,2,Apollo Pharmacy,899,No
+R0565,P0482,2024-12-25,Not Recorded,,Weekly,30,Dr. Patel,5,Apollo Pharmacy,1433,No
+R0566,P0385,2023-12-15,Atorvastatin,20,Twice daily,90,Dr. Reddy,3,MedPlus,689,No
+R0567,P0741,2022-06-08,Salbutamol,4,Three times daily,7,Dr. Menon,1,MedPlus,864,No
+R0568,P0210,2021-06-23,Ibuprofen,200,Once daily,90,Dr. Singh,4,Local Pharmacy,436,No
+R0569,P0148,2022-12-03,Salbutamol,4,As needed,30,Dr. Nair,5,Apollo Pharmacy,1466,Yes
+R0570,P0294,2020-07-28,Amlodipine,10,Once daily,60,Dr. Sharma,1,Apollo Pharmacy,1746,No
+R0571,P0063,2022-10-30,Not Recorded,,Three times daily,7,Dr. Reddy,1,Local Pharmacy,1386,No
+R0572,P0056,2023-09-23,Salbutamol,4,Once daily,90,Dr. Nair,0,Apollo Pharmacy,1015,Yes
+R0573,P0749,2020-11-20,Amlodipine,5,Weekly,14,Dr. Iyer,3,Local Pharmacy,1071,No
+R0574,P0802,2022-08-07,Aspirin,75,As needed,30,Dr. Singh,3,Jan Aushadhi,781,No
+R0575,P0306,2021-11-08,Metformin,500,Three times daily,90,Dr. Patel,4,Jan Aushadhi,1700,No
+R0576,P0207,2022-01-03,Amlodipine,5,Once daily,14,Dr. Iyer,4,Apollo Pharmacy,1225,No
+R0577,P0381,2021-02-24,Atorvastatin,80,Once daily,90,Dr. Kumar,1,Apollo Pharmacy,436,Yes
+R0578,P0211,2022-01-17,Amlodipine,10,Weekly,30,Dr. Menon,5,MedPlus,1001,Yes
+R0579,P0147,2022-02-10,Levothyroxine,0.15,As needed,14,Dr. Iyer,0,Local Pharmacy,951,No
+R0580,P0735,2020-08-05,Not Recorded,,Once daily,30,Dr. Reddy,4,Local Pharmacy,944,No
+R0581,P0110,2022-05-10,Levothyroxine,0.15,Twice daily,30,Dr. Kumar,3,Hospital Pharmacy,978,No
+R0582,P0056,2020-12-22,Levothyroxine,0.15,As needed,90,Dr. Menon,3,Apollo Pharmacy,756,No
+R0583,P0683,2020-03-09,Salbutamol,4,Three times daily,90,Dr. Nair,3,Local Pharmacy,1623,Yes
+R0584,P0165,2022-02-05,Salbutamol,4,Three times daily,90,Dr. Patel,4,Hospital Pharmacy,664,No
+R0585,P0975,2020-06-18,Ibuprofen,200,Three times daily,90,Dr. Patel,5,Hospital Pharmacy,615,No
+R0586,P0857,2024-07-30,Ibuprofen,200,Three times daily,30,Dr. Iyer,2,Jan Aushadhi,345,No
+R0587,P0845,2023-04-11,Metformin,500,Three times daily,7,Dr. Menon,1,Jan Aushadhi,1837,No
+R0588,P0898,2024-12-04,Ibuprofen,200,Weekly,30,Dr. Menon,2,Local Pharmacy,1873,Yes
+R0589,P0807,2020-05-21,Aspirin,325,As needed,90,Dr. Menon,0,MedPlus,1879,No
+R0590,P0385,2022-07-13,Metformin,500,Weekly,14,Dr. Iyer,3,Apollo Pharmacy,1603,No
+R0591,P0926,2020-04-01,Salbutamol,4,Once daily,7,Dr. Reddy,5,MedPlus,995,No
+R0592,P0922,2023-12-27,Metformin,500,As needed,14,Dr. Reddy,5,Local Pharmacy,137,No
+R0593,P0109,2022-04-27,Amlodipine,10,Three times daily,7,Dr. Singh,4,Hospital Pharmacy,311,Yes
+R0594,P0395,2024-12-17,Levothyroxine,0.15,As needed,30,Dr. Kumar,3,Jan Aushadhi,641,No
+R0595,P0735,2022-10-26,Atorvastatin,80,Twice daily,90,Dr. Iyer,3,Hospital Pharmacy,743,Yes
+R0596,P0983,2021-12-28,Metformin,500,As needed,90,Dr. Patel,2,Jan Aushadhi,1571,No
+R0597,P0113,2023-11-19,Not Recorded,,As needed,60,Dr. Patel,3,Local Pharmacy,1196,No
+R0598,P0045,2023-03-04,Atorvastatin,40,Twice daily,60,Dr. Reddy,3,MedPlus,749,No
+R0599,P0322,2020-09-01,Ibuprofen,200,Once daily,14,Dr. Nair,4,Jan Aushadhi,900,No
+R0600,P0192,2020-09-26,Levothyroxine,0.15,Once daily,90,Dr. Kumar,2,Local Pharmacy,1293,No
+R0601,P0069,2023-04-30,Salbutamol,4,Twice daily,60,Dr. Singh,5,Jan Aushadhi,1192,No
+R0602,P0594,2022-09-22,Levothyroxine,0.15,As needed,90,Dr. Iyer,5,Apollo Pharmacy,224,No
+R0603,P0953,2021-04-04,Metformin,500,Twice daily,60,Dr. Sharma,2,Apollo Pharmacy,846,No
+R0604,P0185,2024-04-09,Not Recorded,,Weekly,7,Dr. Iyer,2,Apollo Pharmacy,531,Yes
+R0605,P0964,2020-09-03,Salbutamol,4,Three times daily,60,Dr. Sharma,0,Local Pharmacy,849,No
+R0606,P0997,2020-08-09,Amlodipine,10,Weekly,60,Dr. Nair,3,MedPlus,1763,No
+R0607,P0684,2021-12-09,Atorvastatin,80,As needed,7,Dr. Iyer,1,Apollo Pharmacy,444,Yes
+R0608,P0424,2021-01-21,Not Recorded,,As needed,14,Dr. Menon,3,Local Pharmacy,815,No
+R0609,P0636,2024-02-06,Levothyroxine,0.15,Weekly,90,Dr. Reddy,0,MedPlus,1686,No
+R0610,P0901,2020-01-18,Metformin,500,Twice daily,60,Dr. Nair,0,Apollo Pharmacy,1590,No
+R0611,P0316,2024-04-19,Salbutamol,4,As needed,30,Dr. Iyer,1,Jan Aushadhi,310,No
+R0612,P0806,2021-11-30,Ibuprofen,200,Once daily,90,Dr. Kumar,0,Apollo Pharmacy,1759,Yes
+R0613,P0704,2024-09-22,Ibuprofen,400,Weekly,30,Dr. Iyer,1,MedPlus,1201,No
+R0614,P0205,2023-08-23,Amlodipine,10,Once daily,7,Dr. Kumar,4,MedPlus,1005,No
+R0615,P0815,2023-05-19,Metformin,500,Twice daily,60,Dr. Iyer,3,Local Pharmacy,518,No
+R0616,P0667,2024-01-14,Levothyroxine,0.15,Twice daily,90,Dr. Patel,5,Apollo Pharmacy,374,No
+R0617,P0975,2024-10-04,Not Recorded,,Weekly,30,Dr. Menon,0,Apollo Pharmacy,461,No
+R0618,P0626,2020-04-10,Salbutamol,4,Weekly,30,Dr. Sharma,1,Local Pharmacy,789,No
+R0619,P0354,2023-07-20,Atorvastatin,80,Once daily,14,Dr. Kumar,5,Jan Aushadhi,1564,No
+R0620,P0130,2024-09-27,Aspirin,325,Three times daily,60,Dr. Singh,0,Hospital Pharmacy,1343,No
+R0621,P0049,2024-07-23,Atorvastatin,10,Three times daily,60,Dr. Singh,4,MedPlus,984,Yes
+R0622,P0129,2023-12-06,Ibuprofen,200,Twice daily,30,Dr. Reddy,4,Hospital Pharmacy,197,No
+R0623,P0164,2024-06-25,Atorvastatin,80,Weekly,14,Dr. Sharma,5,MedPlus,721,Yes
+R0624,P0284,2023-04-17,Aspirin,75,As needed,60,Dr. Reddy,4,MedPlus,553,No
+R0625,P0744,2020-06-22,Ibuprofen,400,Three times daily,60,Dr. Iyer,2,Apollo Pharmacy,1090,No
+R0626,P0982,2020-10-01,Ibuprofen,200,Weekly,30,Dr. Reddy,5,Hospital Pharmacy,1414,Yes
+R0627,P0911,2024-10-21,Salbutamol,4,Three times daily,90,Dr. Reddy,4,Jan Aushadhi,438,No
+R0628,P0759,2024-10-23,Not Recorded,,As needed,60,Dr. Iyer,0,Apollo Pharmacy,1931,No
+R0629,P0352,2023-07-04,Not Recorded,,Once daily,90,Dr. Patel,5,Jan Aushadhi,1267,No
+R0630,P0738,2022-03-30,Aspirin,75,Twice daily,14,Dr. Nair,4,Jan Aushadhi,1966,No
+R0631,P0393,2024-07-10,Metformin,500,Weekly,30,Dr. Patel,1,Local Pharmacy,112,No
+R0632,P0393,2020-08-05,Not Recorded,,Twice daily,60,Dr. Sharma,5,Hospital Pharmacy,1059,Yes
+R0633,P0959,2022-06-16,Salbutamol,4,Twice daily,7,Dr. Nair,5,Apollo Pharmacy,1177,Yes
+R0634,P0967,2020-05-16,Salbutamol,4,Weekly,90,Dr. Iyer,3,Local Pharmacy,927,No
+R0635,P0454,2020-12-01,Metformin,500,As needed,14,Dr. Reddy,2,Hospital Pharmacy,508,No
+R0636,P0371,2022-05-11,Aspirin,75,As needed,7,Dr. Sharma,2,Local Pharmacy,1400,No
+R0637,P0503,2024-07-07,Levothyroxine,0.15,Twice daily,90,Dr. Iyer,3,Local Pharmacy,119,No
+R0638,P0267,2022-03-11,Aspirin,75,Weekly,14,Dr. Patel,3,Jan Aushadhi,1536,Yes
+R0639,P0605,2024-03-01,Not Recorded,,As needed,90,Dr. Singh,5,Apollo Pharmacy,1521,Yes
+R0640,P0774,2021-12-25,Ibuprofen,200,Once daily,7,Dr. Kumar,2,Apollo Pharmacy,243,No
+R0641,P0991,2023-04-22,Salbutamol,4,As needed,14,Dr. Menon,2,Local Pharmacy,1642,Yes
+R0642,P0703,2020-03-07,Not Recorded,,Once daily,30,Dr. Sharma,0,Jan Aushadhi,840,Yes
+R0643,P0852,2021-10-08,Aspirin,325,Once daily,7,Dr. Sharma,0,Hospital Pharmacy,1425,Yes
+R0644,P0990,2024-12-25,Metformin,500,Twice daily,90,Dr. Menon,2,Local Pharmacy,953,No
+R0645,P0646,2021-09-24,Aspirin,75,Twice daily,60,Dr. Nair,4,MedPlus,1185,No
+R0646,P0108,2021-03-07,Amlodipine,10,Weekly,30,Dr. Iyer,3,MedPlus,1122,No
+R0647,P0147,2020-08-11,Atorvastatin,10,Three times daily,30,Dr. Kumar,5,Hospital Pharmacy,1355,No
+R0648,P0671,2024-06-11,Salbutamol,4,Once daily,7,Dr. Patel,4,MedPlus,452,No
+R0649,P0616,2021-09-06,Metformin,500,Three times daily,14,Dr. Reddy,0,Apollo Pharmacy,692,No
+R0650,P0637,2023-07-03,Metformin,500,Twice daily,14,Dr. Nair,4,Hospital Pharmacy,1503,No
+R0651,P0696,2022-05-07,Aspirin,75,As needed,7,Dr. Iyer,1,Hospital Pharmacy,1232,No
+R0652,P0918,2024-09-11,Amlodipine,10,Three times daily,7,Dr. Nair,4,Hospital Pharmacy,1725,No
+R0653,P0564,2021-03-22,Aspirin,75,Three times daily,14,Dr. Sharma,4,MedPlus,1095,No
+R0654,P0418,2021-05-04,Salbutamol,4,Weekly,14,Dr. Singh,5,MedPlus,419,No
+R0655,P0771,2022-02-21,Atorvastatin,80,Twice daily,7,Dr. Singh,0,Jan Aushadhi,1961,No
+R0656,P0573,2020-06-12,Not Recorded,,Twice daily,14,Dr. Patel,0,Local Pharmacy,1093,No
+R0657,P0058,2021-11-29,Aspirin,325,As needed,60,Dr. Singh,3,MedPlus,1264,No
+R0658,P0722,2024-05-21,Salbutamol,4,Once daily,14,Dr. Sharma,1,Hospital Pharmacy,959,No
+R0659,P0824,2022-06-15,Levothyroxine,0.15,Three times daily,90,Dr. Kumar,1,MedPlus,478,No
+R0660,P0014,2022-02-13,Aspirin,75,Weekly,60,Dr. Patel,4,Apollo Pharmacy,595,No
+R0661,P0679,2020-12-24,Ibuprofen,200,Three times daily,60,Dr. Patel,1,Local Pharmacy,627,No
+R0662,P0489,2021-06-13,Not Recorded,,Three times daily,30,Dr. Nair,3,Jan Aushadhi,1617,No
+R0663,P0364,2022-06-27,Levothyroxine,0.15,Three times daily,90,Dr. Kumar,2,Apollo Pharmacy,1525,No
+R0664,P0671,2024-09-23,Metformin,500,Once daily,90,Dr. Menon,0,MedPlus,1727,Yes
+R0665,P0323,2024-02-15,Ibuprofen,200,Twice daily,14,Dr. Menon,0,Jan Aushadhi,991,No
+R0666,P0294,2024-02-16,Ibuprofen,200,Once daily,30,Dr. Sharma,5,Local Pharmacy,1587,Yes
+R0667,P0994,2023-05-31,Atorvastatin,80,Twice daily,7,Dr. Nair,2,Local Pharmacy,712,Yes
+R0668,P0182,2024-04-04,Aspirin,75,Weekly,60,Dr. Sharma,1,Jan Aushadhi,1578,No
+R0669,P0386,2021-02-19,Atorvastatin,80,Twice daily,90,Dr. Kumar,1,Jan Aushadhi,1327,No
+R0670,P0142,2021-07-25,Not Recorded,,Once daily,30,Dr. Patel,2,Jan Aushadhi,1529,No
+R0671,P0874,2022-12-22,Salbutamol,4,Twice daily,90,Dr. Sharma,5,Apollo Pharmacy,1696,No
+R0672,P0985,2021-07-05,Salbutamol,4,Once daily,60,Dr. Patel,5,Hospital Pharmacy,1580,No
+R0673,P0792,2020-11-25,Ibuprofen,200,As needed,30,Dr. Singh,3,Apollo Pharmacy,1877,No
+R0674,P0648,2022-08-19,Metformin,500,Weekly,30,Dr. Reddy,3,Hospital Pharmacy,1601,No
+R0675,P0771,2024-11-17,Salbutamol,4,Weekly,7,Dr. Nair,0,Hospital Pharmacy,367,No
+R0676,P0742,2023-03-17,Levothyroxine,0.15,Twice daily,14,Dr. Kumar,4,MedPlus,1825,No
+R0677,P0190,2021-12-14,Atorvastatin,80,Weekly,30,Dr. Patel,4,Jan Aushadhi,612,No
+R0678,P0377,2021-07-23,Amlodipine,10,Weekly,90,Dr. Kumar,2,Hospital Pharmacy,1888,No
+R0679,P0088,2021-06-19,Metformin,500,Twice daily,30,Dr. Iyer,1,MedPlus,465,No
+R0680,P0518,2020-11-04,Ibuprofen,200,Twice daily,30,Dr. Reddy,4,MedPlus,681,No
+R0681,P0594,2024-07-23,Ibuprofen,200,As needed,7,Dr. Iyer,4,Hospital Pharmacy,1511,No
+R0682,P0670,2020-10-12,Amlodipine,10,Twice daily,30,Dr. Sharma,4,Local Pharmacy,403,No
+R0683,P0929,2023-01-03,Not Recorded,,Three times daily,14,Dr. Reddy,3,Local Pharmacy,153,No
+R0684,P0216,2020-02-11,Salbutamol,4,Three times daily,90,Dr. Singh,1,Hospital Pharmacy,1274,No
+R0685,P0405,2022-08-14,Atorvastatin,40,Twice daily,7,Dr. Iyer,1,Apollo Pharmacy,83,No
+R0686,P0397,2020-03-26,Amlodipine,10,Twice daily,60,Dr. Kumar,4,MedPlus,532,No
+R0687,P0718,2024-12-28,Ibuprofen,200,Weekly,7,Dr. Reddy,5,Local Pharmacy,626,Yes
+R0688,P0647,2020-07-03,Ibuprofen,400,Twice daily,30,Dr. Nair,5,MedPlus,518,Yes
+R0689,P0063,2023-12-31,Amlodipine,10,As needed,14,Dr. Iyer,3,Apollo Pharmacy,1589,No
+R0690,P0537,2021-07-15,Not Recorded,,Three times daily,30,Dr. Patel,2,MedPlus,1142,No
+R0691,P0465,2023-06-14,Ibuprofen,200,Twice daily,90,Dr. Menon,0,MedPlus,1348,Yes
+R0692,P0524,2021-10-01,Ibuprofen,200,Once daily,60,Dr. Iyer,5,MedPlus,1565,Yes
+R0693,P0188,2024-11-09,Ibuprofen,200,Three times daily,60,Dr. Sharma,5,MedPlus,955,No
+R0694,P0628,2023-09-13,Not Recorded,,Weekly,90,Dr. Patel,5,Local Pharmacy,1875,No
+R0695,P0924,2021-10-01,Levothyroxine,0.15,Once daily,60,Dr. Iyer,5,Local Pharmacy,1167,No
+R0696,P0328,2022-08-21,Atorvastatin,80,Twice daily,7,Dr. Iyer,2,MedPlus,1841,No
+R0697,P0934,2023-10-31,Levothyroxine,0.15,Twice daily,90,Dr. Nair,2,Jan Aushadhi,1570,No
+R0698,P0868,2024-09-07,Metformin,500,Once daily,7,Dr. Sharma,5,Local Pharmacy,1598,No
+R0699,P0632,2022-11-22,Not Recorded,,Twice daily,14,Dr. Sharma,2,MedPlus,1771,No
+R0700,P0445,2022-06-29,Amlodipine,10,Weekly,30,Dr. Nair,1,Apollo Pharmacy,1639,Yes
+R0701,P0512,2024-04-13,Amlodipine,10,As needed,90,Dr. Menon,2,Jan Aushadhi,1556,Yes
+R0702,P0175,2023-02-26,Salbutamol,4,Weekly,14,Dr. Kumar,0,Apollo Pharmacy,1089,Yes
+R0703,P0366,2024-05-29,Salbutamol,4,Weekly,90,Dr. Menon,1,MedPlus,1780,No
+R0704,P0894,2022-03-14,Metformin,500,Twice daily,60,Dr. Iyer,1,Jan Aushadhi,143,No
+R0705,P0778,2020-04-26,Aspirin,325,Twice daily,14,Dr. Reddy,5,Hospital Pharmacy,179,No
+R0706,P0909,2023-05-15,Levothyroxine,0.15,Once daily,14,Dr. Kumar,2,MedPlus,1569,No
+R0707,P0499,2021-05-28,Ibuprofen,400,Twice daily,14,Dr. Nair,4,Jan Aushadhi,655,Yes
+R0708,P0777,2023-10-22,Atorvastatin,40,As needed,30,Dr. Reddy,1,Hospital Pharmacy,1246,No
+R0709,P0159,2024-09-22,Not Recorded,,Weekly,7,Dr. Nair,1,MedPlus,1120,No
+R0710,P0656,2021-06-05,Amlodipine,10,Weekly,60,Dr. Nair,1,Hospital Pharmacy,1378,Yes
+R0711,P0528,2021-10-15,Metformin,500,Once daily,30,Dr. Singh,5,MedPlus,735,Yes
+R0712,P0857,2021-10-07,Amlodipine,10,Twice daily,14,Dr. Singh,3,Apollo Pharmacy,264,Yes
+R0713,P0630,2020-04-16,Aspirin,75,Three times daily,30,Dr. Singh,4,Apollo Pharmacy,1213,Yes
+R0714,P0709,2020-05-26,Aspirin,75,As needed,30,Dr. Sharma,0,Apollo Pharmacy,1504,No
+R0715,P0366,2022-03-18,Levothyroxine,0.15,As needed,30,Dr. Singh,1,Local Pharmacy,651,No
+R0716,P0614,2022-02-13,Ibuprofen,200,Once daily,60,Dr. Kumar,1,Local Pharmacy,825,Yes
+R0717,P0786,2021-08-21,Aspirin,75,Once daily,14,Dr. Sharma,4,MedPlus,1162,Yes
+R0718,P0198,2022-06-12,Atorvastatin,80,Twice daily,30,Dr. Kumar,4,Hospital Pharmacy,1330,No
+R0719,P0005,2021-09-18,Atorvastatin,80,Twice daily,30,Dr. Patel,3,MedPlus,330,No
+R0720,P0623,2024-05-04,Not Recorded,,As needed,30,Dr. Kumar,5,Local Pharmacy,907,No
+R0721,P0970,2023-02-18,Metformin,500,Once daily,60,Dr. Nair,3,Local Pharmacy,1121,Yes
+R0722,P0471,2021-10-07,Salbutamol,4,Weekly,7,Dr. Nair,2,Apollo Pharmacy,1048,No
+R0723,P0908,2021-07-02,Salbutamol,4,Weekly,14,Dr. Nair,0,Apollo Pharmacy,1328,No
+R0724,P0247,2023-05-12,Not Recorded,,As needed,7,Dr. Menon,1,Apollo Pharmacy,1278,No
+R0725,P0901,2021-04-29,Levothyroxine,0.15,Once daily,7,Dr. Patel,2,Hospital Pharmacy,1708,No
+R0726,P0856,2024-01-14,Levothyroxine,0.15,Three times daily,30,Dr. Singh,1,Local Pharmacy,1803,No
+R0727,P0038,2021-07-18,Metformin,500,As needed,60,Dr. Patel,4,Jan Aushadhi,796,No
+R0728,P0881,2021-11-19,Aspirin,75,Twice daily,90,Dr. Iyer,0,MedPlus,1408,No
+R0729,P0792,2023-11-08,Levothyroxine,0.15,Three times daily,60,Dr. Nair,3,Hospital Pharmacy,1901,Yes
+R0730,P0945,2020-04-14,Metformin,500,Once daily,60,Dr. Menon,3,Hospital Pharmacy,1358,No
+R0731,P0912,2021-03-15,Metformin,500,Twice daily,7,Dr. Singh,5,Local Pharmacy,1692,Yes
+R0732,P0694,2024-01-12,Ibuprofen,200,Weekly,7,Dr. Iyer,2,Hospital Pharmacy,997,No
+R0733,P0238,2022-04-20,Atorvastatin,20,Once daily,7,Dr. Sharma,2,Hospital Pharmacy,1809,No
+R0734,P0451,2023-02-12,Ibuprofen,200,Once daily,14,Dr. Iyer,2,Local Pharmacy,1471,No
+R0735,P0563,2024-08-30,Amlodipine,10,Twice daily,90,Dr. Patel,1,Local Pharmacy,1602,No
+R0736,P0934,2023-08-21,Salbutamol,4,Weekly,90,Dr. Patel,4,Local Pharmacy,102,No
+R0737,P0103,2024-01-12,Not Recorded,,Weekly,30,Dr. Menon,1,Local Pharmacy,1510,No
+R0738,P0064,2023-12-17,Levothyroxine,0.15,As needed,60,Dr. Nair,0,Hospital Pharmacy,707,No
+R0739,P0580,2022-04-06,Aspirin,75,As needed,7,Dr. Iyer,4,Jan Aushadhi,572,Yes
+R0740,P0278,2024-03-15,Levothyroxine,0.15,Once daily,7,Dr. Reddy,0,Local Pharmacy,806,No
+R0741,P0047,2020-11-01,Atorvastatin,80,Once daily,7,Dr. Iyer,2,MedPlus,960,No
+R0742,P0163,2023-04-11,Ibuprofen,200,Twice daily,14,Dr. Menon,5,Jan Aushadhi,365,No
+R0743,P0947,2021-02-26,Levothyroxine,0.15,Weekly,60,Dr. Kumar,2,MedPlus,1682,No
+R0744,P0707,2021-02-03,Ibuprofen,200,Three times daily,30,Dr. Singh,5,Jan Aushadhi,1091,No
+R0745,P0857,2023-02-21,Atorvastatin,80,As needed,7,Dr. Sharma,5,Jan Aushadhi,434,No
+R0746,P0364,2023-08-19,Metformin,500,As needed,60,Dr. Singh,0,Hospital Pharmacy,713,No
+R0747,P0732,2022-04-01,Metformin,500,Once daily,60,Dr. Reddy,1,MedPlus,576,Yes
+R0748,P0987,2020-11-19,Not Recorded,,Once daily,7,Dr. Reddy,0,Apollo Pharmacy,1893,Yes
+R0749,P0419,2023-10-28,Ibuprofen,400,As needed,60,Dr. Menon,1,Local Pharmacy,1640,Yes
+R0750,P0449,2020-08-14,Salbutamol,4,Weekly,60,Dr. Patel,3,Local Pharmacy,486,No
+R0751,P0010,2022-04-20,Levothyroxine,0.15,As needed,14,Dr. Sharma,5,Jan Aushadhi,481,Yes
+R0752,P0499,2024-01-13,Ibuprofen,200,As needed,14,Dr. Kumar,3,MedPlus,344,No
+R0753,P0320,2021-05-19,Amlodipine,10,Twice daily,90,Dr. Patel,2,Hospital Pharmacy,682,No
+R0754,P0280,2024-12-19,Aspirin,75,Three times daily,60,Dr. Sharma,2,Local Pharmacy,1702,No
+R0755,P0913,2022-11-15,Salbutamol,4,Once daily,14,Dr. Iyer,4,MedPlus,850,Yes
+R0756,P0328,2023-12-25,Not Recorded,,Twice daily,60,Dr. Patel,1,Jan Aushadhi,110,No
+R0757,P0232,2020-07-10,Salbutamol,4,Once daily,60,Dr. Iyer,3,Local Pharmacy,881,No
+R0758,P0294,2023-09-05,Metformin,500,Twice daily,14,Dr. Reddy,1,MedPlus,1466,No
+R0759,P0579,2021-07-22,Atorvastatin,20,Twice daily,14,Dr. Iyer,0,Local Pharmacy,1176,Yes
+R0760,P0375,2023-02-08,Amlodipine,10,Weekly,7,Dr. Menon,3,Apollo Pharmacy,432,Yes
+R0761,P0229,2022-02-13,Aspirin,325,Weekly,90,Dr. Iyer,2,Jan Aushadhi,730,No
+R0762,P0137,2022-04-17,Amlodipine,10,Once daily,7,Dr. Singh,0,Jan Aushadhi,1413,No
+R0763,P0510,2020-01-18,Not Recorded,,Weekly,30,Dr. Sharma,4,Local Pharmacy,1138,No
+R0764,P0911,2024-06-21,Levothyroxine,0.15,Once daily,14,Dr. Nair,2,Hospital Pharmacy,1243,No
+R0765,P0672,2020-12-20,Not Recorded,,As needed,90,Dr. Kumar,3,Apollo Pharmacy,692,No
+R0766,P0026,2020-03-12,Ibuprofen,200,Twice daily,30,Dr. Menon,0,Jan Aushadhi,228,No
+R0767,P0820,2024-04-08,Aspirin,325,Three times daily,7,Dr. Nair,3,Hospital Pharmacy,562,No
+R0768,P0224,2020-05-17,Salbutamol,4,Twice daily,30,Dr. Reddy,2,Hospital Pharmacy,1373,Yes
+R0769,P0686,2020-05-15,Aspirin,75,Twice daily,7,Dr. Nair,2,Local Pharmacy,1613,Yes
+R0770,P0407,2021-07-21,Ibuprofen,200,Three times daily,14,Dr. Iyer,2,Apollo Pharmacy,359,No
+R0771,P0131,2024-09-30,Levothyroxine,0.15,As needed,7,Dr. Patel,0,MedPlus,602,Yes
+R0772,P0172,2023-04-08,Aspirin,75,Weekly,90,Dr. Reddy,0,Hospital Pharmacy,1281,No
+R0773,P0253,2022-07-05,Levothyroxine,0.15,Once daily,14,Dr. Iyer,4,MedPlus,1048,No
+R0774,P0009,2024-01-30,Metformin,500,Once daily,30,Dr. Sharma,2,Hospital Pharmacy,135,Yes
+R0775,P0275,2020-02-02,Atorvastatin,10,Three times daily,7,Dr. Menon,0,Hospital Pharmacy,1767,Yes
+R0776,P0712,2024-01-18,Metformin,500,As needed,14,Dr. Menon,5,Hospital Pharmacy,1525,No
+R0777,P0830,2024-06-30,Metformin,500,Twice daily,7,Dr. Nair,0,MedPlus,891,No
+R0778,P0583,2021-09-13,Ibuprofen,200,Twice daily,7,Dr. Kumar,2,Local Pharmacy,967,No
+R0779,P0795,2021-06-12,Salbutamol,4,Once daily,14,Dr. Menon,4,Hospital Pharmacy,1819,No
+R0780,P0407,2024-05-10,Salbutamol,4,As needed,30,Dr. Reddy,4,Jan Aushadhi,1276,Yes
+R0781,P0868,2020-12-18,Ibuprofen,200,Weekly,14,Dr. Sharma,1,Apollo Pharmacy,211,No
+R0782,P0763,2022-06-05,Not Recorded,,Three times daily,60,Dr. Patel,3,Local Pharmacy,775,No
+R0783,P0872,2024-10-28,Amlodipine,10,Once daily,30,Dr. Menon,0,Jan Aushadhi,531,No
+R0784,P0298,2023-08-22,Amlodipine,10,Three times daily,30,Dr. Sharma,4,Local Pharmacy,345,No
+R0785,P0195,2024-06-14,Salbutamol,4,Twice daily,14,Dr. Sharma,3,Apollo Pharmacy,605,No
+R0786,P0395,2021-06-05,Amlodipine,10,As needed,7,Dr. Nair,5,Hospital Pharmacy,795,No
+R0787,P0502,2021-05-29,Not Recorded,,As needed,7,Dr. Sharma,5,Jan Aushadhi,1801,No
+R0788,P0591,2021-05-17,Levothyroxine,0.15,Weekly,14,Dr. Menon,2,Jan Aushadhi,1771,No
+R0789,P0692,2023-08-01,Aspirin,75,Weekly,30,Dr. Patel,4,Apollo Pharmacy,81,No
+R0790,P0627,2022-02-23,Not Recorded,,Weekly,14,Dr. Kumar,2,Hospital Pharmacy,899,No
+R0791,P0975,2022-07-27,Ibuprofen,200,Twice daily,14,Dr. Nair,3,Hospital Pharmacy,533,Yes
+R0792,P0826,2020-12-22,Aspirin,75,Twice daily,30,Dr. Patel,4,Apollo Pharmacy,1305,No
+R0793,P0989,2021-11-25,Aspirin,325,Weekly,7,Dr. Kumar,1,Hospital Pharmacy,86,Yes
+R0794,P0882,2022-07-19,Aspirin,75,Once daily,60,Dr. Kumar,4,Jan Aushadhi,793,Yes
+R0795,P0137,2024-03-13,Ibuprofen,200,Weekly,30,Dr. Reddy,3,Apollo Pharmacy,1641,No
+R0796,P0683,2021-03-13,Levothyroxine,0.15,Three times daily,14,Dr. Patel,0,Apollo Pharmacy,431,No
+R0797,P0754,2023-12-05,Amlodipine,10,Weekly,60,Dr. Iyer,3,Hospital Pharmacy,1354,Yes
+R0798,P0910,2022-05-19,Ibuprofen,200,As needed,30,Dr. Singh,3,Apollo Pharmacy,1588,Yes
+R0799,P0730,2020-07-18,Amlodipine,10,Once daily,30,Dr. Sharma,4,Apollo Pharmacy,1093,No
+R0800,P0253,2024-02-27,Aspirin,325,Weekly,14,Dr. Iyer,0,MedPlus,1365,No
+R0801,P0481,2023-12-28,Aspirin,325,Weekly,30,Dr. Nair,1,Jan Aushadhi,341,No
+R0802,P0333,2021-03-09,Atorvastatin,80,Twice daily,14,Dr. Reddy,1,Jan Aushadhi,1862,No
+R0803,P0489,2022-07-12,Salbutamol,4,As needed,30,Dr. Menon,3,Jan Aushadhi,148,No
+R0804,P0110,2023-09-10,Not Recorded,,Once daily,7,Dr. Reddy,4,Jan Aushadhi,934,Yes
+R0805,P0233,2023-12-27,Ibuprofen,200,Weekly,14,Dr. Iyer,5,Hospital Pharmacy,1051,No
+R0806,P0181,2024-07-19,Metformin,500,Three times daily,60,Dr. Menon,5,Hospital Pharmacy,1630,No
+R0807,P0378,2023-09-20,Levothyroxine,0.15,As needed,7,Dr. Iyer,4,Apollo Pharmacy,1447,No
+R0808,P0539,2021-11-28,Atorvastatin,10,Once daily,14,Dr. Menon,2,Local Pharmacy,216,No
+R0809,P0730,2023-09-24,Aspirin,75,Three times daily,60,Dr. Singh,5,Local Pharmacy,1125,Yes
+R0810,P0533,2024-04-08,Ibuprofen,200,As needed,7,Dr. Nair,4,Jan Aushadhi,1316,No
+R0811,P0799,2023-07-29,Not Recorded,,Weekly,14,Dr. Patel,0,Hospital Pharmacy,736,No
+R0812,P0178,2021-04-15,Not Recorded,,Once daily,7,Dr. Reddy,3,Apollo Pharmacy,1062,No
+R0813,P0585,2022-05-15,Salbutamol,4,Twice daily,90,Dr. Iyer,2,Jan Aushadhi,1618,No
+R0814,P0696,2022-08-09,Amlodipine,10,As needed,90,Dr. Kumar,1,MedPlus,140,Yes
+R0815,P0024,2024-06-03,Metformin,500,Three times daily,14,Dr. Iyer,5,Local Pharmacy,1270,Yes
+R0816,P0405,2021-01-08,Not Recorded,,Three times daily,60,Dr. Menon,4,Jan Aushadhi,270,No
+R0817,P0888,2023-04-08,Metformin,500,As needed,60,Dr. Patel,5,MedPlus,1409,Yes
+R0818,P0002,2023-12-31,Levothyroxine,0.15,Three times daily,90,Dr. Singh,1,Jan Aushadhi,370,No
+R0819,P0496,2024-10-22,Levothyroxine,0.15,Weekly,60,Dr. Iyer,2,Apollo Pharmacy,1318,No
+R0820,P0836,2022-11-23,Atorvastatin,80,Once daily,30,Dr. Patel,3,MedPlus,1250,No
+R0821,P0160,2024-03-01,Not Recorded,,Twice daily,14,Dr. Reddy,1,Apollo Pharmacy,720,No
+R0822,P0968,2022-06-03,Aspirin,75,As needed,60,Dr. Singh,3,Apollo Pharmacy,563,No
+R0823,P0398,2024-06-24,Not Recorded,,As needed,30,Dr. Sharma,1,MedPlus,68,No
+R0824,P0726,2023-08-18,Aspirin,75,Once daily,30,Dr. Sharma,3,Local Pharmacy,203,No
+R0825,P0889,2022-11-10,Metformin,500,As needed,7,Dr. Sharma,3,Jan Aushadhi,857,No
+R0826,P0909,2023-12-20,Ibuprofen,200,As needed,30,Dr. Singh,1,MedPlus,990,Yes
+R0827,P0769,2020-12-14,Levothyroxine,0.15,Twice daily,30,Dr. Iyer,3,Hospital Pharmacy,1394,No
+R0828,P0802,2024-02-14,Metformin,500,Twice daily,30,Dr. Nair,3,Hospital Pharmacy,811,No
+R0829,P0905,2022-01-12,Not Recorded,,As needed,60,Dr. Singh,1,Jan Aushadhi,1543,Yes
+R0830,P0486,2023-02-21,Amlodipine,10,Once daily,60,Dr. Kumar,4,Apollo Pharmacy,1386,No
+R0831,P0832,2022-08-02,Ibuprofen,200,As needed,7,Dr. Kumar,5,Local Pharmacy,230,No
+R0832,P0625,2023-11-29,Atorvastatin,80,As needed,14,Dr. Patel,4,Local Pharmacy,410,No
+R0833,P0342,2022-03-18,Levothyroxine,0.15,Twice daily,90,Dr. Sharma,4,Jan Aushadhi,180,No
+R0834,P0403,2024-12-25,Ibuprofen,200,Once daily,7,Dr. Iyer,1,Local Pharmacy,347,Yes
+R0835,P0812,2020-04-20,Not Recorded,,Once daily,60,Dr. Reddy,0,Local Pharmacy,1095,No
+R0836,P0892,2024-02-26,Metformin,500,Three times daily,90,Dr. Patel,0,Apollo Pharmacy,1567,No
+R0837,P0784,2024-11-03,Atorvastatin,80,As needed,14,Dr. Iyer,2,Apollo Pharmacy,1038,No
+R0838,P0784,2024-06-30,Not Recorded,,Weekly,60,Dr. Singh,3,Local Pharmacy,1477,Yes
+R0839,P0343,2022-01-08,Levothyroxine,0.15,Weekly,90,Dr. Sharma,3,MedPlus,423,No
+R0840,P0624,2024-04-16,Amlodipine,10,Three times daily,90,Dr. Kumar,3,MedPlus,151,No
+R0841,P0588,2021-05-21,Atorvastatin,80,Once daily,14,Dr. Kumar,3,Hospital Pharmacy,1221,No
+R0842,P0483,2024-07-27,Levothyroxine,0.15,Once daily,14,Dr. Patel,1,Local Pharmacy,1602,No
+R0843,P0078,2022-01-06,Aspirin,75,Once daily,14,Dr. Patel,4,Jan Aushadhi,403,No
+R0844,P0065,2024-01-19,Not Recorded,,As needed,7,Dr. Singh,3,Jan Aushadhi,738,No
+R0845,P0159,2021-03-26,Not Recorded,,Twice daily,90,Dr. Menon,4,Local Pharmacy,1418,Yes
+R0846,P0891,2022-06-14,Atorvastatin,10,Twice daily,14,Dr. Kumar,4,Apollo Pharmacy,1683,No
+R0847,P0366,2020-10-21,Aspirin,75,Weekly,60,Dr. Patel,2,Apollo Pharmacy,768,No
+R0848,P0308,2022-09-19,Salbutamol,4,Weekly,30,Dr. Singh,2,Local Pharmacy,617,No
+R0849,P0329,2020-03-10,Aspirin,325,Twice daily,90,Dr. Nair,0,MedPlus,1940,Yes
+R0850,P0564,2021-12-24,Metformin,500,Weekly,7,Dr. Singh,2,Local Pharmacy,1565,No
+R0851,P0839,2021-12-19,Metformin,500,Three times daily,90,Dr. Patel,5,MedPlus,705,Yes
+R0852,P0112,2020-01-04,Ibuprofen,200,Weekly,60,Dr. Reddy,2,Local Pharmacy,941,Yes
+R0853,P0603,2021-03-10,Aspirin,75,Weekly,60,Dr. Iyer,1,Local Pharmacy,1659,No
+R0854,P0398,2024-04-11,Not Recorded,,Twice daily,14,Dr. Reddy,3,Local Pharmacy,616,No
+R0855,P0998,2021-04-13,Atorvastatin,40,Weekly,14,Dr. Kumar,5,Local Pharmacy,1933,No
+R0856,P0515,2020-08-22,Amlodipine,10,Once daily,14,Dr. Nair,3,Jan Aushadhi,473,No
+R0857,P0251,2021-08-13,Not Recorded,,Three times daily,14,Dr. Patel,4,Jan Aushadhi,67,No
+R0858,P0931,2023-07-21,Metformin,500,As needed,14,Dr. Iyer,0,Hospital Pharmacy,1029,No
+R0859,P0168,2023-05-03,Amlodipine,10,Three times daily,90,Dr. Singh,3,Apollo Pharmacy,889,No
+R0860,P0017,2023-03-17,Not Recorded,,Once daily,90,Dr. Patel,3,Jan Aushadhi,1042,No
+R0861,P0399,2022-06-11,Not Recorded,,Weekly,60,Dr. Menon,4,Local Pharmacy,1701,No
+R0862,P0519,2024-03-10,Not Recorded,,Three times daily,60,Dr. Patel,1,MedPlus,1687,No
+R0863,P0983,2021-06-21,Levothyroxine,0.15,Weekly,60,Dr. Patel,3,Apollo Pharmacy,1779,No
+R0864,P0186,2021-11-25,Aspirin,75,As needed,60,Dr. Singh,2,Apollo Pharmacy,948,No
+R0865,P0082,2020-10-17,Atorvastatin,80,Three times daily,90,Dr. Singh,3,Jan Aushadhi,835,Yes
+R0866,P0805,2024-10-21,Amlodipine,10,Weekly,90,Dr. Singh,2,Jan Aushadhi,1059,No
+R0867,P0130,2024-02-05,Salbutamol,4,Weekly,7,Dr. Sharma,0,Jan Aushadhi,1256,Yes
+R0868,P0328,2021-08-10,Not Recorded,,Once daily,60,Dr. Nair,3,Jan Aushadhi,1177,No
+R0869,P0292,2020-03-07,Not Recorded,,Weekly,7,Dr. Nair,2,Jan Aushadhi,1945,No
+R0870,P0298,2022-04-17,Salbutamol,4,As needed,7,Dr. Kumar,1,Hospital Pharmacy,529,No
+R0871,P0961,2024-12-14,Metformin,500,As needed,30,Dr. Nair,1,Jan Aushadhi,1846,No
+R0872,P0898,2024-01-01,Not Recorded,,As needed,30,Dr. Sharma,4,Local Pharmacy,1710,No
+R0873,P0516,2021-01-15,Amlodipine,10,As needed,7,Dr. Singh,4,Local Pharmacy,1614,No
+R0874,P0649,2022-08-21,Salbutamol,4,As needed,14,Dr. Singh,3,Apollo Pharmacy,147,No
+R0875,P0467,2021-03-25,Atorvastatin,80,As needed,60,Dr. Iyer,0,Hospital Pharmacy,1073,No
+R0876,P0516,2024-07-17,Not Recorded,,Once daily,7,Dr. Reddy,2,Jan Aushadhi,1405,Yes
+R0877,P0455,2023-12-13,Salbutamol,4,As needed,14,Dr. Sharma,5,MedPlus,85,No
+R0878,P0627,2021-04-18,Salbutamol,4,Twice daily,60,Dr. Menon,1,Local Pharmacy,1108,No
+R0879,P0354,2021-08-16,Ibuprofen,200,Once daily,30,Dr. Reddy,5,MedPlus,1561,No
+R0880,P0436,2022-10-20,Amlodipine,5,As needed,60,Dr. Menon,1,Hospital Pharmacy,1178,No
+R0881,P0169,2021-07-23,Not Recorded,,Once daily,90,Dr. Singh,5,MedPlus,1086,No
+R0882,P0008,2022-10-10,Not Recorded,,Three times daily,14,Dr. Sharma,2,Apollo Pharmacy,1568,No
+R0883,P0347,2023-06-20,Aspirin,75,As needed,90,Dr. Nair,4,Jan Aushadhi,118,No
+R0884,P0759,2023-11-30,Metformin,500,Once daily,14,Dr. Sharma,3,Hospital Pharmacy,900,No
+R0885,P0187,2020-05-12,Salbutamol,4,Once daily,30,Dr. Iyer,4,Apollo Pharmacy,1182,No
+R0886,P0801,2020-02-27,Salbutamol,4,Weekly,30,Dr. Nair,3,Hospital Pharmacy,1846,No
+R0887,P0115,2021-08-14,Salbutamol,4,Once daily,14,Dr. Singh,0,Local Pharmacy,544,Yes
+R0888,P0892,2024-12-20,Ibuprofen,200,Twice daily,90,Dr. Sharma,4,Jan Aushadhi,1136,No
+R0889,P0035,2022-04-15,Levothyroxine,0.15,Weekly,14,Dr. Iyer,4,MedPlus,917,No
+R0890,P0166,2021-02-11,Ibuprofen,200,Three times daily,60,Dr. Sharma,3,Local Pharmacy,1034,No
+R0891,P0957,2021-12-17,Not Recorded,,Twice daily,30,Dr. Reddy,0,MedPlus,702,No
+R0892,P0493,2023-09-11,Salbutamol,4,Once daily,30,Dr. Sharma,1,Jan Aushadhi,1459,Yes
+R0893,P0027,2023-07-10,Not Recorded,,Three times daily,90,Dr. Singh,1,Apollo Pharmacy,751,No
+R0894,P0516,2021-08-20,Not Recorded,,As needed,14,Dr. Sharma,4,MedPlus,363,No
+R0895,P0964,2020-08-21,Metformin,500,Three times daily,7,Dr. Menon,0,Local Pharmacy,1555,No
+R0896,P0594,2021-05-16,Amlodipine,10,As needed,7,Dr. Patel,3,MedPlus,226,No
+R0897,P0651,2022-01-21,Ibuprofen,200,Once daily,14,Dr. Reddy,0,Jan Aushadhi,952,No
+R0898,P0047,2020-03-27,Metformin,500,Three times daily,30,Dr. Reddy,0,Hospital Pharmacy,1252,No
+R0899,P0134,2023-07-06,Aspirin,75,As needed,90,Dr. Sharma,5,Local Pharmacy,685,No
+R0900,P0639,2021-05-10,Not Recorded,,Three times daily,90,Dr. Sharma,5,Apollo Pharmacy,1664,No
+R0901,P0217,2023-02-25,Atorvastatin,40,Three times daily,60,Dr. Kumar,1,Jan Aushadhi,793,No
+R0902,P0790,2022-11-10,Amlodipine,10,Once daily,90,Dr. Nair,1,Jan Aushadhi,182,No
+R0903,P0893,2023-08-09,Salbutamol,4,Three times daily,90,Dr. Iyer,3,Apollo Pharmacy,1424,Yes
+R0904,P0789,2020-03-24,Metformin,500,Three times daily,14,Dr. Sharma,2,Hospital Pharmacy,1827,No
+R0905,P0508,2023-07-18,Salbutamol,4,Three times daily,7,Dr. Reddy,0,Hospital Pharmacy,821,Yes
+R0906,P0757,2022-06-15,Metformin,500,Weekly,90,Dr. Singh,1,MedPlus,1069,Yes
+R0907,P0976,2023-04-23,Amlodipine,10,As needed,90,Dr. Patel,1,MedPlus,520,No
+R0908,P0389,2023-05-19,Amlodipine,10,Twice daily,90,Dr. Patel,2,MedPlus,257,No
+R0909,P0259,2021-10-28,Levothyroxine,0.15,As needed,14,Dr. Menon,3,Apollo Pharmacy,278,No
+R0910,P0887,2021-12-16,Atorvastatin,40,Once daily,14,Dr. Singh,3,Hospital Pharmacy,1075,No
+R0911,P0405,2020-12-18,Salbutamol,4,Weekly,30,Dr. Singh,5,Hospital Pharmacy,1978,No
+R0912,P0501,2021-07-27,Not Recorded,,Weekly,7,Dr. Singh,0,Local Pharmacy,1900,No
+R0913,P0668,2021-03-27,Amlodipine,10,Three times daily,60,Dr. Patel,3,MedPlus,1880,No
+R0914,P0177,2022-02-22,Amlodipine,10,Three times daily,60,Dr. Patel,3,Jan Aushadhi,125,No
+R0915,P0269,2024-04-17,Amlodipine,10,Twice daily,60,Dr. Reddy,2,Jan Aushadhi,1447,No
+R0916,P0614,2024-06-09,Ibuprofen,200,Weekly,30,Dr. Menon,2,MedPlus,1401,Yes
+R0917,P0856,2021-03-24,Aspirin,75,Once daily,30,Dr. Singh,3,Apollo Pharmacy,92,No
+R0918,P0831,2023-01-26,Atorvastatin,40,Twice daily,90,Dr. Iyer,2,Apollo Pharmacy,689,No
+R0919,P0837,2022-08-31,Ibuprofen,200,As needed,30,Dr. Patel,2,Local Pharmacy,585,No
+R0920,P0004,2024-06-19,Salbutamol,4,Once daily,14,Dr. Menon,1,Jan Aushadhi,367,No
+R0921,P0362,2021-11-30,Ibuprofen,200,Weekly,14,Dr. Kumar,3,Apollo Pharmacy,1752,Yes
+R0922,P0213,2022-12-28,Levothyroxine,0.15,Three times daily,30,Dr. Patel,0,Hospital Pharmacy,1416,No
+R0923,P0280,2020-09-28,Not Recorded,,Twice daily,60,Dr. Menon,0,Jan Aushadhi,873,Yes
+R0924,P0523,2021-07-14,Salbutamol,4,Once daily,60,Dr. Kumar,3,MedPlus,359,No
+R0925,P0193,2021-02-24,Levothyroxine,0.15,Twice daily,90,Dr. Nair,3,Hospital Pharmacy,1967,Yes
+R0926,P0751,2024-05-22,Atorvastatin,10,As needed,60,Dr. Kumar,3,Apollo Pharmacy,549,No
+R0927,P0900,2022-04-18,Salbutamol,4,As needed,60,Dr. Singh,2,Local Pharmacy,1856,No
+R0928,P0934,2022-11-03,Amlodipine,10,Three times daily,60,Dr. Singh,5,Local Pharmacy,1591,No
+R0929,P0598,2023-11-05,Salbutamol,4,Three times daily,30,Dr. Nair,0,Apollo Pharmacy,904,No
+R0930,P0355,2023-07-28,Aspirin,75,As needed,60,Dr. Reddy,5,Hospital Pharmacy,1845,Yes
+R0931,P0932,2023-11-07,Not Recorded,,As needed,60,Dr. Singh,5,Hospital Pharmacy,478,No
+R0932,P0033,2021-01-26,Amlodipine,10,Once daily,14,Dr. Patel,3,Local Pharmacy,1272,Yes
+R0933,P0350,2021-05-13,Levothyroxine,0.15,Twice daily,90,Dr. Nair,1,Apollo Pharmacy,258,No
+R0934,P0815,2023-09-23,Amlodipine,10,Once daily,7,Dr. Iyer,3,Jan Aushadhi,1157,Yes
+R0935,P0162,2021-05-26,Ibuprofen,200,Weekly,7,Dr. Patel,4,Apollo Pharmacy,1075,No
+R0936,P0978,2021-02-01,Amlodipine,5,Three times daily,30,Dr. Nair,4,Local Pharmacy,1164,Yes
+R0937,P0369,2022-09-19,Atorvastatin,20,Once daily,30,Dr. Patel,0,Local Pharmacy,1636,No
+R0938,P0013,2022-10-21,Ibuprofen,400,Twice daily,14,Dr. Iyer,2,MedPlus,643,No
+R0939,P0039,2020-10-16,Ibuprofen,200,Twice daily,14,Dr. Reddy,3,Hospital Pharmacy,1358,No
+R0940,P0149,2021-11-20,Amlodipine,10,Weekly,14,Dr. Iyer,5,MedPlus,1980,No
+R0941,P0346,2020-03-29,Ibuprofen,200,Once daily,7,Dr. Reddy,0,MedPlus,711,No
+R0942,P0865,2023-06-10,Aspirin,325,Once daily,60,Dr. Kumar,5,Hospital Pharmacy,1860,Yes
+R0943,P0039,2023-03-01,Aspirin,325,Three times daily,14,Dr. Iyer,4,Local Pharmacy,906,No
+R0944,P0051,2022-12-28,Atorvastatin,40,Weekly,7,Dr. Iyer,4,Apollo Pharmacy,282,No
+R0945,P0043,2022-06-25,Atorvastatin,40,Twice daily,7,Dr. Singh,0,Jan Aushadhi,1595,No
+R0946,P0593,2020-02-06,Atorvastatin,80,Once daily,90,Dr. Kumar,0,MedPlus,748,No
+R0947,P0182,2022-03-25,Metformin,500,Once daily,14,Dr. Reddy,3,Jan Aushadhi,1101,No
+R0948,P0915,2023-08-30,Aspirin,75,Weekly,90,Dr. Kumar,0,Apollo Pharmacy,394,No
+R0949,P0234,2022-12-27,Amlodipine,10,Twice daily,14,Dr. Nair,1,Apollo Pharmacy,1227,No
+R0950,P0687,2023-10-22,Salbutamol,4,Three times daily,30,Dr. Sharma,0,Jan Aushadhi,1263,No
+R0951,P0564,2023-11-01,Levothyroxine,0.15,Three times daily,30,Dr. Nair,5,MedPlus,1086,No
+R0952,P0807,2021-09-29,Not Recorded,,Three times daily,60,Dr. Sharma,0,Local Pharmacy,1717,No
+R0953,P0755,2021-07-06,Ibuprofen,200,As needed,60,Dr. Nair,3,Jan Aushadhi,786,No
+R0954,P0664,2020-02-04,Levothyroxine,0.15,Three times daily,90,Dr. Nair,4,Local Pharmacy,789,Yes
+R0955,P0014,2024-11-25,Aspirin,325,As needed,7,Dr. Sharma,5,Apollo Pharmacy,286,No
+R0956,P0809,2020-10-23,Amlodipine,10,Once daily,14,Dr. Menon,4,Hospital Pharmacy,54,No
+R0957,P0198,2021-03-05,Atorvastatin,10,Three times daily,60,Dr. Iyer,2,MedPlus,286,Yes
+R0958,P0086,2021-10-01,Ibuprofen,200,Once daily,90,Dr. Nair,1,Jan Aushadhi,430,Yes
+R0959,P0870,2022-06-09,Salbutamol,4,As needed,7,Dr. Nair,0,Local Pharmacy,1572,No
+R0960,P0134,2024-04-06,Ibuprofen,200,Twice daily,14,Dr. Patel,3,MedPlus,649,Yes
+R0961,P0926,2023-01-30,Salbutamol,4,Once daily,7,Dr. Patel,3,MedPlus,1465,No
+R0962,P0124,2023-05-18,Levothyroxine,0.15,As needed,30,Dr. Sharma,2,MedPlus,1286,No
+R0963,P0030,2023-02-08,Amlodipine,10,Once daily,7,Dr. Menon,3,Local Pharmacy,1684,No
+R0964,P0653,2022-01-03,Salbutamol,4,As needed,14,Dr. Menon,4,Jan Aushadhi,228,No
+R0965,P0819,2022-06-04,Atorvastatin,20,Twice daily,30,Dr. Patel,1,MedPlus,357,No
+R0966,P0826,2022-12-15,Ibuprofen,200,Once daily,7,Dr. Iyer,3,Jan Aushadhi,1570,No
+R0967,P0023,2020-12-11,Levothyroxine,0.15,Twice daily,14,Dr. Menon,3,Local Pharmacy,958,No
+R0968,P0084,2023-09-22,Levothyroxine,0.15,Once daily,30,Dr. Singh,0,Local Pharmacy,740,No
+R0969,P0155,2020-09-20,Aspirin,325,Weekly,90,Dr. Singh,5,Jan Aushadhi,384,No
+R0970,P0125,2021-10-08,Aspirin,75,Weekly,90,Dr. Patel,3,Hospital Pharmacy,1815,No
+R0971,P0102,2022-09-04,Amlodipine,10,Once daily,7,Dr. Patel,2,Apollo Pharmacy,1531,No
+R0972,P0119,2020-11-17,Levothyroxine,0.15,Weekly,30,Dr. Menon,2,Local Pharmacy,950,No
+R0973,P0077,2023-10-09,Atorvastatin,40,Once daily,60,Dr. Reddy,0,Hospital Pharmacy,1875,Yes
+R0974,P0699,2022-04-19,Ibuprofen,200,Three times daily,30,Dr. Menon,5,MedPlus,1161,No
+R0975,P0488,2024-02-25,Metformin,500,Three times daily,7,Dr. Patel,5,MedPlus,1961,No
+R0976,P0413,2024-12-13,Amlodipine,10,Once daily,60,Dr. Patel,1,MedPlus,282,Yes
+R0977,P0689,2020-09-14,Aspirin,75,Weekly,14,Dr. Patel,5,Hospital Pharmacy,1343,Yes
+R0978,P0466,2020-11-28,Metformin,500,Three times daily,60,Dr. Iyer,2,Local Pharmacy,581,Yes
+R0979,P0032,2020-05-10,Amlodipine,10,Three times daily,30,Dr. Kumar,3,MedPlus,1503,No
+R0980,P0567,2024-08-06,Salbutamol,4,Three times daily,7,Dr. Patel,3,Jan Aushadhi,471,No
+R0981,P0781,2023-11-11,Salbutamol,4,Once daily,7,Dr. Reddy,3,Jan Aushadhi,1847,No
+R0982,P0675,2022-03-21,Ibuprofen,200,Three times daily,90,Dr. Kumar,1,Apollo Pharmacy,2000,Yes
+R0983,P0660,2022-05-21,Levothyroxine,0.15,Once daily,7,Dr. Iyer,4,Jan Aushadhi,869,Yes
+R0984,P0230,2022-11-27,Not Recorded,,Three times daily,90,Dr. Kumar,1,Jan Aushadhi,1932,No
+R0985,P0401,2021-10-14,Salbutamol,4,As needed,30,Dr. Iyer,2,Jan Aushadhi,435,No
+R0986,P0101,2022-06-06,Levothyroxine,0.15,Three times daily,7,Dr. Iyer,0,Jan Aushadhi,1372,No
+R0987,P0106,2020-07-15,Atorvastatin,40,Once daily,14,Dr. Reddy,5,Local Pharmacy,1571,No
+R0988,P0648,2020-08-03,Metformin,500,Weekly,90,Dr. Sharma,5,Local Pharmacy,1146,No
+R0989,P0591,2024-09-07,Not Recorded,,As needed,7,Dr. Patel,4,Hospital Pharmacy,515,Yes
+R0990,P0281,2020-08-06,Not Recorded,,Three times daily,30,Dr. Singh,2,Local Pharmacy,542,No
+R0991,P0274,2023-12-08,Atorvastatin,20,Weekly,60,Dr. Nair,3,Hospital Pharmacy,1028,Yes
+R0992,P0097,2023-09-23,Ibuprofen,200,Three times daily,14,Dr. Menon,1,MedPlus,1413,No
+R0993,P0817,2024-11-01,Not Recorded,,Three times daily,7,Dr. Nair,3,MedPlus,219,Yes
+R0994,P0531,2021-11-01,Ibuprofen,200,Weekly,60,Dr. Reddy,5,MedPlus,1560,No
+R0995,P0174,2023-03-02,Metformin,500,Three times daily,7,Dr. Menon,3,Hospital Pharmacy,363,Yes
+R0996,P0544,2021-06-30,Aspirin,325,Twice daily,60,Dr. Iyer,4,MedPlus,862,No
+R0997,P0759,2024-12-04,Salbutamol,4,Once daily,60,Dr. Patel,0,Hospital Pharmacy,759,No
+R0998,P0037,2024-07-21,Ibuprofen,200,As needed,90,Dr. Sharma,4,Hospital Pharmacy,1556,Yes
+R0999,P0404,2022-10-25,Atorvastatin,10,Once daily,14,Dr. Patel,3,Hospital Pharmacy,730,No
+R1000,P0900,2023-02-09,Salbutamol,4,Twice daily,14,Dr. Nair,0,Apollo Pharmacy,724,No
